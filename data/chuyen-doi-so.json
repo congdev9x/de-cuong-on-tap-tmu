@@ -1,0 +1,470 @@
+{
+  "id": "chuyen-doi-so",
+  "title": "Chuyển đổi số trong kinh doanh",
+  "source": "https://docs.google.com/document/d/15_8SYFzhJjMYZk6lD2ez_KdW1jaWmeNWdLE-dV8Vx4U/edit?usp=sharing",
+  "chapters": [
+    {
+      "id": "chuong-1",
+      "title": "Chương 1",
+      "questions": [
+        {
+          "id": "cds-c1-q01",
+          "number": 1,
+          "text": "Đâu là chủ thể, động lực cho chuyển đổi số?",
+          "options": {
+            "A": "Cả (1) và (2)",
+            "B": "Doanh nghiệp (2)",
+            "C": "Sinh viên (3)",
+            "D": "Người dân (1)"
+          },
+          "source": "Chương 1 / Câu 1",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c1-q02",
+          "number": 2,
+          "text": "DTI bao gồm mấy cấp?",
+          "options": {
+            "A": "4",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "source": "Chương 1 / Câu 2",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q03",
+          "number": 3,
+          "text": "Đặc trưng cho cuộc cách mạng công nghiệp lần thứ tư là:",
+          "options": {
+            "A": "Động cơ hơi nước và cơ giới hóa",
+            "B": "Công nghệ thông tin và tự động hóa",
+            "C": "Năng lượng điện và sản xuất hàng loạt",
+            "D": "Công nghệ số và trí tuệ nhân tạo"
+          },
+          "source": "Chương 1 / Câu 3",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q04",
+          "number": 4,
+          "text": "Đâu là hiểu lầm phổ biến về chuyển đổi số?",
+          "options": {
+            "A": "Chuyển đổi số chỉ cần khách hàng (2)",
+            "B": "Cả (1) và (2)",
+            "C": "Chuyển đổi số là sân chơi riêng của các ông lớn trong làng công nghệ (1)",
+            "D": "Chuyển đổi số sẽ thành công khi tích cực áp dụng công nghệ số (3)"
+          },
+          "source": "Chương 1 / Câu 4",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c1-q05",
+          "number": 5,
+          "text": "Lợi thế của doanh nghiệp siêu nhỏ, nhỏ khi chuyển đổi số là gì?",
+          "options": {
+            "A": "Dễ đổi mới (2)",
+            "B": "Nguồn lực hạn chế (3)",
+            "C": "Cả (1) và (2)",
+            "D": "Tính linh hoạt (1)"
+          },
+          "source": "Chương 1 / Câu 5",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c1-q06",
+          "number": 6,
+          "text": "Thiếu cơ sở hạ tầng có thể chuyển đổi số thành công không?",
+          "options": {
+            "A": "Có thể nếu cơ sở hạ tầng hiện tại của doanh nghiệp có khả năng tích hợp",
+            "B": "Có thể",
+            "C": "Có thể nếu chi cho đầu tư lớn",
+            "D": "Không thể"
+          },
+          "source": "Chương 1 / Câu 6",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c1-q07",
+          "number": 7,
+          "text": "Đặc trưng cho cuộc cách mạng công nghiệp lần thứ nhất là?",
+          "options": {
+            "A": "Năng lượng điện và sản xuất hàng loạt",
+            "B": "Công nghệ thông tin và tự động hóa",
+            "C": "Công nghệ số và trí tuệ nhân tạo",
+            "D": "Động cơ hơi nước và cơ giới hóa"
+          },
+          "source": "Chương 1 / Câu 7",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q08",
+          "number": 8,
+          "text": "Nhận định nào sau đây là chính xác khi nói tới chuyển đổi số?",
+          "options": {
+            "A": "Chuyển đổi số giúp giảm chi phí.",
+            "B": "Công nghệ là trung tâm của chuyển đổi số.",
+            "C": "Chuyển đổi số là xu hướng của tương lai.",
+            "D": "Chuyển đổi số tối ưu hóa sử dụng nhân sự."
+          },
+          "source": "Chương 1 / Câu 8",
+          "answer": null,
+          "review": "Nguồn tô vàng D và ghi S. trước A. Cần xác nhận đáp án."
+        },
+        {
+          "id": "cds-c1-q09",
+          "number": 9,
+          "text": "Lịch sử loài người đã trải qua mấy cuộc cách mạng công nghệp?",
+          "options": {
+            "A": "4",
+            "B": "3",
+            "C": "2",
+            "D": "1"
+          },
+          "source": "Chương 1 / Câu 9",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c1-q10",
+          "number": 10,
+          "text": "Yếu tố nào KHÔNG phải trở ngại của chuyển đổi số trong kinh doanh?",
+          "options": {
+            "A": "Thiếu cơ sở hạ tầng và chi phí vận hành",
+            "B": "Thiếu chiến lược và định hướng",
+            "C": "Thu hẹp khoảng cách giữa các phòng, ban trong doanh nghiệp",
+            "D": "Thiếu lãnh đạo có khả năng thúc đẩy đổi mới"
+          },
+          "source": "Chương 1 / Câu 10",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c1-q11",
+          "number": 11,
+          "text": "Đâu là khái niệm về chuyển đổi số theo Cục tin học hóa - Bộ thông tin và truyền thông (2022)?",
+          "options": {
+            "A": "Chuyển đổi số trong kinh doanh là việc sử dụng các công nghệ số để thay đổi mô hình kinh doanh nhằm tạo ra những cơ hội, doanh thu và giá trị mới trong mối quan hệ giữa các bên.",
+            "B": "Chuyển đổi số là quá trình thay đổi tổng thể và toàn diện của cá nhân, tổ chức về cách sống, cách làm việc và phương thức sản xuất dựa trên các công nghệ số.",
+            "C": "Chuyển đổi số trong kinh doanh là sự chuyển đổi bền vững ở cấp độ công ty thông qua các hoạt động kinh doanh và mô hình kinh doanh được sửa đổi hoặc tạo mới, thông qua các sáng kiến để số hóa giá trị gia tăng, nhằm đạt được mục tiêu và cải thiện được lợi nhuận.",
+            "D": "Chuyển đổi số là việc sử dụng công nghệ để cải thiện triệt để hiệu suất hoặc phạm vi tiếp cận của doanh nghiệp."
+          },
+          "source": "Chương 1 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c1-q12",
+          "number": 12,
+          "text": "Khi chuyển đổi số được diễn ra đúng lộ trình, điều gì sẽ xảy ra?",
+          "options": {
+            "A": "Các hoạt động kinh doanh và quy trình vận hành được thiết kế, tư duy theo một hướng hoàn toàn mới",
+            "B": "Các hoạt động kinh doanh và quy trình vận hành có thể được tự động hóa",
+            "C": "Cả 3 đáp án còn lại",
+            "D": "Quy trình vận hành nội bộ có thể được lược bớt hay thay thế"
+          },
+          "source": "Chương 1 / Câu 12",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c1-q13",
+          "number": 13,
+          "text": "DTI là gì?",
+          "options": {
+            "A": "Bộ chỉ số đánh giá chuyển đổi số của các tỉnh, thành phố trực thuộc trung ương và của quốc gia (2)",
+            "B": "Cả (1) và (2) đều sai",
+            "C": "Bộ chỉ số đánh giá chuyển đổi số của các bộ, cơ quan ngang bộ (1)",
+            "D": "Cả (1) và (2) đều đúng"
+          },
+          "source": "Chương 1 / Câu 13",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q14",
+          "number": 14,
+          "text": "Đặc trưng cho cuộc cách mạng công nghiệp lần thứ hai là?",
+          "options": {
+            "A": "Công nghệ số và trí tuệ nhân tạo",
+            "B": "Động cơ hơi nước và cơ giới hóa",
+            "C": "Công nghệ thông tin và tự động hóa",
+            "D": "Năng lượng điện và sản xuất hàng loạt"
+          },
+          "source": "Chương 1 / Câu 14",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q15",
+          "number": 15,
+          "text": "\"Điện khí hóa\" là thuật ngữ đặc trưng cho cuộc cuộc cách mạng công nghiệp lần thứ mấy?",
+          "options": {
+            "A": "Cách mạng công nghiệp lần thứ ba",
+            "B": "Cách mạng công nghiệp lần thứ tư",
+            "C": "Cách mạng công nghiệp lần thứ nhất",
+            "D": "Cách mạng công nghiệp lần thứ hai"
+          },
+          "source": "Chương 1 / Câu 15",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q16",
+          "number": 16,
+          "text": "Trong các nhận định dưới đây, đâu KHÔNG phải là lợi ích của chuyển đổi số đối với các chính phủ?",
+          "options": {
+            "A": "Chuyển đổi số giúp Nhà nước cung cấp các dịch vụ công trực tuyến đến các công dân",
+            "B": "Chuyển đổi số giúp thay đổi phương thức hoạt động của bộ máy Nhà nước",
+            "C": "Chuyển đổi số giúp Nhà nước cung cấp các dịch vụ công trực tuyến đến các doanh nghiệp",
+            "D": "Chuyển đổi số giúp thay đổi nhận thức của các lãnh đạo doanh nghiệp"
+          },
+          "source": "Chương 1 / Câu 16",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q17",
+          "number": 17,
+          "text": "Công nghệ số, hiểu theo nghĩa rộng, là:",
+          "options": {
+            "A": "Không có đáp án đúng",
+            "B": "Trung tâm của số hóa quy trình",
+            "C": "Lấy dữ liệu là trung tâm",
+            "D": "Công nghệ xử lý tín hiệu số"
+          },
+          "source": "Chương 1 / Câu 17",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q18",
+          "number": 18,
+          "text": "Số hóa nghĩa là gì?",
+          "options": {
+            "A": "Số hóa thông tin",
+            "B": "Cấp độ thấp hơn của chuyển đổi số",
+            "C": "Công nghệ",
+            "D": "Ứng dụng công nghệ thông tin"
+          },
+          "source": "Chương 1 / Câu 18",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c1-q19",
+          "number": 19,
+          "text": "Trong các vấn đề dưới đây, đâu KHÔNG phải là trở ngại với các doanh nghiệp khi thực hiện chuyển đổi số?",
+          "options": {
+            "A": "Thiếu năng lực động trong tổ chức",
+            "B": "Khó thu thập và xử lý dữ liệu khách hàng",
+            "C": "Khó nâng cao kỹ năng Công nghệ thông tin của khách hàng",
+            "D": "Thiếu nguồn lực về tài chính"
+          },
+          "source": "Chương 1 / Câu 19",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c1-q20",
+          "number": 20,
+          "text": "Chuyển đổi số giúp gì cho doanh nghiệp nhỏ và vừa?",
+          "options": {
+            "A": "Tự động hóa các quy trình nghiệp vụ",
+            "B": "Đáp ứng mong muốn của khách hàng",
+            "C": "Có thể định giá cao hơn",
+            "D": "Giảm chi phí"
+          },
+          "source": "Chương 1 / Câu 20",
+          "answer": null,
+          "review": "Nguồn tô vàng A và ghi S. trước D. Cần xác nhận đáp án."
+        },
+        {
+          "id": "cds-c1-q21",
+          "number": 21,
+          "text": "Những yếu tố cơ bản quyết định thành bại của chuyển đổi số là:",
+          "options": {
+            "A": "Con người, Công nghệ, Thể chế",
+            "B": "Công nghệ, Chiến lược, Quy trình",
+            "C": "Thể chế, Quy trình, Con người",
+            "D": "Con người, Công nghệ, Quy trình"
+          },
+          "source": "Chương 1 / Câu 21",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c1-q22",
+          "number": 22,
+          "text": "Đặc trưng cho cuộc cách mạng công nghiệp lần thứ ba là?",
+          "options": {
+            "A": "Công nghệ số và trí tuệ nhân tạo",
+            "B": "Năng lượng điện và sản xuất hàng loạt",
+            "C": "Công nghệ thông tin và tự động hóa",
+            "D": "Động cơ hơi nước và cơ giới hóa"
+          },
+          "source": "Chương 1 / Câu 22",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c1-q23",
+          "number": 23,
+          "text": "Số hóa quy trình là việc sử dụng …. để tạo doanh thu, cải thiện hoạt động kinh doanh, thay thế/chuyển đổi quy trình kinh doanh và tạo môi trường cho kinh doanh số?",
+          "options": {
+            "A": "mạng Internet",
+            "B": "công nghệ số và dữ liệu",
+            "C": "máy tính",
+            "D": "công nghệ"
+          },
+          "source": "Chương 1 / Câu 23",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c1-q24",
+          "number": 24,
+          "text": "Đặc trưng của cách mạng công nghiệp lần thứ ba là?",
+          "options": {
+            "A": "Công nghệ thông tin (1)",
+            "B": "Cả (1) và (2) đều sai",
+            "C": "Tự động hóa (2)",
+            "D": "Cả (1) và (2) đều đúng"
+          },
+          "source": "Chương 1 / Câu 24",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q25",
+          "number": 25,
+          "text": "Chuyển đổi số đang dần thay đổi những gì?",
+          "options": {
+            "A": "Thay đổi cách giao tiếp",
+            "B": "Cả 3 đáp án còn lại",
+            "C": "Thay đổi cách làm việc",
+            "D": "Thay đổi cách thức sống"
+          },
+          "source": "Chương 1 / Câu 25",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c1-q26",
+          "number": 26,
+          "text": "Đặc trưng cơ bản của cách mạng cong nghiệp lần thứ tư là?",
+          "options": {
+            "A": "Cả 3 đáp án còn lại",
+            "B": "Công nghệ số",
+            "C": "Tính kết nối",
+            "D": "Trí thông minh nhân tạo"
+          },
+          "source": "Chương 1 / Câu 26",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c1-q27",
+          "number": 27,
+          "text": "Để định vị trong mô hình kinh doanh mới thì tất cả các cá nhân trong doanh nghiệp đều cần tích cực tham gia vào quá trình chuyển đổi số. Nhận định này đúng hay sai?",
+          "options": {
+            "A": "Tất cả cần tích cực tham gia nhưng không định vị được mô hình kinh doanh mới",
+            "B": "Sai",
+            "C": "Đúng",
+            "D": "Định vị mô hình kinh doanh mới nhưng không phải tất cả các cá nhân trong doanh nghiệp cần tham gia"
+          },
+          "source": "Chương 1 / Câu 27",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c1-q28",
+          "number": 28,
+          "text": "Cuộc cách mạng công nghiệp lần thứ nhất được bắt đầu từ quốc gia nào?",
+          "options": {
+            "A": "Đức",
+            "B": "Mỹ",
+            "C": "Pháp",
+            "D": "Anh"
+          },
+          "source": "Chương 1 / Câu 28",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q29",
+          "number": 29,
+          "text": "Theo Quyết định số 749/QĐ-TTg của Thủ tướng Chính phủ: Phê duyệt \"Chương trình Chuyển đổi số quốc gia đến năm 2025, định hướng đến năm 2030\", tiêu chí \"Tỷ lệ dân số có tài khoản thanh toán điện tử\" nằm ở nhóm nào dưới đây?",
+          "options": {
+            "A": "Phát triển kinh tế số",
+            "B": "Ở cả 3 nhóm chính phủ số, kinh tế số và xã hội số",
+            "C": "Phát triển chính phủ số",
+            "D": "Phát triển xã hội số"
+          },
+          "source": "Chương 1 / Câu 29",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q30",
+          "number": 30,
+          "text": "Chuyển đổi số đem lại lợi ích cơ bản gì cho chính phủ?",
+          "options": {
+            "A": "Chuyển đổi số sử dụng dữ liệu và hệ thống công nghệ số nhằm thay đổi trải nghiệm người sử dụng với các dịch vụ công do Nhà nước cung cấp.",
+            "B": "Thu hẹp khoảng cách",
+            "C": "Đảm bảo an ninh quốc gia, các bộ máy chính quyền",
+            "D": "Tăng sự minh bạch và hiệu quả"
+          },
+          "source": "Chương 1 / Câu 30",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c1-q31",
+          "number": 31,
+          "text": "Năng lực động của tổ chức khi chuyển đổi số là:",
+          "options": {
+            "A": "Khả năng nhận biết cơ hội",
+            "B": "Khả năng thực thi cơ hội",
+            "C": "Khả năng nắm bắt cơ hội",
+            "D": "Cả 3 đáp án còn lại"
+          },
+          "source": "Chương 1 / Câu 31",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q32",
+          "number": 32,
+          "text": "Quyết định 749/QĐ-TTG của Thủ tướng Chính phủ phê duyệt ngày 03/06/2020 về chương trình gì?",
+          "options": {
+            "A": "Chuyển đổi số quốc gia đến năm 2025, định hướng đến năm 2030",
+            "B": "Chương trình hỗ trợ doanh nghiệp chuyển đổi số giai đoạn 2021-2025",
+            "C": "Xác định bộ chỉ số đánh giá chuyển đổi số của các bộ, cơ quan ngang bộ, cơ quan thuộc chính phủ, các tỉnh, thành phố trực thuộc trung ương và của quốc gia",
+            "D": "Kế hoạch tăng cường ứng dụng công nghệ thông tin và chuyển đổi số trong giáo dục và đào tạo giai đoạn 2022-2025"
+          },
+          "source": "Chương 1 / Câu 32",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c1-q33",
+          "number": 33,
+          "text": "Chuyển đổi số có ý nghĩa với tất cả các ngành nghề từ giáo dục, y tế, du lịch, nông nghiệp, sản xuất. Trong quá trình chuyển đổi cần chú trọng đến ….. để đảm bảo tính bền vững trong phát triển kinh tế?",
+          "options": {
+            "A": "tính quy mô",
+            "B": "tính hiệu quả",
+            "C": "khả năng tích hợp",
+            "D": "tính liên ngành"
+          },
+          "source": "Chương 1 / Câu 33",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q34",
+          "number": 34,
+          "text": "Chuyển đổi số có những đặc điểm nào?",
+          "options": {
+            "A": "Chuyển đổi số là bước phát triển tiếp theo của Cuộc Cách mạng công nghiệp lần thứ 4 (3)",
+            "B": "Chuyển đổi số là kết quả của quá trình sử dụng, tích hợp công nghệ số để thay đổi mô hình kinh doanh nhằm thu được giá trị mới trong mối quan hệ giữa các bên (2)",
+            "C": "Chuyển đổi số tổng thể nghĩa là chuyển đổi mọi bộ phận. Chuyển đổi số toàn diện nghĩa là chuyển đổi mọi mặt của bộ phận (1)",
+            "D": "Cả (1) và (2)"
+          },
+          "source": "Chương 1 / Câu 34",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c1-q35",
+          "number": 35,
+          "text": "Chuyển đổi số trọng tâm vào?",
+          "options": {
+            "A": "Tối ưu hóa hiệu quả của công nghệ",
+            "B": "Thay đổi tư duy con người",
+            "C": "Thay đổi quy trình kinh doanh",
+            "D": "Cả 3 đáp án còn lại"
+          },
+          "source": "Chương 1 / Câu 35",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

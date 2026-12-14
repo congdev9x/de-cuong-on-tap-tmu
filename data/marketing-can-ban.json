@@ -1,0 +1,2992 @@
+{
+  "id": "marketing-can-ban",
+  "title": "Marketing căn bản",
+  "source": "https://docs.google.com/document/d/15_8SYFzhJjMYZk6lD2ez_KdW1jaWmeNWdLE-dV8Vx4U/edit?usp=sharing",
+  "chapters": [
+    {
+      "id": "chuong-1",
+      "title": "Chương 1",
+      "questions": [
+        {
+          "id": "marketing-can-ban-c1-q01",
+          "number": 1,
+          "text": "Trong quá trình marketing, hoạt động nào sau đây nằm trong giai đoạn “Thấu hiểu thị trường và nhu cầu, mong muốn của khách hàng”?",
+          "options": {
+            "A": "Định vị sản phẩm trên thị trường",
+            "B": "Lựa chọn khách hàng để phục vụ",
+            "C": "Thiết kế sản phẩm và dịch vụ",
+            "D": "Nghiên cứu khách hàng và thị trường"
+          },
+          "source": "Chương 1 / Câu 1",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c1-q02",
+          "number": 2,
+          "text": "Tư duy của marketing hiện đại là:",
+          "options": {
+            "A": "Bán những thứ mà doanh nghiệp có",
+            "B": "Bán những thứ mà doanh nghiệp có lợi thế",
+            "C": "Bán những thứ mà đối thủ cạnh tranh không có",
+            "D": "Bán những thứ mà khách hàng cần"
+          },
+          "source": "Chương 1 / Câu 2",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c1-q03",
+          "number": 3,
+          "text": "Theo quan điểm marketing hiện đại, doanh nghiệp nên xác định thị trường của mình theo:",
+          "options": {
+            "A": "Các hạn chế pháp luật lên môi trường",
+            "B": "Sản phẩm mà doanh nghiệp chế ra",
+            "C": "Nhu cầu của đối thủ cạnh tranh",
+            "D": "Nhu cầu chưa được thỏa mãn"
+          },
+          "source": "Chương 1 / Câu 3",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c1-q04",
+          "number": 4,
+          "text": "Trong quá trình marketing, hoạt động nào sau đây nằm trong giai đoạn “Xây dựng chương trình marketing hỗn hợp đem lại giá trị vượt trội”?",
+          "options": {
+            "A": "Lựa chọn thị trường mục tiêu",
+            "B": "Quản trị chuỗi cung ứng",
+            "C": "Xây dựng mối quan hệ chặt chẽ với các đối tác marketing",
+            "D": "Tạo sự khác biệt và định vị"
+          },
+          "source": "Chương 1 / Câu 4",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c1-q05",
+          "number": 5,
+          "text": "Theo phân loại của A. Maslow về nhu cầu, mong muốn được yêu thương, kính trọng và nể phục là một ví dụ của nhu cầu:",
+          "options": {
+            "A": "Nhu cầu được kính trọng",
+            "B": "Nhu cầu xã hội",
+            "C": "Nhu cầu sinh lý",
+            "D": "Nhu cầu tự hiện bản thân"
+          },
+          "source": "Chương 1 / Câu 5",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c1-q06",
+          "number": 6,
+          "text": "Việc khai thác hợp lý các bộ phận trong doanh nghiệp là biểu hiện của việc hiện thực hóa chức năng:",
+          "options": {
+            "A": "Mạo hiểm",
+            "B": "Điều hòa, phối hợp",
+            "C": "Phân phối",
+            "D": "Hỗ trợ"
+          },
+          "source": "Chương 1 / Câu 6",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c1-q07",
+          "number": 7,
+          "text": "Theo quan điểm marketing cổ điển đòi hỏi ta phải đặt trọng tâm vào:",
+          "options": {
+            "A": "Những hạn chế của pháp luật lên môi trường",
+            "B": "Nhu cầu của khách hàng",
+            "C": "Sản phẩm đã được sản xuất",
+            "D": "Bản thân doanh nghiệp"
+          },
+          "source": "Chương 1 / Câu 7",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c1-q08",
+          "number": 8,
+          "text": "Theo phân loại của A. Maslow thì nhu cầu của con người về ăn, uống, ngủ là thuộc nhóm:",
+          "options": {
+            "A": "Nhu cầu sinh lý căn bản",
+            "B": "Nhu cầu tự hiện bản thân",
+            "C": "Nhu cầu xã hội",
+            "D": "Nhu cầu được kính trọng"
+          },
+          "source": "Chương 1 / Câu 8",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c1-q09",
+          "number": 9,
+          "text": "“Nhiệm vụ của doanh nghiệp là xác định nhu cầu và mong muốn, lợi ích của các thị trường mục tiêu, thỏa mãn chúng bằng phương thức có hiệu quả mạnh mẽ hơn so với đối thủ cạnh tranh, giữ nguyên hoặc củng cố mức sung túc của xã hội” là quan điểm quản trị marketing nào?",
+          "options": {
+            "A": "Quan điểm trọng sản phẩm",
+            "B": "Quan điểm trọng marketing",
+            "C": "Quan điểm trọng bán hàng",
+            "D": "Quan điểm marketing đạo đức xã hội"
+          },
+          "source": "Chương 1 / Câu 9",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c1-q10",
+          "number": 10,
+          "text": "“Mức độ của trạng thái cảm giác của người tiêu dùng bắt nguồn từ việc so sánh lợi ích thu được từ việc tiêu dùng sản phẩm với những kỳ vọng của họ trước khi mua” là khái niệm:",
+          "options": {
+            "A": "Giá trị",
+            "B": "Trao đổi",
+            "C": "Nhu cầu",
+            "D": "Sự thỏa mãn"
+          },
+          "source": "Chương 1 / Câu 10",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c1-q11",
+          "number": 11,
+          "text": "Trong các giai đoạn phát triển của marketing, giai đoạn nào mà mục tiêu chính của doanh nghiệp là nghiên cứu nhu cầu thị trường để thỏa mãn khách hàng một cách tối đa?",
+          "options": {
+            "A": "Giai đoạn khách hàng có sức mua và nhu cầu chưa thỏa mãn quyết định",
+            "B": "Giai đoạn sản xuất sản phẩm quyết định",
+            "C": "Giai đoạn phân phối – bán hàng quyết định",
+            "D": "Giai đoạn nhu cầu thị trường quyết định"
+          },
+          "source": "Chương 1 / Câu 11",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c1-q12",
+          "number": 12,
+          "text": "Trong quá trình marketing, hoạt động nào sau đây KHÔNG nằm trong giai đoạn “Thu nhận giá trị từ khách hàng”?",
+          "options": {
+            "A": "Tăng tỷ lệ tiêu dùng của khách hàng",
+            "B": "Kéo dài vòng đời của khách hàng",
+            "C": "Xây dựng mối quan hệ chặt chẽ với các đối tác marketing",
+            "D": "Tạo ra khách hàng hài lòng và khách hàng trung thành"
+          },
+          "source": "Chương 1 / Câu 12",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c1-q13",
+          "number": 13,
+          "text": "Mong muốn được hiểu là:",
+          "options": {
+            "A": "Là mong muốn gắn liền với khả năng thanh toán",
+            "B": "Là cảm giác thiếu hụt một cái gì đó mà con người cảm nhận được",
+            "C": "Là nhu cầu tự nhiên có dạng đặc thù tương ứng với trình độ văn hóa và bản tính cá nhân của con người",
+            "D": "Là hành vi nhận từ một người nào đó thứ mình muốn"
+          },
+          "source": "Chương 1 / Câu 13",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c1-q14",
+          "number": 14,
+          "text": "Thị trường của doanh nghiệp là tập hợp ... có nhu cầu thị trường về các mặt hàng mà doanh nghiệp có dự án kinh doanh trong mối quan hệ với các nhân tố môi trường kinh doanh và đối thủ cạnh tranh của doanh nghiệp.",
+          "options": {
+            "A": "người mua và người cung ứng tương lai",
+            "B": "khách hàng và các nhà cung cấp hiện tại và tiềm năng",
+            "C": "người mua và người cung ứng",
+            "D": "người mua và người cung ứng hiện tại"
+          },
+          "source": "Chương 1 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c1-q15",
+          "number": 15,
+          "text": "Theo quan điểm marketing trọng sản xuất, mục tiêu của doanh nghiệp là:",
+          "options": {
+            "A": "Mức độ cạnh tranh cao",
+            "B": "Sản xuất hàng loạt để hạ giá",
+            "C": "Cung nhỏ hơn cầu thị trường",
+            "D": "Nhu cầu thị trường quyết định"
+          },
+          "source": "Chương 1 / Câu 15",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c1-q16",
+          "number": 16,
+          "text": "Đưa ra những quyết định marketing khi chưa có đầy đủ thông tin về thị trường và khách hàng là mô tả chức năng nào của marketing?",
+          "options": {
+            "A": "Hỗ trợ",
+            "B": "Mạo hiểm",
+            "C": "Điều hòa, phối hợp",
+            "D": "Thích ứng"
+          },
+          "source": "Chương 1 / Câu 16",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c1-q17",
+          "number": 17,
+          "text": "Yếu tố nào sau đây KHÔNG thuộc lĩnh vực marketing?",
+          "options": {
+            "A": "Địa điểm",
+            "B": "Giá cả",
+            "C": "Quảng cáo",
+            "D": "Sản xuất"
+          },
+          "source": "Chương 1 / Câu 17",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c1-q18",
+          "number": 18,
+          "text": "Hoạt động marketing hiện đại trong doanh nghiệp bắt đầu...",
+          "options": {
+            "A": "trong và ngay sau khi bán sản phẩm cho khách hàng.",
+            "B": "ngay từ khi bắt đầu quá trình sản xuất ra sản phẩm.",
+            "C": "từ nhu cầu thị trường.",
+            "D": "từ nhà sản xuất."
+          },
+          "source": "Chương 1 / Câu 18",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c1-q19",
+          "number": 19,
+          "text": "Hoạt động cho ra mắt mẫu sản phẩm sữa đặc trong bao bì nhỏ gọn, phù hợp để sử dụng trong 1-2 lần được coi như ví dụ minh họa cho chức năng nào của marketing?",
+          "options": {
+            "A": "Điều hòa, phối hợp",
+            "B": "Thích ứng",
+            "C": "Tiêu thụ",
+            "D": "Hỗ trợ"
+          },
+          "source": "Chương 1 / Câu 19",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c1-q20",
+          "number": 20,
+          "text": "Quan điểm marketing nào tập trung vào việc thỏa mãn nhu cầu của khách hàng, đồng thời chú trọng đến lợi ích của xã hội?",
+          "options": {
+            "A": "Quan điểm marketing đạo đức xã hội",
+            "B": "Quan điểm tập trung vào hoàn thiện sản phẩm",
+            "C": "Quan điểm tập trung vào bán hàng",
+            "D": "Quan điểm tập trung vào sản xuất"
+          },
+          "source": "Chương 1 / Câu 20",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c1-q21",
+          "number": 21,
+          "text": "Các doanh nghiệp mua hàng hóa và dịch vụ cho quá trình sản xuất, kinh doanh của mình được gọi là thị trường...",
+          "options": {
+            "A": "Tiêu dùng cá nhân",
+            "B": "Công nghiệp",
+            "C": "Hàng tiêu dùng",
+            "D": "Mua đi bán lại"
+          },
+          "source": "Chương 1 / Câu 21",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c1-q22",
+          "number": 22,
+          "text": "Một trong sáu chức năng quan trọng của marketing hiện đại là:",
+          "options": {
+            "A": "Định giá kinh doanh",
+            "B": "Kiểm tra và giám sát mọi hoạt động của doanh nghiệp",
+            "C": "Xác lập hệ thống thông tin marketing",
+            "D": "Tiêu thụ hàng hóa"
+          },
+          "source": "Chương 1 / Câu 22",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "chuong-2",
+      "title": "Chương 2",
+      "questions": [
+        {
+          "id": "marketing-can-ban-c2-q01",
+          "number": 1,
+          "text": "Khi phân tích tình hình cạnh tranh giữa “xe máy ga” với “xe máy số” là đề cập đến cấp độ cạnh tranh nào?",
+          "options": {
+            "A": "Cạnh tranh các loại sản phẩm (thỏa mãn mong muốn)",
+            "B": "Cạnh tranh mong muốn",
+            "C": "Cạnh tranh nhãn hiệu",
+            "D": "Cạnh tranh cùng loại sản phẩm"
+          },
+          "source": "Chương 2 / Câu 1",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c2-q02",
+          "number": 2,
+          "text": "Yếu tố môi trường marketing ảnh hưởng đến sức mua và hành vi mua của khách hàng cũng như hoạt động marketing của doanh nghiệp và các bên liên quan, đây là yếu tố thuộc môi trường nào?",
+          "options": {
+            "A": "Môi trường kinh tế vĩ mô",
+            "B": "Môi trường tự nhiên",
+            "C": "Môi trường nhân khẩu học",
+            "D": "Môi trường văn hóa – xã hội"
+          },
+          "source": "Chương 2 / Câu 2",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c2-q03",
+          "number": 3,
+          "text": "Khách hàng cá nhân là những người mua sản phẩm để:",
+          "options": {
+            "A": "Cho thuê",
+            "B": "Bán lại",
+            "C": "Tiêu dùng trong đời sống",
+            "D": "Sản xuất"
+          },
+          "source": "Chương 2 / Câu 3",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c2-q04",
+          "number": 4,
+          "text": "Yếu tố nào sau đây KHÔNG thuộc các yếu tố môi trường marketing vĩ mô?",
+          "options": {
+            "A": "Nhân khẩu học - Kinh tế vĩ mô",
+            "B": "Chính trị - Pháp luật",
+            "C": "Công nghệ - Cạnh tranh",
+            "D": "Văn hóa - Xã hội"
+          },
+          "source": "Chương 2 / Câu 4",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c2-q05",
+          "number": 5,
+          "text": "Những chủ thể ảnh hưởng tới doanh nghiệp trong việc xúc tiến, bán hàng và phân phối sản phẩm/dịch vụ cho khách hàng cuối cùng, thuộc yếu tố môi trường nào?",
+          "options": {
+            "A": "Đối thủ cạnh tranh",
+            "B": "Trung gian marketing",
+            "C": "Khách hàng",
+            "D": "Nhà cung cấp"
+          },
+          "source": "Chương 2 / Câu 5",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c2-q06",
+          "number": 6,
+          "text": "Khi phân tích sự ảnh hưởng của “tốc độ đô thị hóa” đến hoạt động marketing của doanh nghiệp là đề cập đến yếu tố môi trường marketing nào?",
+          "options": {
+            "A": "Môi trường văn hóa - xã hội",
+            "B": "Môi trường kinh tế vĩ mô",
+            "C": "Môi trường tự nhiên",
+            "D": "Môi trường nhân khẩu học"
+          },
+          "source": "Chương 2 / Câu 6",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c2-q07",
+          "number": 7,
+          "text": "Lựa chọn giữa xe lửa, xe buýt và xe hơi là một biểu hiện của:",
+          "options": {
+            "A": "Cạnh tranh cùng loại sản phẩm.",
+            "B": "Cạnh tranh các loại sản phẩm thỏa mãn mong muốn.",
+            "C": "Cạnh tranh mong muốn.",
+            "D": "Cạnh tranh nhãn hiệu sản phẩm."
+          },
+          "source": "Chương 2 / Câu 7",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c2-q08",
+          "number": 8,
+          "text": "Đối thủ cạnh tranh là những chủ thể cùng hướng tới một ... mà doanh nghiệp đang hướng tới.",
+          "options": {
+            "A": "nhà cung cấp",
+            "B": "địa điểm bán hàng",
+            "C": "đối tượng khách hàng",
+            "D": "loại sản phẩm"
+          },
+          "source": "Chương 2 / Câu 8",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c2-q09",
+          "number": 9,
+          "text": "Yếu tố nào sau đây KHÔNG thuộc phạm vi của môi trường nhân khẩu học?",
+          "options": {
+            "A": "Quy mô hộ gia đình",
+            "B": "Cơ cấu tuổi tác trong dân cư",
+            "C": "Quy mô và tốc độ gia tăng dân số",
+            "D": "Cơ cấu ngành kinh tế"
+          },
+          "source": "Chương 2 / Câu 9",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c2-q10",
+          "number": 10,
+          "text": "Phát biểu nào sau đây KHÔNG đúng khi nói về môi trường marketing của doanh nghiệp:",
+          "options": {
+            "A": "Doanh nghiệp phải theo dõi, dự đoán và thích nghi với sự thay đổi của môi trường marketing.",
+            "B": "Môi trường marketing được chia thành 2 nhóm là môi trường vĩ mô và môi trường ngành.",
+            "C": "Môi trường marketing có thể mang lại cơ hội và cả thách thức cho doanh nghiệp.",
+            "D": "Môi trường marketing của doanh nghiệp thường xuyên có sự biến động."
+          },
+          "source": "Chương 2 / Câu 10",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c2-q11",
+          "number": 11,
+          "text": "Yếu tố nào sau đây KHÔNG thuộc các yếu tố môi trường marketing vi mô:",
+          "options": {
+            "A": "Công chúng hoạt động xã hội",
+            "B": "Các nguồn tài nguyên thiên nhiên",
+            "C": "Khách hàng/người tiêu dùng",
+            "D": "Đối thủ cạnh tranh"
+          },
+          "source": "Chương 2 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c2-q12",
+          "number": 12,
+          "text": "Câu nói “Phép vua thua lệ làng” là minh chứng cho sự tác động ảnh hưởng của yếu tố môi trường marketing nào:",
+          "options": {
+            "A": "Môi trường văn hóa - xã hội",
+            "B": "Công chúng địa phương",
+            "C": "Văn hóa doanh nghiệp",
+            "D": "Môi trường chính trị - pháp luật"
+          },
+          "source": "Chương 2 / Câu 12",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c2-q13",
+          "number": 13,
+          "text": "“Nhà bán buôn, Nhà bán lẻ” là các cá nhân hoặc tổ chức thuộc yếu tố môi trường marketing nào?",
+          "options": {
+            "A": "Trung gian marketing",
+            "B": "Trung gian tài chính",
+            "C": "Trung gian dịch vụ",
+            "D": "Nhà cung cấp"
+          },
+          "source": "Chương 2 / Câu 13",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c2-q14",
+          "number": 14,
+          "text": "Yếu tố nào KHÔNG thuộc môi trường văn hóa trong marketing hiện đại?",
+          "options": {
+            "A": "Các quan niệm",
+            "B": "Tốc độ đô thị hóa",
+            "C": "Các giá trị căn bản",
+            "D": "Các nhóm xã hội"
+          },
+          "source": "Chương 2 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c2-q15",
+          "number": 15,
+          "text": "“Các yếu tố xung quanh doanh nghiệp, tác động tích cực hoặc tiêu cực tới khả năng tạo ra giá trị và mối quan hệ khách hàng.” - là phát biểu về yếu tố môi trường marketing nào?",
+          "options": {
+            "A": "Môi trường cạnh tranh",
+            "B": "Môi trường ngành",
+            "C": "Môi trường marketing vĩ mô",
+            "D": "Môi trường marketing vi mô"
+          },
+          "source": "Chương 2 / Câu 15",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c2-q16",
+          "number": 16,
+          "text": "Môi trường marketing bao gồm những yếu tố nào?",
+          "options": {
+            "A": "Các yếu tố và lực lượng bên ngoài marketing ảnh hưởng đến quản trị marketing",
+            "B": "Các yếu tố nội bộ của doanh nghiệp",
+            "C": "Các yếu tố bên ngoài ảnh hưởng đến quản trị marketing",
+            "D": "Gồm khách hàng và đối thủ cạnh tranh"
+          },
+          "source": "Chương 2 / Câu 16",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c2-q17",
+          "number": 17,
+          "text": "“Những chủ thể có những tương tác nhất định liên quan đến doanh nghiệp, tạo ra sự tác động đến hoạt động marketing của doanh nghiệp và các bên liên quan.” - là phát biểu về yếu tố môi trường marketing nào?",
+          "options": {
+            "A": "Nhà cung cấp",
+            "B": "Trung gian marketing",
+            "C": "Công chúng",
+            "D": "Môi trường marketing vi mô"
+          },
+          "source": "Chương 2 / Câu 17",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c2-q18",
+          "number": 18,
+          "text": "Một tổ chức bảo vệ quyền lợi người tiêu dùng phản đối một doanh nghiệp vì hành vi quảng cáo sai sự thật. Tổ chức này thuộc nhóm công chúng:",
+          "options": {
+            "A": "Công chúng tài chính",
+            "B": "Công chúng nội bộ",
+            "C": "Công chúng hoạt động xã hội",
+            "D": "Công chúng địa phương"
+          },
+          "source": "Chương 2 / Câu 18",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c2-q19",
+          "number": 19,
+          "text": "Đối tượng nào trong các đối tượng sau đây KHÔNG phải là trung gian marketing?",
+          "options": {
+            "A": "Công ty bảo hiểm",
+            "B": "Đại lý dịch vụ marketing",
+            "C": "Ngân hàng",
+            "D": "Nhóm hoạt động cộng đồng"
+          },
+          "source": "Chương 2 / Câu 19",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c2-q20",
+          "number": 20,
+          "text": "Đối tượng nào sau đây thuộc nhóm công chúng nội bộ của doanh nghiệp:",
+          "options": {
+            "A": "Hội đồng quản trị, cư dân địa phương",
+            "B": "Nhà quản lý, các tổ chức tiêu dùng",
+            "C": "Người lao động, nhà đầu tư",
+            "D": "Người lao động, hội đồng quản trị, nhà quản lý"
+          },
+          "source": "Chương 2 / Câu 20",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c2-q21",
+          "number": 21,
+          "text": "Khi phân tích các yếu tố bên trong doanh nghiệp, những người làm marketing sẽ thấy được:",
+          "options": {
+            "A": "Nguy cơ và điểm mạnh của doanh nghiệp",
+            "B": "Cơ hội và nguy cơ đối với doanh nghiệp",
+            "C": "Cơ hội và điểm mạnh của doanh nghiệp",
+            "D": "Điểm mạnh và điểm yếu của doanh nghiệp"
+          },
+          "source": "Chương 2 / Câu 21",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c2-q22",
+          "number": 22,
+          "text": "“Không khí ngày càng ô nhiễm, các công nghệ mới ra đời và được ứng dụng để giảm thiểu sự ảnh hưởng của môi trường đến sức khỏe con người” – là phát biểu về yếu tố môi trường marketing nào?",
+          "options": {
+            "A": "Môi trường chính trị - pháp luật",
+            "B": "Môi trường khoa học kĩ thuật và công nghệ",
+            "C": "Môi trường kinh tế",
+            "D": "Khách hàng"
+          },
+          "source": "Chương 2 / Câu 22",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "chuong-3",
+      "title": "Chương 3",
+      "questions": [
+        {
+          "id": "marketing-can-ban-c3-q01",
+          "number": 1,
+          "text": "Kế hoạch nghiên cứu marketing KHÔNG bao gồm nội dung nào sau đây?",
+          "options": {
+            "A": "Báo cáo kết quả nghiên cứu",
+            "B": "Xác định mẫu trong nghiên cứu",
+            "C": "Xác định các công cụ trong nghiên cứu",
+            "D": "Lựa chọn phương pháp tiếp cận nghiên cứu"
+          },
+          "source": "Chương 3 / Câu 1",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c3-q02",
+          "number": 2,
+          "text": "Một trong những nội dung của “Nghiên cứu đặc trưng và đo lường khái quát thị trường” là:",
+          "options": {
+            "A": "Nghiên cứu khái quát và phân loại tập khách hàng tiềm năng",
+            "B": "Nghiên cứu thông tin khái quát về quy mô thị trường",
+            "C": "Nghiên cứu nhận diện các đối thủ cạnh tranh",
+            "D": "Nghiên cứu dự báo khối lượng bán của doanh nghiệp"
+          },
+          "source": "Chương 3 / Câu 2",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c3-q03",
+          "number": 3,
+          "text": "Câu hỏi có kèm theo các phương án trả lời và người được hỏi phải chọn một trong số các phương án đó là?",
+          "options": {
+            "A": "Câu hỏi kết đóng",
+            "B": "Câu hỏi phi cấu trúc",
+            "C": "Câu hỏi kết mở",
+            "D": "Câu hỏi suy luận"
+          },
+          "source": "Chương 3 / Câu 3",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c3-q04",
+          "number": 4,
+          "text": "Dữ liệu thông tin thứ cấp có ở:",
+          "options": {
+            "A": "Trong doanh nghiệp và cả bên ngoài",
+            "B": "Ngoài doanh nghiệp",
+            "C": "Trong các công bố trong tạp chí khoa học, tạp chí chuyên ngành",
+            "D": "Trong doanh nghiệp"
+          },
+          "source": "Chương 3 / Câu 4",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c3-q05",
+          "number": 5,
+          "text": "Nghiên cứu nào KHÔNG phải là nội dung trong nghiên cứu marketing?",
+          "options": {
+            "A": "Nghiên cứu phân đoạn thị trường",
+            "B": "Nghiên cứu marketing sản phẩm",
+            "C": "Nghiên cứu cạnh tranh",
+            "D": "Nghiên cứu nâng cao công suất sử dụng dây chuyền sản xuất"
+          },
+          "source": "Chương 3 / Câu 5",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c3-q06",
+          "number": 6,
+          "text": "Lựa chọn nào dưới đây KHÔNG phải là phương pháp giao tiếp trong nghiên cứu marketing?",
+          "options": {
+            "A": "Qua điện thoại",
+            "B": "Qua quan sát",
+            "C": "Trực tiếp",
+            "D": "Qua thư"
+          },
+          "source": "Chương 3 / Câu 6",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c3-q07",
+          "number": 7,
+          "text": "Hạn chế của dữ liệu sơ cấp là?",
+          "options": {
+            "A": "Dữ liệu phù hợp với vấn đề nghiên cứu",
+            "B": "Mất nhiều thời gian và công sức để thu thập",
+            "C": "Dữ liệu sơ cấp được thu thập bằng nhiều phương pháp khác nhau",
+            "D": "Dữ liệu có tính mới"
+          },
+          "source": "Chương 3 / Câu 7",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c3-q08",
+          "number": 8,
+          "text": "Bước quan trọng nhất trong quy trình nghiên cứu marketing là?",
+          "options": {
+            "A": "Xác định vấn đề và mục tiêu nghiên cứu",
+            "B": "Lập kế hoạch nghiên cứu",
+            "C": "Triển khai thu thập thông tin và phân tích dữ liệu",
+            "D": "Báo cáo kết quả nghiên cứu"
+          },
+          "source": "Chương 3 / Câu 8",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c3-q08-2",
+          "number": 8,
+          "text": "Bước quan trọng nhất trong quy trình nghiên cứu marketing là?",
+          "options": {
+            "A": "Xác định vấn đề và mục tiêu nghiên cứu",
+            "B": "Lập kế hoạch nghiên cứu",
+            "C": "Triển khai thu thập thông tin và phân tích dữ liệu",
+            "D": "Báo cáo kết quả nghiên cứu"
+          },
+          "source": "Chương 3 / Câu 8 (lần 2)",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c3-q10",
+          "number": 10,
+          "text": "Vai trò của nghiên cứu marketing KHÔNG bao gồm:",
+          "options": {
+            "A": "Nghiên cứu Marketing nhằm tìm kiếm các cơ hội trong kinh doanh.",
+            "B": "Nghiên cứu marketing nhằm giảm thiểu các rủi ro trong kinh doanh.",
+            "C": "Nghiên cứu marketing nhằm cung cấp thông tin cho xây dựng chiến lược và chương trình marketing.",
+            "D": "Nghiên cứu marketing nhằm trực tiếp tạo ra doanh số bán hàng."
+          },
+          "source": "Chương 3 / Câu 10",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c3-q11",
+          "number": 11,
+          "text": "Ưu điểm của dữ liệu thứ cấp là?",
+          "options": {
+            "A": "Luôn phù hợp với vấn đề nghiên cứu",
+            "B": "Dữ liệu ở bên trong doanh nghiệp",
+            "C": "Tiết kiệm chi phí và thời gian trong thu thập dữ liệu",
+            "D": "Luôn có tính mới"
+          },
+          "source": "Chương 3 / Câu 11",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c3-q12",
+          "number": 12,
+          "text": "Điều gì dưới đây là KHÔNG đúng?",
+          "options": {
+            "A": "Dữ liệu thông tin thứ cấp có cả bên trong doanh nghiệp và bên ngoài",
+            "B": "Việc thu thập dữ liệu thông tin thứ cấp luôn không mất tiền",
+            "C": "Có những vấn đề trong nghiên cứu marketing chỉ cần thu thập dữ liệu thông tin thứ cấp",
+            "D": "Dữ liệu thông tin thứ cấp quan trọng trong nghiên cứu marketing"
+          },
+          "source": "Chương 3 / Câu 12",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c3-q13",
+          "number": 13,
+          "text": "Vai trò của nghiên cứu marketing KHÔNG bao gồm:",
+          "options": {
+            "A": "Giảm rủi ro trong kinh doanh và tìm kiếm cơ hội mới, thị trường mới",
+            "B": "Cung cấp thông tin cho giải pháp phát triển nhân lực cho doanh nghiệp",
+            "C": "Cung cấp thông tin cho hoạch định chiến lược, kế hoạch marketing",
+            "D": "Là tiền đề hỗ trợ đưa ra các giải pháp marketing"
+          },
+          "source": "Chương 3 / Câu 13",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c3-q14",
+          "number": 14,
+          "text": "Ưu điểm lớn nhất của dữ liệu sơ cấp trong nghiên cứu marketing là?",
+          "options": {
+            "A": "Dữ liệu sẵn có",
+            "B": "Tiết kiệm chi phí trong nghiên cứu",
+            "C": "Dữ liệu luôn phù hợp với vấn đề nghiên cứu",
+            "D": "Không tốn nhiều thời gian để thu thập dữ liệu"
+          },
+          "source": "Chương 3 / Câu 14",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c3-q15",
+          "number": 15,
+          "text": "Thành phần KHÔNG thuộc hệ thống thông tin marketing là?",
+          "options": {
+            "A": "Dữ liệu nội bộ",
+            "B": "Điều hành doanh nghiệp",
+            "C": "Điều tra marketing",
+            "D": "Nghiên cứu marketing"
+          },
+          "source": "Chương 3 / Câu 15",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c3-q16",
+          "number": 16,
+          "text": "Ưu điểm nhất của phương pháp quan sát trong nghiên cứu marketing là?",
+          "options": {
+            "A": "Thấy được động cơ của đối tượng quan sát",
+            "B": "Thấy được phản ứng tự nhiên của đối tượng quan sát",
+            "C": "Tính đại diện của mẫu cao",
+            "D": "Thực hiện với quy mô tập mẫu lớn"
+          },
+          "source": "Chương 3 / Câu 16",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c3-q17",
+          "number": 17,
+          "text": "Một trong các thành phần của hệ thống thông tin marketing là?",
+          "options": {
+            "A": "Hệ thống nhân sự",
+            "B": "Hệ thống cung ứng",
+            "C": "Hệ thống dữ liệu nội bộ",
+            "D": "Hệ thống sản xuất"
+          },
+          "source": "Chương 3 / Câu 17",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c3-q18",
+          "number": 18,
+          "text": "Hạn chế của dữ liệu thứ cấp là?",
+          "options": {
+            "A": "Có thể không phù hợp với vấn đề nghiên cứu marketing",
+            "B": "Có sẵn với chi phí thấp",
+            "C": "Có thể thu thập nhanh chóng",
+            "D": "Không tốn nhiều công sức để thu thập"
+          },
+          "source": "Chương 3 / Câu 18",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c3-q19",
+          "number": 19,
+          "text": "Quy trình nghiên cứu marketing:",
+          "options": {
+            "A": "Xác định vấn đề nghiên cứu → Lập kế hoạch thu thập dữ liệu → phân tích dữ liệu → Báo cáo kết quả nghiên cứu.",
+            "B": "Xác định vấn đề và mục tiêu nghiên cứu → Lập kế hoạch nghiên cứu → Thu thập và phân tích dữ liệu → Báo cáo kết quả nghiên cứu.",
+            "C": "Xác định vấn đề và mục tiêu nghiên cứu→ Lựa chọn phương pháp nghiên cứu → Xử lý và phân tích dữ liệu → Báo cáo kết quả nghiên cứu.",
+            "D": "Lập kế hoạch nghiên cứu → Triển khai thu thập dữ liệu→ Xử lý và phân tích dữ liệu → Báo cáo kết quả nghiên cứu."
+          },
+          "source": "Chương 3 / Câu 19",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c3-q20",
+          "number": 20,
+          "text": "Thành phần nào KHÔNG nằm trong nội dung “Phát triển thông tin cần thiết”của hệ thống thông tin marketing?",
+          "options": {
+            "A": "Nghiên cứu marketing",
+            "B": "Tình báo marketing",
+            "C": "Phân tích marketing",
+            "D": "Dữ liệu nội bộ"
+          },
+          "source": "Chương 3 / Câu 20",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c3-q21",
+          "number": 21,
+          "text": "Điều gì KHÔNG phải là đặc điểm của nghiên cứu marketing?",
+          "options": {
+            "A": "Nghiên cứu marketing được tiến hành có hệ thống.",
+            "B": "Nghiên cứu marketing được tiến hành một cách có chủ đích.",
+            "C": "Nghiên cứu marketing là một hoạt động đơn lẻ, không gắn liền với quá trình marketing tổng thể.",
+            "D": "Nghiên cứu marketing không chỉ là thu thập thông tin mà còn nhiều công việc trước và sau hoạt động này."
+          },
+          "source": "Chương 3 / Câu 21",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c3-q22",
+          "number": 22,
+          "text": "Phương pháp phổ biến nhất được sử dụng rộng rãi trong việc thu thập dữ liệu sơ cấp là:",
+          "options": {
+            "A": "Thực nghiệm",
+            "B": "Quan sát",
+            "C": "Thăm dò",
+            "D": "Điều tra, khảo sát"
+          },
+          "source": "Chương 3 / Câu 22",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c3-q23",
+          "number": 23,
+          "text": "Điều gì KHÔNG phải là ưu điểm của phương pháp quan sát trong nghiên cứu marketing?",
+          "options": {
+            "A": "Thấy được biểu cảm của đối tượng quan sát",
+            "B": "Thấy được hành vi của đối tượng quan sát",
+            "C": "Thấy được phản ứng tự nhiên của đối tượng quan sát",
+            "D": "Nhận biết được động cơ của hành vi đối tượng quan sát"
+          },
+          "source": "Chương 3 / Câu 23",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "chuong-4",
+      "title": "Chương 4",
+      "questions": [
+        {
+          "id": "marketing-can-ban-c4-q01",
+          "number": 1,
+          "text": "Yếu tố nào sau đây thuộc nhóm các yếu tố “văn hóa”ảnh hưởng đến hành vi mua của khách hàng?",
+          "options": {
+            "A": "Phân tầng văn hóa",
+            "B": "Niềm tin và thái độ",
+            "C": "Các nhóm, mạng xã hội",
+            "D": "Tuổi tác"
+          },
+          "source": "Chương 4 / Câu 1",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c4-q02",
+          "number": 2,
+          "text": "Nhóm yếu tố nào ảnh hưởng đến hành vi mua của khách hàng tổ chức?",
+          "options": {
+            "A": "Kinh tế, công nghệ, pháp luật",
+            "B": "Tâm lý, cá nhân, xã hội",
+            "C": "Văn hóa, xã hội, tâm lý",
+            "D": "Cá nhân, kinh tế, xã hội"
+          },
+          "source": "Chương 4 / Câu 2",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c4-q03",
+          "number": 3,
+          "text": "Nhu cầu có sức mua của người tiêu dùng/ tổ chức về một loại hàng hóa nào đó mà người tiêu dùng/ tổ chức đã sẵn sàng mua hoặc sẽ mua, là:",
+          "options": {
+            "A": "Nhu cầu tự nhiên",
+            "B": "Nhu cầu thị trường",
+            "C": "Yêu cầu",
+            "D": "Mong muốn"
+          },
+          "source": "Chương 4 / Câu 3",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c4-q04",
+          "number": 4,
+          "text": "Trong tiến trình quyết định mua của khách hàng - người tiêu dùng, quyết định mua nào KHÔNG phải là quyết định mà khách hàng đưa ra?",
+          "options": {
+            "A": "Quyết định người bán",
+            "B": "Quyết định nhãn hiệu",
+            "C": "Quyết định thời gian mua",
+            "D": "Quyết định sử dụng sản phẩm"
+          },
+          "source": "Chương 4 / Câu 4",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c4-q05",
+          "number": 5,
+          "text": "Trong quá trình quyết định mua của khách hàng tổ chức, bước nào là bước cần có sự hỗ trợ của nhóm chuyên gia kĩ thuật của doanh nghiệp?",
+          "options": {
+            "A": "Gửi đơn đặt hàng",
+            "B": "Chỉ rõ đặc tính của sản phẩm",
+            "C": "Yêu cầu chào hàng",
+            "D": "Nhận thức vấn đề"
+          },
+          "source": "Chương 4 / Câu 5",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c4-q06",
+          "number": 6,
+          "text": "Trong tiến trình quyết định mua của khách hàng- người tiêu dùng, nguồn thông tin được khách hàng đánh giá đáng tin cậy nhất là:",
+          "options": {
+            "A": "Nguồn thông tin thử nghiệm",
+            "B": "Nguồn thông tin thương mại",
+            "C": "Nguồn thông tin cá nhân",
+            "D": "Nguồn thông tin công chúng"
+          },
+          "source": "Chương 4 / Câu 6",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c4-q07",
+          "number": 7,
+          "text": "Yếu tố nào sau đây KHÔNG thuộc nhóm các yếu tố tâm lý ảnh hưởng đến hành vi mua của khách hàng:",
+          "options": {
+            "A": "Nhân cách và tự quan niệm",
+            "B": "Động cơ",
+            "C": "Niềm tin và thái độ",
+            "D": "Nhận thức"
+          },
+          "source": "Chương 4 / Câu 7",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c4-q08",
+          "number": 8,
+          "text": "Người tiêu dùng khi mua những sản phẩm đắt tiền, lâu bền, có tính chất may rủi... Họ sẽ thực hiện hành vi mua nào?",
+          "options": {
+            "A": "Hành vi mua làm giảm trái nghịch",
+            "B": "Hành vi mua tìm kiếm sự đa dạng",
+            "C": "Hành vi mua phức tạp",
+            "D": "Hành vi mua theo thói quen"
+          },
+          "source": "Chương 4 / Câu 8",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c4-q09",
+          "number": 9,
+          "text": "Chỉ ra đặc điểm nào sau đây là đặc điểm của khách hàng tổ chức:",
+          "options": {
+            "A": "Cầu sơ cấp",
+            "B": "Quyết định mua mang tính tập thể",
+            "C": "Số lượng người mua nhiều",
+            "D": "Mua cho nhu cầu cá nhân"
+          },
+          "source": "Chương 4 / Câu 9",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c4-q10",
+          "number": 10,
+          "text": "Cấu trúc các thành tố cấu thành hành vi ứng xử của khách hàng bao gồm các yếu tố, ngoại trừ:",
+          "options": {
+            "A": "Tri thức",
+            "B": "Thiên hướng hành động",
+            "C": "Động cơ",
+            "D": "Tình cảm"
+          },
+          "source": "Chương 4 / Câu 10",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c4-q11",
+          "number": 11,
+          "text": "Thành tốnào KHÔNG phải là thành tố cơ bản của thị trường?",
+          "options": {
+            "A": "Công chúng",
+            "B": "Cung",
+            "C": "Cầu",
+            "D": "Giá"
+          },
+          "source": "Chương 4 / Câu 11",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c4-q12",
+          "number": 12,
+          "text": "Trong quá trình quyết định mua, bước nào giúp khách hàng nhận ra sự cần thiết của một sản phẩm?",
+          "options": {
+            "A": "Đánh giá phương án",
+            "B": "Quyết định mua",
+            "C": "Tìm kiếm thông tin",
+            "D": "Nhu cầu được cảm nhận"
+          },
+          "source": "Chương 4 / Câu 12",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c4-q13",
+          "number": 13,
+          "text": "Một bước trong quá trình quyết định mua của khách hàng- người tiêu dùng là:",
+          "options": {
+            "A": "Tìm kiếm nhà cung cấp",
+            "B": "Gửi đơn đặt hàng",
+            "C": "Đánh giá các phương án",
+            "D": "Thỏa mãn nhu cầu"
+          },
+          "source": "Chương 4 / Câu 13",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c4-q14",
+          "number": 14,
+          "text": "Thị trường bao gồm nhiều người bán, nhiều người mua và tính đồng nhất của sản phẩm?",
+          "options": {
+            "A": "Thị trường được cung",
+            "B": "Thị trường cạnh tranh hoàn hảo",
+            "C": "Thị trường độc quyền",
+            "D": "Thị trường cạnh tranh độc quyền"
+          },
+          "source": "Chương 4 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c4-q15",
+          "number": 15,
+          "text": "Yếu tố nào sau đây thuộc nhóm các yếu tố cá nhân ảnh hưởng đến hành vi mua của khách hàng?",
+          "options": {
+            "A": "Nghề nghiệp",
+            "B": "Tầng lớp xã hội",
+            "C": "Học tập",
+            "D": "Gia đình"
+          },
+          "source": "Chương 4 / Câu 15",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c4-q16",
+          "number": 16,
+          "text": "Các nhà làm marketing (marketer) định nghĩa thị trường là:",
+          "options": {
+            "A": "Tập hợp những người mua và nhà cung ứng thực tế hoặc tiềm năng của một loại sản phẩm nào đó",
+            "B": "Một nơi người mua và người bán tụ họp để trao đổi hàng hóa và dịch vụ",
+            "C": "Tập hợp những người bán và người mua thực tế.",
+            "D": "Tập hợp những người mua và người bán giao dịch với nhau về một hàng hóa và dịch vụ nào đó"
+          },
+          "source": "Chương 4 / Câu 16",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c4-q17",
+          "number": 17,
+          "text": "Yếu tố nào sau đây thuộc nhóm các yếu tố “tâm lý” ảnh hưởng đến hành vi mua của khách hàng?",
+          "options": {
+            "A": "Gia đình",
+            "B": "Cách sống",
+            "C": "Học tập",
+            "D": "Tầng lớp xã hội"
+          },
+          "source": "Chương 4 / Câu 17",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c4-q18",
+          "number": 18,
+          "text": "Yếu tố nào sau đây thuộc nhóm các yếu tố “xã hội” ảnh hưởng đến hành vi mua của khách hàng?",
+          "options": {
+            "A": "Tầng lớp xã hội",
+            "B": "Vai trò và vị thế",
+            "C": "Nghề nghiệp",
+            "D": "Học tập"
+          },
+          "source": "Chương 4 / Câu 18",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c4-q19",
+          "number": 19,
+          "text": "Các yếu tố xác định thị trường:",
+          "options": {
+            "A": "Bán ở đâu, mua bao nhiêu, mua thế nào, ai mua, mua cái gì, tại sao mua?",
+            "B": "Mua cái gì, ai mua, tại sao mua, mua như thế nào, mua bao nhiêu, mua ở đâu?",
+            "C": "Mua ở đâu, mua bao nhiêu, mua thế nào, ai mua, bán cái gì, tại sao bán?"
+          },
+          "source": "Chương 4 / Câu 19",
+          "answer": "B",
+          "explanation": "Bài giảng TMU xác định sáu yếu tố từ góc độ người mua: đối tượng, người mua, mục đích, cách thức, số lượng và địa điểm mua. B bao quát đủ sáu yếu tố trong ba phương án gốc."
+        },
+        {
+          "id": "marketing-can-ban-c4-q20",
+          "number": 20,
+          "text": "Yếu tố nào thuộc nhóm “Tâm lý” ảnh hưởng đến hành vi mua hàng của khách hàng?",
+          "options": {
+            "A": "Thu nhập",
+            "B": "Động cơ",
+            "C": "Tầng lớp xã hội",
+            "D": "Công nghệ"
+          },
+          "source": "Chương 4 / Câu 20",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c4-q21",
+          "number": 21,
+          "text": "Thị trường bao gồm một tập xác định người tiêu dùng có một vài mối quan tâm, có đủ thu nhập, gần gũi và có điều kiện tham gia với một sự chào hàng của doanh nghiệp là:",
+          "options": {
+            "A": "Thị trường khả hiệu lực",
+            "B": "Thị trường tiềm năng",
+            "C": "Thị trường hiện hữu",
+            "D": "Thị trường hữu hiệu"
+          },
+          "source": "Chương 4 / Câu 21",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c4-q22",
+          "number": 22,
+          "text": "Khi mua hàng, khách hàng có mức độ cân nhắc khi mua lớn nhưng họ không thấy sự khác biệt nhiều giữa các nhãn hiệu, khách hàng đang thực hiện hành vi mua nào?",
+          "options": {
+            "A": "Hành vi mua theo thói quen",
+            "B": "Hành vi mua làm giảm trái nghịch",
+            "C": "Hành vi mua tìm kiếm sự đa dạng",
+            "D": "Hành vi mua phức tạp"
+          },
+          "source": "Chương 4 / Câu 22",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c4-q23",
+          "number": 23,
+          "text": "Khách hàng có thế có nhiều vai trò trong mua sắm, khi khách hàng nhận trực tiếp giá trị của sản phẩm, họ có vai trò:",
+          "options": {
+            "A": "Người sử dụng",
+            "B": "Người quyết định",
+            "C": "Người khởi xướng",
+            "D": "Người mua"
+          },
+          "source": "Chương 4 / Câu 23",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "chuong-5",
+      "title": "Chương 5",
+      "questions": [
+        {
+          "id": "marketing-can-ban-c5-q01",
+          "number": 1,
+          "text": "Marketing phân biệt được hiểu là:",
+          "options": {
+            "A": "Có thể làm tăng doanh số bán ra so với áp dụng marketing không phân biệt.",
+            "B": "Một doanh nghiệp quyết định hoạt động trong một đoạn thị trường và thiết kế chương trình marketing cho đoạn thị trường đó.",
+            "C": "Một doanh nghiệp quyết định hoạt động trong một số đoạn thị trường và thiết kế chương trình marketing-mix cho riêng từng đoạn thị trường đó",
+            "D": "Có thể làm tăng chi phí so với marketing không phân biệt"
+          },
+          "source": "Chương 5 / Câu 1",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c5-q02",
+          "number": 2,
+          "text": "Công ty G khẳng định rằng bước đầu tiên trong việc đa dạng hóa sản phẩm phải là sản xuất các loại dầu gội sử dụng cho những người có mái tóc khô, bình thường hoặc có dầu, công ty cho rằng thanh niên thích loại dầu dùng cho loại tóc dầu và đoạn thị trường này là những thanh niên trong độ tuổi 15-17. Nếu công ty chọn đoạn thị trường này sẽ hữu ích vì nó có tính chất nào sau đây, ngoại trừ:",
+          "options": {
+            "A": "Tính khả thi",
+            "B": "Tính khả hữu hiệu",
+            "C": "Tính độc đáo",
+            "D": "Tính xác đáng"
+          },
+          "source": "Chương 5 / Câu 2",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c5-q03",
+          "number": 3,
+          "text": "Nếu doanh nghiệp quyết định bỏ qua những khác biệt của các đoạn thị trường và thâm nhập toàn bộ thị trường lớn với một sản phẩm thống nhất thì điều đó có nghĩa là doanh nghiệp thực hiện marketing:",
+          "options": {
+            "A": "Thống nhất",
+            "B": "Mục tiêu",
+            "C": "Đa dạng hóa",
+            "D": "Không phân biệt"
+          },
+          "source": "Chương 5 / Câu 3",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c5-q04",
+          "number": 4,
+          "text": "... là việc xây dựng các chương trình marketing tương ứng với mỗi phân đoạn thị trường được lựa chọn của doanh nghiệp nhằm phát huy lợi thế cạnh tranh của doanh nghiệp.",
+          "options": {
+            "A": "Lựa chọn thị trường mục tiêu",
+            "B": "Marketing mục tiêu",
+            "C": "Phân đoạn thị trường",
+            "D": "Định vị thị trường"
+          },
+          "source": "Chương 5 / Câu 4",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c5-q05",
+          "number": 5,
+          "text": "Đâu là căn cứ xác định marketing hỗn hợp:",
+          "options": {
+            "A": "Nhà cung ứng",
+            "B": "Chu kỳ sống sản phẩm",
+            "C": "Đối thủ cạnh tranh",
+            "D": "Nhà sản xuất"
+          },
+          "source": "Chương 5 / Câu 5",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c5-q06",
+          "number": 6,
+          "text": "Đoạn thị trường được hiểu là một nhóm ... có phản ứng như nhau đối với một tập hợp những kích thích marketing, ngoại trừ:",
+          "options": {
+            "A": "người tiêu dùng",
+            "B": "khách hàng",
+            "C": "công chúng",
+            "D": "doanh nghiệp"
+          },
+          "source": "Chương 5 / Câu 6",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c5-q07",
+          "number": 7,
+          "text": "Một doanh nghiệp có quy mô nhỏ, năng lực không lớn, kinh doanh một sản phẩm mới trên một thị trường không đồng nhất nên chọn:",
+          "options": {
+            "A": "Marketing phát triển sản phẩm",
+            "B": "Marketing tập trung",
+            "C": "Marketing không phân biệt",
+            "D": "Marketing phân biệt"
+          },
+          "source": "Chương 5 / Câu 7",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c5-q08",
+          "number": 8,
+          "text": "Cùng với việc phân đoạn thị trường, người ta phải tạo ra một ... cho mỗi lĩnh vực sao cho nó có thể đáp ứng hoàn hảo các nhu cầu của mỗi người tiêu thụ.",
+          "options": {
+            "A": "chương trình phân phối",
+            "B": "chương trình quảng cáo",
+            "C": "chương trình marketing",
+            "D": "phương pháp định giá"
+          },
+          "source": "Chương 5 / Câu 8",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c5-q09",
+          "number": 9,
+          "text": "Nội dung nào KHÔNG thuộc nội dung của chiến lược marketing:",
+          "options": {
+            "A": "Lập kế hoạch marketing",
+            "B": "Phát triển hoạt động marketing",
+            "C": "Đánh giá mức độ hấp dẫn của đoạn thị trường mục tiêu",
+            "D": "Phân tích marketing"
+          },
+          "source": "Chương 5 / Câu 9",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c5-q10",
+          "number": 10,
+          "text": "... là logic marketing mà doanh nghiệp hy vọng nhờ có nó để tạo ra giá trị khách hàng và đạt được các mối quan hệ khách hàng có lợi.",
+          "options": {
+            "A": "Chương trình marketing",
+            "B": "Chiến lược marketing",
+            "C": "Marketing mục tiêu",
+            "D": "Đoạn thị trường"
+          },
+          "source": "Chương 5 / Câu 10",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c5-q11",
+          "number": 11,
+          "text": "Điều kiện nào sau đây KHÔNG phải là tiêu chí đánh giá mức độ hấp dẫn của đoạn thị trường?",
+          "options": {
+            "A": "Mức cạnh tranh thị trường",
+            "B": "Phù hợp với ý muốn của công ty",
+            "C": "Quy mô thị trường",
+            "D": "Sức tăng trưởng thị trường"
+          },
+          "source": "Chương 5 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c5-q12",
+          "number": 12,
+          "text": "Định vị thị trường là gì?",
+          "options": {
+            "A": "Quá trình xây dựng giá trị thương hiệu trong tâm trí khách hàng",
+            "B": "Quá trình mở rộng thị phần",
+            "C": "Quá trình xác định phân khúc khách hàng",
+            "D": "Quá trình xác định giá bán sản phẩm"
+          },
+          "source": "Chương 5 / Câu 12",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c5-q13",
+          "number": 13,
+          "text": "Muốn đạt được thành công, công ty phải nhận biết được ... hấp dẫn và cố gắng phục vụ nó tốt hơn đối thủ cạnh tranh.",
+          "options": {
+            "A": "chương trình marketing",
+            "B": "đoạn thị trường",
+            "C": "sản phẩm",
+            "D": "tập người bán"
+          },
+          "source": "Chương 5 / Câu 13",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c5-q14",
+          "number": 14,
+          "text": "Đáp ứng các lợi ích và đặc tính sản phẩm của khách hàng mục tiêu, công ty đang sử dụng định vị (khác biệt hóa) nào:",
+          "options": {
+            "A": "Hình ảnh",
+            "B": "Sản phẩm",
+            "C": "Dịch vụ",
+            "D": "Nhân sự"
+          },
+          "source": "Chương 5 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c5-q15",
+          "number": 15,
+          "text": "Trong phân đoạn thị trường, tiêu thức nào KHÔNG thuộc nhóm tiêu thức “nhân khẩu học”:",
+          "options": {
+            "A": "Tuổi tác",
+            "B": "Lối sống",
+            "C": "Nghề nghiệp",
+            "D": "Giới tính"
+          },
+          "source": "Chương 5 / Câu 15",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c5-q16",
+          "number": 16,
+          "text": "Điểm khác biệt giữa chiến lược marketing tập trung và marketing đại trà là gì?",
+          "options": {
+            "A": "Marketing tập trung là tập trung vào khách hàng còn marketing đại trà hướng tới với tất cả khách hàng",
+            "B": "Marketing tập trung hiện đại hơn so với marketing đại trà",
+            "C": "Marketing đại trà giúp tối ưu chi phí hơn marketing tập trung",
+            "D": "Marketing tập trung hướng vào một phân khúc thị trường cụ thể còn marketing đại trà hướng tới tất cả khách hàng"
+          },
+          "source": "Chương 5 / Câu 16",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c5-q17",
+          "number": 17,
+          "text": "Trong thông báo tuyển sinh năm học 2010 của trường Đại Học A có câu: “Trải qua hơn 15 năm từ khi thành lập đến nay, Đại học A luôn lấy việc đảm bảo chất lượng đào tạo làm trọng”. Câu nói này cótác dụng:",
+          "options": {
+            "A": "Định vị hình ảnh",
+            "B": "Lựa chọn thị trường mục tiêu",
+            "C": "Phân tích tình thế",
+            "D": "Phân đoạn thị trường"
+          },
+          "source": "Chương 5 / Câu 17",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c5-q18",
+          "number": 18,
+          "text": "Vị thế của sản phẩm trên thị trường là mức độ đánh giá của ... về các thuộc tính quan trọng của nó.",
+          "options": {
+            "A": "khách hàng",
+            "B": "công chúng",
+            "C": "nhà sản xuất",
+            "D": "đối thủ cạnh tranh"
+          },
+          "source": "Chương 5 / Câu 18",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c5-q19",
+          "number": 19,
+          "text": "Sự trung thành của người tiêu dùng đối với kem đánh răng P/S có thể làm cơ sở cho việc phân đoạn thị trường. Sự trung thành là một ví dụ về phân đoạn thị trường theo tiêu thức:",
+          "options": {
+            "A": "Nhân khẩu học",
+            "B": "Hành vi ứng xử",
+            "C": "Địa dư",
+            "D": "Phác đồ tâm lý"
+          },
+          "source": "Chương 5 / Câu 19",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c5-q20",
+          "number": 20,
+          "text": "Bước nào dưới đây KHÔNG thuộc một trong các bước của marketing mục tiêu:",
+          "options": {
+            "A": "Định vị thị trường",
+            "B": "Lựa chọn thị trường mục tiêu",
+            "C": "Phân đoạn thị trường",
+            "D": "Soạn thảo chính sách sản phẩm"
+          },
+          "source": "Chương 5 / Câu 20",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c5-q21",
+          "number": 21,
+          "text": "Bước nào KHÔNG nằm trong quy trình soạn thảo chiến lược marketing?",
+          "options": {
+            "A": "Hoạch định chiến lược marketing",
+            "B": "Xác định mục tiêu chiến lược marketing",
+            "C": "Phân tích tình thế chiến lược marketing",
+            "D": "Xác định thị trường mục tiêu"
+          },
+          "source": "Chương 5 / Câu 21",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c5-q22",
+          "number": 22,
+          "text": "Công ty thực hiện một chương trình marketing - mix cho từng cá nhân riêng lẻ, công ty đang thực hiện chiến lược:",
+          "options": {
+            "A": "Marketing không phân biệt",
+            "B": "Marketing phân biệt",
+            "C": "Marketing tập trung",
+            "D": "Marketing cá nhân hóa"
+          },
+          "source": "Chương 5 / Câu 22",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "chuong-6",
+      "title": "Chương 6",
+      "questions": [
+        {
+          "id": "marketing-can-ban-c6-q01",
+          "number": 1,
+          "text": "Sản phẩm hỗn hợp được phản ánh qua:",
+          "options": {
+            "A": "Đơn vị độ lớn, giá cả, vẻ bề ngoài và các thuộc tính khác.",
+            "B": "Chiều rộng, chiều sâu, chiều dài, mức độ hài hòa",
+            "C": "Sự phân giải về số lượng các mặt hàng, thành phần theo một tiêu thức nhất định.",
+            "D": "Tổng số các đơn vị sản phẩm cụ thể được chào bán trong từng mặt hàng riêng của một chủng loại."
+          },
+          "source": "Chương 6 / Câu 1",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c6-q02",
+          "number": 2,
+          "text": "Khi máy tính ra đời thay thế cho sản phẩm máy đánh chữ truyền thống thì sản phẩm máy tính được gọi là:",
+          "options": {
+            "A": "Sản phẩm mới nguyên tác",
+            "B": "Sản phẩm mới kĩ thuật",
+            "C": "Sản phẩm mới nguyên mẫu",
+            "D": "Sản phẩm mới tính năng"
+          },
+          "source": "Chương 6 / Câu 2",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c6-q03",
+          "number": 3,
+          "text": "Các loại sản phẩm mới:",
+          "options": {
+            "A": "Sản phẩm mới nguyên tác, sản phẩm mới cải tiến, sản phẩm mới nguyên mẫu.",
+            "B": "Sản phẩm mới tính năng, sản phẩm mới chất lượng, sản phẩm mới kĩ thuật.",
+            "C": "Sản phẩm mới nguyên tác, sản phẩm mới chất lượng, sản phẩm mới kĩ thuật.",
+            "D": "Sản phẩm mới tính năng, sản phẩm mới cải tiến, sản phẩm mới nguyên mẫu."
+          },
+          "source": "Chương 6 / Câu 3",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c6-q04",
+          "number": 4,
+          "text": "Chu kỳ sống sản phẩm được chia làm 4 giai đoạn với trật tự như sau:",
+          "options": {
+            "A": "Phát triển sản phẩm, Triển khai, Bão hòa, Suy thoái",
+            "B": "Xâm nhập, Phát triển sản phẩm, Chín muồi, Suy thoái",
+            "C": "Xâm nhập, Triển khai, Chín muồi, Suy thoái",
+            "D": "Triển khai, Tăng trưởng, Bão hòa, Suy thoái"
+          },
+          "source": "Chương 6 / Câu 4",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c6-q05",
+          "number": 5,
+          "text": "Phát biểu nào sau đây là đúngnhất:",
+          "options": {
+            "A": "Tuyến sản phẩm là tập hợp các đơn vị sản phẩm mà một tổ chức hay một người bán có thể tung ra thị trường để phục vụ khách hàng.",
+            "B": "Tuyến sản phẩm là nhóm các sản phẩm mà một tổ chức hay một người bán có thể tung ra thị trường để phục vụ khách hàng.",
+            "C": "Tuyến sản phẩm là nhóm các sản phẩm có quan hệ chặt chẽ với nhau, do thực hiện một chức năng tương tự hoặc được bán cho cùng một nhóm người tiêu dùng hoặc qua cùng một kênh hoặc cùng khung giá nhất định.",
+            "D": "Tuyến sản phẩm là các đối tượng được cung ứng chào hàng cho một thị trường để tạo ra sự chú ý, đạt tới việc mua và tiêu dùng nhằm thỏa mãn một nhu cầu hoặc mong muốn nào đó."
+          },
+          "source": "Chương 6 / Câu 5",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c6-q06",
+          "number": 6,
+          "text": "Bước nào dưới đây KHÔNG thuộc một trong các bước phát triển sản phẩm mới:",
+          "options": {
+            "A": "Phân tích chi phí",
+            "B": "Soạn thảo dự án và thẩm định",
+            "C": "Hình thành ý tưởng",
+            "D": "Soạn thảo chiến lược marketing"
+          },
+          "source": "Chương 6 / Câu 6",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c6-q07",
+          "number": 7,
+          "text": "... là sản phẩm người tiêu dùng trong quá trình lựa chọn và mua thường xuyên so sánh, cân nhắc các chỉ tiêu công dụng, chất lượng, mức giá và cấu hình bên ngoài.",
+          "options": {
+            "A": "Sản phẩm lựa chọn",
+            "B": "Sản phẩm giống nhau",
+            "C": "Sản phẩm thiết yếu",
+            "D": "Sản phẩm xa xỉ"
+          },
+          "source": "Chương 6 / Câu 7",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c6-q08",
+          "number": 8,
+          "text": "Phát biểu nào sau đây KHÔNG chính xác:",
+          "options": {
+            "A": "Quyết định về chất lượng sản phẩm là mở rộng dải chất lượng sản phẩm để đáp ứng các mức nhu cầu khác nhau của các tập khách hàng khác nhau.",
+            "B": "Quyết định về chất lượng sản phẩm là biến đổi các đặc tính chất lượng sản phẩm theo hướng tiếp cận và thích ứng với nhu cầu thị trường.",
+            "C": "Quyết định về chất lượng sản phẩm là biến đổi các đặc tính chất lượng để sản phẩm tốt nhất có thể.",
+            "D": "Quyết định về chất lượng sản phẩm có thể là tăng chất lượng hoặc giảm chất lượng sản phẩm theo hướng đáp ứng nhu cầu thị trường."
+          },
+          "source": "Chương 6 / Câu 8",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c6-q09",
+          "number": 9,
+          "text": "Phát biểu nào sau đây là đúng nhất:",
+          "options": {
+            "A": "Chu kỳ sống sản phẩm là biên độ dao động theo thời gian phản ánh mức độ chấp nhận của khách hàng đối với sản phẩm trong điều kiện giao dịch nhất định.",
+            "B": "Chu kỳ sống sản phẩm là quãng thời gian sản phẩm tồn tại trên thị trường kể từ khi sản phẩm được lên ý tưởng tới khi bị đào thải khỏi thị trường.",
+            "C": "Chu kỳ sống sản phẩm là quãng thời gian sản phẩm tồn tại trên thị trường kể từ khi sản phẩm được thương mại hóa tới khi bị đào thải khỏi thị trường.",
+            "D": "Chu kỳ sống sản phẩm là quãng thời gian phản ánh mức độ chấp nhận của khách hàng đối với sản phẩm trên thị trường kể từ khi sản phẩm được thương mại hóa tới khi bị đào thải khỏi thị trường."
+          },
+          "source": "Chương 6 / Câu 9",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c6-q10",
+          "number": 10,
+          "text": "Một công ty chuyên kinh doanh đồ uống nước trái cây hữu cơ muốn mở rộng danh mục sản phẩm bằng cách phát triển một vị nước trái cây mới. Công ty đang quyết định về chủng loại sản phẩm theo hướng nào:",
+          "options": {
+            "A": "Bổ sung mặt hàng cho chủng loại sản phẩm.",
+            "B": "Phát triển chủng loại hướng lên trên",
+            "C": "Phát triển chủng loại hướng xuống dưới",
+            "D": "Phát triển chủng loại theo cả hai hướng"
+          },
+          "source": "Chương 6 / Câu 10",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c6-q11",
+          "number": 11,
+          "text": "Đây là giai đoạn mà doanh nghiệp nỗ lực truyền thông về sản phẩm nhằm hình thành nhận thức về sản phẩm/thương hiệu:",
+          "options": {
+            "A": "Thương mại hóa",
+            "B": "Phát triển",
+            "C": "Triển khai",
+            "D": "Phát triển sản phẩm"
+          },
+          "source": "Chương 6 / Câu 11",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c6-q12",
+          "number": 12,
+          "text": "Sản phẩm chuyên biệt có đặc điểm gì?",
+          "options": {
+            "A": "Là những sản phẩm có giá rẻ nhất trên thị trường",
+            "B": "Người mua sẵn sàng bỏ nhiều công sức để tìm kiếm",
+            "C": "Không cần phải so sánh giữa các sản phẩm khác nhau",
+            "D": "Không cần đến các chiến lược marketing để thu hút khách hàng"
+          },
+          "source": "Chương 6 / Câu 12",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c6-q13",
+          "number": 13,
+          "text": "Đây là giai đoạn mà: Doanh số tăng nhanh, phạm vi tiếp cận thị trường được mở rộng, chi phí marketing trung bình, lợi nhuận tăng, khách hàng là người tiêu dùng chấp nhận sớm, cạnh tranh tăng.",
+          "options": {
+            "A": "Bão hòa",
+            "B": "Suy thoái",
+            "C": "Triển khai",
+            "D": "Tăng trưởng"
+          },
+          "source": "Chương 6 / Câu 13",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c6-q14",
+          "number": 14,
+          "text": "Sản phẩm/dịch vụ công nghiệp thường được phân loại thành 3 loại như sau:",
+          "options": {
+            "A": "Nguyên vật liệu và linh kiện; Sản phẩm chuyên biệt; Tư liệu sản xuất",
+            "B": "Nguyên vật liệu và linh kiện; Tư liệu sản xuất; Vật liệu phụ và dịch vụ",
+            "C": "Tư liệu sản xuất; Máy móc thiết bị; Nguyên vật liệu và linh kiện",
+            "D": "Nguyên vật liệu và linh kiện; Tư liệu sản xuất; Sản phẩm lựa chọn."
+          },
+          "source": "Chương 6 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c6-q15",
+          "number": 15,
+          "text": "Theo Philip Kotler, sản phẩm là:",
+          "options": {
+            "A": "Là đối tượng được cung ứng chào hàng cho một thị trường để tạo ra sự chú ý, đạt tới việc mua và tiêu dùng nhằm thỏa mãn một nhu cầu hoặc mong muốn nào đó.",
+            "B": "Là những cái gì có thể cung cấp cho thị trường, do thị trường đòi hỏi và thỏa mãn được nhu cầu thị trường.",
+            "C": "Hàng hóa mang giá trị và giá trị sử dụng.",
+            "D": "Hàng hóa mang giá trị sử dụng."
+          },
+          "source": "Chương 6 / Câu 15",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c6-q16",
+          "number": 16,
+          "text": "Các quyết định về sản phẩm hỗn hợp, ngoại trừ:",
+          "options": {
+            "A": "Hạn chế/bổ sung chủng loại",
+            "B": "Thiết lập cơ cấu chủng loại",
+            "C": "Biến đổi chất lượng chủng loại",
+            "D": "Biến thể chủng loại"
+          },
+          "source": "Chương 6 / Câu 16",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c6-q17",
+          "number": 17,
+          "text": "Khi công ty ABC đưa ra sản phẩm sữa tiệt trùng có hương vị mới, theo cách phân loại sản phẩm mới đã học, đó là sản phẩm mới loại nào?",
+          "options": {
+            "A": "Sản phẩm mới tính năng",
+            "B": "Sản phẩm mới nguyên tác",
+            "C": "Sản phẩm mới kĩ thuật",
+            "D": "Sản phẩm mới cải tiến"
+          },
+          "source": "Chương 6 / Câu 17",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c6-q18",
+          "number": 18,
+          "text": "Quyết định nào dưới đây KHÔNG thuộc bước thương mại hóa sản phẩm:",
+          "options": {
+            "A": "Quyết định chào hàng ở đâu?",
+            "B": "Quyết định chào hàng khi nào?",
+            "C": "Quyết định chào hàng cho ai?",
+            "D": "Quyết định số lượng chào hàng?"
+          },
+          "source": "Chương 6 / Câu 18",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c6-q19",
+          "number": 19,
+          "text": "Các quyết định liên quan đến đơn vị sản phẩm, ngoại trừ:",
+          "options": {
+            "A": "Quyết định tổng số các đơn vị sản phẩm cụ thể được chào bán trong từng mặt hàng riêng của một chủng loại",
+            "B": "Quyết định về dán nhãn và logo",
+            "C": "Quyết định về thiết kế sản phẩm",
+            "D": "Quyết định về các tính năng của sản phẩm"
+          },
+          "source": "Chương 6 / Câu 19",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c6-q20",
+          "number": 20,
+          "text": "... là một chỉnh thể riêng biệt được đặc trưng bằng đơn vị độ lớn, giá cả, vẻ bề ngoài và các thuộc tính khác.",
+          "options": {
+            "A": "Đơn vị hạch toán",
+            "B": "Sản phẩm hiện hữu",
+            "C": "Sản phẩm",
+            "D": "Đơn vị sản phẩm"
+          },
+          "source": "Chương 6 / Câu 20",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c6-q21",
+          "number": 21,
+          "text": "Một công ty sản xuất sữa muốn kéo dài chu kỳ sống sản phẩm của dòng sữa tươi tiệt trùng. Họ nên làm gì?",
+          "options": {
+            "A": "Ra mắt bao bì mới và tung ra chiến dịch quảng cáo mạnh mẽ",
+            "B": "Thu hẹp hệ thống kênh phân phối",
+            "C": "Ngừng sản xuất sản phẩm hiện tại và tập trung vào sản phẩm mới",
+            "D": "Giữ nguyên sản phẩm mà không thay đổi chiến lược marketing"
+          },
+          "source": "Chương 6 / Câu 21",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c6-q22",
+          "number": 22,
+          "text": "... là sản phẩm mà người tiêu dùng thường hay mua, không cần đắn đo suy nghĩ và ít mất công sức để so sánh chúng với nhau.",
+          "options": {
+            "A": "Sản phẩm ngẫu hứng",
+            "B": "Sản phẩm thiết yếu",
+            "C": "Sản phẩm lựa chọn",
+            "D": "Sản phẩm tiện lợi"
+          },
+          "source": "Chương 6 / Câu 22",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c6-q23",
+          "number": 23,
+          "text": "Cấu trúc sản phẩm được xác định theo những cấp độ nào:",
+          "options": {
+            "A": "Sản phẩm hữu hình, sản phẩm thực và sản phẩm mở rộng.",
+            "B": "Sản phẩm cốt lõi, sản phẩm hiện hữu, sản phẩm gia tăng.",
+            "C": "Sản phẩm hữu hình, sản phẩm vô hình và sản phẩm thực.",
+            "D": "Sản phẩm hữu hình, sản phẩm vô hình và sản phẩm mở rộng."
+          },
+          "source": "Chương 6 / Câu 23",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "chuong-7",
+      "title": "Chương 7",
+      "questions": [
+        {
+          "id": "marketing-can-ban-c7-q01",
+          "number": 1,
+          "text": "Xe máy Wave Alpha 2022 bản tiêu chuẩn của Honda được hãng niêm yết giá bán là 17 890 000đ nhưng xe Wave RSX 2022 bản phanh đĩa vành nan hoa thì giá bán là 22.790.000 đ, đây là:",
+          "options": {
+            "A": "Định giá theo sản phẩm",
+            "B": "Định giá phân biệt",
+            "C": "Định giá tâm lý",
+            "D": "Định giá cho tuyến sản phẩm"
+          },
+          "source": "Chương 7 / Câu 1",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c7-q02",
+          "number": 2,
+          "text": "Công ty viễn thông A giảm giá cho những cuộc gọi vào ban đêm hoặc ngày nghỉ, ngày lễ tết, đó là biện pháp:",
+          "options": {
+            "A": "Định giá theo thời gian",
+            "B": "Định giá linh hoạt",
+            "C": "Định giá xúc tiến bán",
+            "D": "Định giá hai phần"
+          },
+          "source": "Chương 7 / Câu 2",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c7-q03",
+          "number": 3,
+          "text": "Phương pháp định giá chỉ dựa vào chi phí có nhiều hạn chế, ngoại trừ:",
+          "options": {
+            "A": "Không biết chắc là có bán được hết số sản phẩm dự tính ban đầu hay không.",
+            "B": "Không tính đến mức giá của đối thủ cạnh tranh.",
+            "C": "Doanh nghiệp có thể bị lỗ.",
+            "D": "Hạn chế sự cạnh tranh về giá."
+          },
+          "source": "Chương 7 / Câu 3",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c7-q04",
+          "number": 4,
+          "text": "Giá trị tiền tệ của sản phẩm được hình thành do sự tương tác thị trường giữa người bán và người mua được gọi là gì?",
+          "options": {
+            "A": "Giá kinh doanh",
+            "B": "Giá trị sở hữu",
+            "C": "Giá trị sử dụng",
+            "D": "Giá trị gia tăng"
+          },
+          "source": "Chương 7 / Câu 4",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c7-q05",
+          "number": 5,
+          "text": "Điều kiện nào được nêu ra dưới đây KHÔNG phải là điều kiện thuận lợi cho việc áp dụng chính sách giá: “Thâm nhập thị trường”:",
+          "options": {
+            "A": "Thị trường rất nhạy cảm về giá và giá thấp sẽ mở rộng thị trường.",
+            "B": "Chi phí sản xuất tăng lên khi sản lượng sản xuất gia tăng",
+            "C": "Chi phí phân phối giảm khi lượng hàng bán ra tăng lên",
+            "D": "Giá thấp làm nhụt chí của các đối thủ cạnh tranh hiện có và tiềm ẩn"
+          },
+          "source": "Chương 7 / Câu 5",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c7-q06",
+          "number": 6,
+          "text": "Bước nào dưới đây KHÔNG thuộc một trong các bước của quy trình định giá cơ bản:",
+          "options": {
+            "A": "Lựa chọn mục tiêu định giá",
+            "B": "Lựa chọn phương pháp định giá",
+            "C": "Lựa chọn khách hàng mục tiêu",
+            "D": "Lựa chọn mức giá"
+          },
+          "source": "Chương 7 / Câu 6",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c7-q07",
+          "number": 7,
+          "text": "Đường cầu về một sản phẩm:",
+          "options": {
+            "A": "Luôn cho thấy là khi giá càng cao thì lượng cầu càng tăng",
+            "B": "Luôn cho thấy là khi giá càng cao thì lượng cầu càng giảm.",
+            "C": "Luôn có chiều dốc xuống.",
+            "D": "Phản ánh mối quan hệ giữa giá bán và lượng cầu."
+          },
+          "source": "Chương 7 / Câu 7",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c7-q08",
+          "number": 8,
+          "text": "Phát biểu nào sau đây là KHÔNG chính xác:",
+          "options": {
+            "A": "Chi phí biến đổi là chi phí thay đổi theo sản lượng.",
+            "B": "Giá thành 1 đơn vị sản phẩm thường giảm khi sản lượng tăng lên.",
+            "C": "Chi phí cố định phân bổ cho 1 đơn vị sản phẩm sẽ giảm khi sản lượng tăng lên.",
+            "D": "Sản lượng tăng không làm thay đổi tổng chi phí biến đổi."
+          },
+          "source": "Chương 7 / Câu 8",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c7-q09",
+          "number": 9,
+          "text": "Khi một doanh nghiệp gặp khó khăn do cạnh tranh gay gắt hoặc do nhu cầu thị trường thay đổi quá đột ngột, không kịp ứng phó thì doanh nghiệp nên theo đuổi mục tiêu:",
+          "options": {
+            "A": "Dẫn đầu về thị phần",
+            "B": "Dẫn đầu về chất lượng",
+            "C": "Thoát hiểm",
+            "D": "Tối đa hoá lợi nhuận hiện thời"
+          },
+          "source": "Chương 7 / Câu 9",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c7-q10",
+          "number": 10,
+          "text": "Trong thực tế, người ta cho rằng phương pháp định giá dễ dàng nhưng không tính tới nhu cầu khách hàng và thị trường là:",
+          "options": {
+            "A": "Định giá theo cạnh tranh",
+            "B": "Định giá theo nguồn lực của công ty",
+            "C": "Định giá theo cảm nhận khách hàng",
+            "D": "Định giá theo chi phí"
+          },
+          "source": "Chương 7 / Câu 10",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c7-q11",
+          "number": 11,
+          "text": "Phát biểu nào sau đây chính xác nhất?",
+          "options": {
+            "A": "Với những sản phẩm tiêu dùng thiết yếu, doanh nghiệp nên sử dụng các biện pháp điều chỉnh giá giảm để khích lệ khách hàng tăng sức mua.",
+            "B": "Xây dựng chiến lược giá cho doanh nghiệp chỉ có nghĩa là xác định cho mỗi loại sản phẩm của doanh nghiệp một mức giá nhất định.",
+            "C": "Doanh nghiệp sẽ điều chỉnh giá bán khi đối thủ cạnh tranh giảm giá bán sản phẩm.",
+            "D": "Giá CIF là giá mà người bán phải chịu chi phí vận chuyển và chi phí bảo hiểm hàng hoá đến nơi người mua lựa chọn."
+          },
+          "source": "Chương 7 / Câu 11",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c7-q12",
+          "number": 12,
+          "text": "Chính sách điều chỉnh giá bao gồm các điều chỉnh sau, ngoại trừ:",
+          "options": {
+            "A": "Định giá tâm lý",
+            "B": "Định giá thâm nhập",
+            "C": "Định giá theo thời gian",
+            "D": "Định giá theo vùng địa lý"
+          },
+          "source": "Chương 7 / Câu 12",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c7-q13",
+          "number": 13,
+          "text": "Phát biểu nào sau đây KHÔNG chính xác?",
+          "options": {
+            "A": "Giá là yếu tố duy nhất tạo ra doanh thu còn các yếu tố khác thể hiện chi phí.",
+            "B": "Giá là yếu tố duy nhất trong hệ thống Marketing mix tạo ra doanh thu còn các yếu tố khác thể hiện chi phí.",
+            "C": "Giá là yếu tố ảnh hưởng đến quyết định mua của khách hàng.",
+            "D": "Giá là một yếu tố quan trọng hợp thành khái niệm - chất lượng mặt hàng"
+          },
+          "source": "Chương 7 / Câu 13",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c7-q14",
+          "number": 14,
+          "text": "Khi sản phẩm của doanh nghiệp có những khác biệt so với những sản phẩm cạnh tranh và sự khác biệt này được khách hàng chấp nhận thì doanh nghiệp nên:",
+          "options": {
+            "A": "Định giá thấp hơn sản phẩm cạnh tranh",
+            "B": "Định giá theo cảm nhận khách hàng.",
+            "C": "Định giá theo chi phí sản xuất",
+            "D": "Định giá cao hơn sản phẩm cạnh tranh"
+          },
+          "source": "Chương 7 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c7-q15",
+          "number": 15,
+          "text": "…. là định giá cao cho sản phẩm mới nhằm tối đa hóa doanh thu từ các phân khúc thị trường sẵn sàng trả giá cao; công ty có thể nhận được mức lợi nhuận cao hơn mặc dù doanh số bán thấp hơn.",
+          "options": {
+            "A": "Định giá ngang bằng đối thủ cạnh tranh",
+            "B": "Phương pháp định giá dựa trên cảm nhận khách hàng.",
+            "C": "Định giá hớt váng sữa",
+            "D": "Chiến lược giá phân biệt theo phân khúc khách hàng"
+          },
+          "source": "Chương 7 / Câu 15",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c7-q16",
+          "number": 16,
+          "text": "Mua một bộ mỹ phẩm gồm phấn má, phấn mắt, son môi sẽ được mua với giá thấp hơn nếu mua các sản phẩm đó riêng lẻ. Đó chính là do người bán định giá:",
+          "options": {
+            "A": "Cho những chủng loại hàng hoá",
+            "B": "Cho những hàng hoá phụ thêm",
+            "C": "Cho sản phẩm kèm theo bắt buộc",
+            "D": "Cho gói sản phẩm"
+          },
+          "source": "Chương 7 / Câu 16",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c7-q17",
+          "number": 17,
+          "text": "Nhân tố nào sau đây KHÔNG phải nhân tố bên trong ảnh hưởng đến quyết định về giá?",
+          "options": {
+            "A": "Chiến lược marketing hỗn hợp",
+            "B": "Chi phí sản xuất",
+            "C": "Các mục tiêu marketing",
+            "D": "Tình hình cạnh tranh"
+          },
+          "source": "Chương 7 / Câu 17",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c7-q18",
+          "number": 18,
+          "text": "…là điểm tại đó mức doanh thu tương ứng với mức bán hàng nhất định đủ bù đắp các chi phí (cố định và thay đổi) của quá trình sản xuất và thực hiện sản phẩm.",
+          "options": {
+            "A": "Giá bù đắp chi phí",
+            "B": "Giá thành",
+            "C": "Điểm đóng cửa",
+            "D": "Điểm hòa vốn"
+          },
+          "source": "Chương 7 / Câu 18",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c7-q19",
+          "number": 19,
+          "text": "Trong điều kiện thị trường nào, chính sách định giá thâm nhập thị trường sẽ là lựa chọn tối ưu cho một doanh nghiệp mới tham gia thị trường?",
+          "options": {
+            "A": "Thị trường có độ co giãn của cầu theo giá thấp và chi phí sản xuất giảm khi tăng khối lượng bán.",
+            "B": "Thị trường có độ co giãn của cầu theo giá thấp và chi phí sản xuất không thay đổi khi tăng khối lượng bán.",
+            "C": "Thị trường có độ co giãn của cầu theo giá cao và chi phí sản xuất tăng khi tăng khối lượng bán.",
+            "D": "Thị trường có độ co giãn của cầu theo giá cao và chi phí sản xuất giảm khi tăng khối lượng bán."
+          },
+          "source": "Chương 7 / Câu 19",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c7-q20",
+          "number": 20,
+          "text": "Chính sách giá cho sản phẩm hỗn hợp bao gồm các loại sau, ngoại trừ:",
+          "options": {
+            "A": "Định giá gói sản phẩm",
+            "B": "Định giá theo dạng sản phẩm",
+            "C": "Định giá tuyến sản phẩm",
+            "D": "Định giá sản phẩm tùy chọn"
+          },
+          "source": "Chương 7 / Câu 20",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c7-q21",
+          "number": 21,
+          "text": "Cửa hàng giảm giá 20% cho sản phẩm áo dài nếu khách hàng có phiếu mua hàng để khuyến khích họ mua thường xuyên là loại biện pháp điều chỉnh giá:",
+          "options": {
+            "A": "Theo khách hàng",
+            "B": "Trợ giá",
+            "C": "Định giá xúc tiến",
+            "D": "Tâm lý"
+          },
+          "source": "Chương 7 / Câu 21",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c7-q22",
+          "number": 22,
+          "text": "Nhân tố nào sau đây KHÔNG phải nhân tố bên ngoài ảnh hưởng đến quyết định về giá?",
+          "options": {
+            "A": "Tình hình cạnh tranh",
+            "B": "Chính sách marketing hỗn hợp",
+            "C": "Các yếu tố môi trường vĩ mô",
+            "D": "Cầu thị trường mục tiêu"
+          },
+          "source": "Chương 7 / Câu 22",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "chuong-8",
+      "title": "Chương 8",
+      "questions": [
+        {
+          "id": "marketing-can-ban-c8-q01",
+          "number": 1,
+          "text": "Các chính sách phân phối chủ yếu:",
+          "options": {
+            "A": "Chính sách trung gian, Chính sách liên kết",
+            "B": "Chính sách kênh phân phối, Chính sách trung gian, Chính sách liên kết",
+            "C": "Chính sách kênh phân phối, Chính sách liên kết",
+            "D": "Chính sách kênh phân phối, Chính sách trung gian"
+          },
+          "source": "Chương 8 / Câu 1",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c8-q02",
+          "number": 2,
+          "text": "Trung gian phân phối bao gồm: ... ở giữa người sản xuất và người tiêu dùng cuối cùng tham gia trực tiếp hoặc không trực tiếp vào hoạt động lưu thông hàng hóa.",
+          "options": {
+            "A": "Cá nhân",
+            "B": "Nhóm người",
+            "C": "Tổ chức",
+            "D": "Cá nhân hoặc tổ chức"
+          },
+          "source": "Chương 8 / Câu 2",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c8-q03",
+          "number": 3,
+          "text": "Khái niệm Logistics:\nHoạt động lập kế hoạch, thực thi và ... dòng vật chất của nguyên liệu, hàng hóa và những thông tin liên quan từ nơi sản xuất đến nơi tiêu thụ để đáp ứng yêu cầu của khách hàng và đạt được mục tiêu lợi nhuận.",
+          "options": {
+            "A": "trao đổi",
+            "B": "thanh tra",
+            "C": "kiểm soát",
+            "D": "báo cáo kết quả"
+          },
+          "source": "Chương 8 / Câu 3",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c8-q04",
+          "number": 4,
+          "text": "Chính sách phân phối bao gồm một tổ hợp các định hướng, biện pháp và quy tắc hoạt động được thực hiện trong việc lựa chọn..., phân công nhiệm vụ marketing giữa các chủ thể khác nhau và các ứng xử cơ bản theo định hướng thỏa mãn nhu cầu thị trường.",
+          "options": {
+            "A": "Tổ chức",
+            "B": "Cá nhân",
+            "C": "Kênh phân phối",
+            "D": "Trung gian phân phối"
+          },
+          "source": "Chương 8 / Câu 4",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c8-q05",
+          "number": 5,
+          "text": "Chính sách liên kết bao gồm:",
+          "options": {
+            "A": "Phân phối không hạn chế; Phân phối đại lý đặc quyền; Phân phối chọn lọc",
+            "B": "Hệ thống marketing dọc; Hệ thống marketing ngang; Hệ thống phân phối đa kênh",
+            "C": "Thiết kế kênh phân phối; Quản lý kênh phân phối",
+            "D": "Chính sách kênh phân phối; Chính sách trung gian"
+          },
+          "source": "Chương 8 / Câu 5",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c8-q06",
+          "number": 6,
+          "text": "Vai trò của trung gian phân phối: giảm bớt các đầu mối; ... và xã hội hóa lao động; tăng tính thích ứng của hàng hóa.",
+          "options": {
+            "A": "gia tăng",
+            "B": "phù hợp",
+            "C": "chuyên môn hóa",
+            "D": "đáp ứng"
+          },
+          "source": "Chương 8 / Câu 6",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c8-q07",
+          "number": 7,
+          "text": "Các nhân tố ảnh hưởng đến phân phối gồm:",
+          "options": {
+            "A": "Đặc điểm khách hàng, doanh nghiệp",
+            "B": "Đặc điểm sản phẩm, môi trường, đối thủ cạnh tranh",
+            "C": "Đặc điểm khách hàng, trung gian, doanh nghiệp, sản phẩm, môi trường, đối thủ cạnh tranh",
+            "D": "Đặc điểm khách hàng, sản phẩm, trung gian"
+          },
+          "source": "Chương 8 / Câu 7",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c8-q08",
+          "number": 8,
+          "text": "Hệ thống marketing dọc (vertical marketing system – VMS) là: Kiểu cấu trúc kênh trong đó ..., nhà bán buôn, nhà bán lẻ hoạt động như một hệ thống đồng nhất.",
+          "options": {
+            "A": "môi giới",
+            "B": "đại lý",
+            "C": "nhà sản xuất",
+            "D": "khách hàng"
+          },
+          "source": "Chương 8 / Câu 8",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c8-q09",
+          "number": 9,
+          "text": "Chính sách trung gian bao gồm:",
+          "options": {
+            "A": "Thiết kế kênh phân phối; Quản lý kênh phân phối",
+            "B": "Chính sách kênh phân phối; Chính sách liên kết",
+            "C": "Phân phối không hạn chế; Phân phối đại lý đặc quyền; Phân phối chọn lọc",
+            "D": "Hệ thống marketing dọc; Hệ thống marketing ngang; Hệ thống phân phối đa kênh"
+          },
+          "source": "Chương 8 / Câu 9",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c8-q10",
+          "number": 10,
+          "text": "Thiết kế kênh phân phối bao gồm: Nghiên cứu ... dịch vụ khách hàng; Xác định mục tiêu và ràng buộc kênh; Xây dựng các phương án kênh; Đánh giá và lựa chọn kênh phân phối.",
+          "options": {
+            "A": "năng lực",
+            "B": "mối quan tâm",
+            "C": "thỏa mãn",
+            "D": "nhu cầu"
+          },
+          "source": "Chương 8 / Câu 10",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c8-q11",
+          "number": 11,
+          "text": "Khái niệm Phân phối đại lý đặc quyền: Chỉnh hợp đại lý đặc quyền bao hàm một hợp đồng hợp pháp xác định giữa chủ quyền và đại lý đặc quyền chỉ rõ ... mỗi bên.",
+          "options": {
+            "A": "đặc quyền",
+            "B": "vai trò",
+            "C": "nghĩa vụ và đặc quyền",
+            "D": "nghĩa vụ"
+          },
+          "source": "Chương 8 / Câu 11",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c8-q12",
+          "number": 12,
+          "text": "Chính sách kênh phân phối bao gồm:",
+          "options": {
+            "A": "Chính sách trung gian, Chính sách liên kết",
+            "B": "Phân phối không hạn chế; Phân phối đại lý đặc quyền; Phân phối chọn lọc",
+            "C": "Hệ thống marketing dọc; Hệ thống marketing ngang; Hệ thống phân phối đa kênh",
+            "D": "Thiết kế kênh phân phối; Quản lý kênh phân phối"
+          },
+          "source": "Chương 8 / Câu 12",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c8-q13",
+          "number": 13,
+          "text": "Trung gian phân phối là:",
+          "options": {
+            "A": "Bán buôn/ Bán lẻ",
+            "B": "Môi giới",
+            "C": "Bán buôn/bán lẻ/đại lý/môi giới",
+            "D": "Đại lý"
+          },
+          "source": "Chương 8 / Câu 13",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c8-q14",
+          "number": 14,
+          "text": "Phân phối trong marketing là những hoạt động đưa ... từ sản xuất đến tiêu dùng một cách hiệu quả, thỏa mãn mục tiêu của người mua và người bán.",
+          "options": {
+            "A": "sản phẩm",
+            "B": "thông tin",
+            "C": "chào hàng",
+            "D": "dịch vụ"
+          },
+          "source": "Chương 8 / Câu 14",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c8-q15",
+          "number": 15,
+          "text": "Các yếu tố cấu thành hệ phân phối bao gồm:",
+          "options": {
+            "A": "Người cung ứng và người tiêu dùng cuối cùng; Người trung gian; Hệ thống Logistics",
+            "B": "Người cung ứng và khách hàng; Người trung gian; Các đối thủ cạnh tranh",
+            "C": "Người cung ứng và người tiêu dùng cuối cùng; Người trung gian; Hệ thống thông tin thị trường, các dịch vụ mua và bán và các hoạt động yểm trợ khuếch trương.",
+            "D": "Người cung ứng và khách hàng; Người trung gian; Hệ thống thông tin thị trường."
+          },
+          "source": "Chương 8 / Câu 15",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c8-q16",
+          "number": 16,
+          "text": "Các loại hình Logistics:",
+          "options": {
+            "A": "Logistics bên ngoài; Logistics bên trong; Logistics ngược",
+            "B": "Dịch vụ vận tải hàng hải; Dịch vụ vận tải hàng không; Dịch vụ vận tải đường bộ",
+            "C": "Dịch vụ vận tải thuỷ nội địa; Dịch vụ vận tải hàng không; Dịch vụ vận tải đường sắt; Dịch vụ vận tải đường ống.",
+            "D": "Logistics bên ngoài; Logistics bên trong"
+          },
+          "source": "Chương 8 / Câu 16",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c8-q17",
+          "number": 17,
+          "text": "Có bao nhiêu dòng vận động trong kênh phân phối?",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "source": "Chương 8 / Câu 17",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c8-q18",
+          "number": 18,
+          "text": "Quản lý kênh phân phối bao gồm: Tuyển chọn thành viên kênh; Khuyến khích thành viên kênh; ... thành viên kênh; Điều chỉnh biến thể kênh.",
+          "options": {
+            "A": "đào tạo",
+            "B": "đánh giá",
+            "C": "kiểm tra",
+            "D": "thay đổi"
+          },
+          "source": "Chương 8 / Câu 18",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c8-q19",
+          "number": 19,
+          "text": "Hệ thống phân phối đa kênh là: Hệ thống trong đó một doanh nghiệp thành lập nên ... để tiếp cận nhiều phân khúc khách hàng hơn.",
+          "options": {
+            "A": "các mối quan hệ với khách hàng",
+            "B": "hai hoặc nhiều kênh marketing",
+            "C": "các mối quan hệ với tổ chức tài chính",
+            "D": "các mối quan hệ với các trung gian"
+          },
+          "source": "Chương 8 / Câu 19",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c8-q20",
+          "number": 20,
+          "text": "Trung gian phân phối có bao nhiêu chức năng?",
+          "options": {
+            "A": "8",
+            "B": "7",
+            "C": "5",
+            "D": "6"
+          },
+          "source": "Chương 8 / Câu 20",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c8-q21",
+          "number": 21,
+          "text": "Các chức năng của hệ thống Logistics:",
+          "options": {
+            "A": "Vận chuyển",
+            "B": "Lưu kho, Quản lý hàng tồn kho, Vận chuyển, Quản lý thông tin hậu cần",
+            "C": "Lưu kho, Quản lý hàng tồn kho",
+            "D": "Quản lý thông tin hậu cần"
+          },
+          "source": "Chương 8 / Câu 21",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c8-q22",
+          "number": 22,
+          "text": "Khái niệm quản trị chuỗi cung ứng: Quản lý các dòng chảy (bao gồm cả xuôi chiều và ngược chiều) của nguyên liệu, hàng hóa và những thông tin liên quan giữa các..., doanh nghiệp, nhà phân phối và người tiêu dùng cuối cùng.",
+          "options": {
+            "A": "nhà cung cấp",
+            "B": "trung gian",
+            "C": "đối tác",
+            "D": "khách hàng công nghiệp"
+          },
+          "source": "Chương 8 / Câu 22",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c8-q23",
+          "number": 23,
+          "text": "Mô hình kênh phân phối một cấp hàng tiêu dùng:",
+          "options": {
+            "A": "Nhà sản xuất/ Nhà nhập khẩu – Nhà môi giới / Đại lý/ Nhà bán lẻ - Người tiêu dùng",
+            "B": "Nhà sản xuất/ Nhà nhập khẩu – Bán lẻ - Người tiêu dùng",
+            "C": "Nhà sản xuất/ Nhà nhập khẩu – Bán buôn/Bán lẻ - Người tiêu dùng",
+            "D": "Nhà sản xuất/ Nhà nhập khẩu – Bán buôn - Người tiêu dùng"
+          },
+          "source": "Chương 8 / Câu 23",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "chuong-9",
+      "title": "Chương 9",
+      "questions": [
+        {
+          "id": "marketing-can-ban-c9-q01",
+          "number": 1,
+          "text": "Mục tiêu của chính sách truyền thông marketing, ngoại trừ:",
+          "options": {
+            "A": "Phát triển mối quan hệ khách hàng và nâng cao năng lực cạnh tranh của doanh nghiệp",
+            "B": "Tạo sự thống nhất và đồng bộ trong quá trình triển khai truyền thông marketing.",
+            "C": "Nâng cao hiệu quả của các công cụ và giảm tổng chi phí truyền thông marketing.",
+            "D": "Tìm kiếm thị trường mới"
+          },
+          "source": "Chương 9 / Câu 1",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c9-q02",
+          "number": 2,
+          "text": "Những đặc điểm của công cụ quan hệ công chúng dưới đây, ngoại trừ:",
+          "options": {
+            "A": "Đem lại lợi ích cho những đối tượng cụ thể",
+            "B": "Nội dung thông điệp hướng tới doanh nghiệp",
+            "C": "Mang tính khách quan",
+            "D": "Nội dung thông điệp dễ kiểm soát"
+          },
+          "source": "Chương 9 / Câu 2",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c9-q03",
+          "number": 3,
+          "text": "Chiến lược nào đòi hỏi hoạt động marketing (chủ yếu là quảng cáo và xúc tiến bán) hướng vào người tiêu dùng cuối cùng để kích thích họ yêu cầu những người trung gian cung ứng sản phẩm và nhờ vậy kích thích nhà trung gian đặt hàng của doanh nghiệp.",
+          "options": {
+            "A": "Chiến lược đẩy",
+            "B": "Marketing trực tiếp",
+            "C": "Chiến lược kéo",
+            "D": "Bán hàng cá nhân"
+          },
+          "source": "Chương 9 / Câu 3",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c9-q04",
+          "number": 4,
+          "text": "Bất kỳ hình thức trình bày và khuếch trương phi cá nhân, phải trả tiền cho sản phẩm/thương hiệu được một người cụ thể bảo trợ, là công cụ truyền thông nào?",
+          "options": {
+            "A": "Quảng cáo",
+            "B": "Bán hàng cá nhân",
+            "C": "Marketing trực tiếp",
+            "D": "Xúc tiến bán"
+          },
+          "source": "Chương 9 / Câu 4",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c9-q05",
+          "number": 5,
+          "text": "Trong số các công cụ của truyền thông marketing, công cụ nào có tác dụng thiết lập mối quan hệ phong phú, đa dạng với khách hàng nhất:",
+          "options": {
+            "A": "Bán hàng cá nhân",
+            "B": "Quảng cáo",
+            "C": "Quan hệ công chúng",
+            "D": "Tuyên truyền"
+          },
+          "source": "Chương 9 / Câu 5",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c9-q06",
+          "number": 6,
+          "text": "Thành phần nào KHÔNG thuộc quá trình truyền thông marketing?",
+          "options": {
+            "A": "Người gửi",
+            "B": "Nhà cung cấp",
+            "C": "Nhiễu",
+            "D": "Người nhận"
+          },
+          "source": "Chương 9 / Câu 6",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c9-q07",
+          "number": 7,
+          "text": "Để kích thích mua sắm, việc phân phát hàng mẫu, các phiếu thưởng, các phần thưởng, các cuộc thi được xem như là:",
+          "options": {
+            "A": "Xúc tiến bán",
+            "B": "Marketing trực tiếp",
+            "C": "Quảng cáo",
+            "D": "Quan hệ công chúng"
+          },
+          "source": "Chương 9 / Câu 7",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c9-q08",
+          "number": 8,
+          "text": "... bao gồm những nguyên tắc, chỉ dẫn cho việc đưa ra quyết định trong truyền thông marketing nhằm đạt được mục tiêu của doanh nghiệp.",
+          "options": {
+            "A": "Chính sách quảng cáo",
+            "B": "Chính sách truyền thông marketing",
+            "C": "Xúc tiến bán",
+            "D": "Truyền thông marketing"
+          },
+          "source": "Chương 9 / Câu 8",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c9-q09",
+          "number": 9,
+          "text": "Phương pháp xác định ngân sách truyền thông marketing nào tính tới sự tác động của truyền thông marketing đối với lượng hàng hóa tiêu thụ, tới doanh số bán ra:",
+          "options": {
+            "A": "Tùy theo khả năng",
+            "B": "Tỷ lệ phần trăm trên doanh số bán",
+            "C": "Ngân sách cố định",
+            "D": "Cân bằng cạnh tranh"
+          },
+          "source": "Chương 9 / Câu 9",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c9-q10",
+          "number": 10,
+          "text": "Theo sáu giai đoạn sẵn sàng của người mua, các giai đoạn mà người tiêu dùng thường trải qua trong quá trình quyết định mua hàng là:",
+          "options": {
+            "A": "Nhận thức, hiểu biết, thích, tin tưởng, ưa chuộng, mua hàng",
+            "B": "Nhận thức, hiểu biết, thích, ưa chuộng, tin tưởng, mua hàng",
+            "C": "Nhận thức, hiểu biết, ưa chuộng, thích, tin tưởng, mua hàng",
+            "D": "Nhận thức, thích, hiểu biết, ưa chuộng, tin tưởng, mua hàng"
+          },
+          "source": "Chương 9 / Câu 10",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c9-q11",
+          "number": 11,
+          "text": "Khi áp dụng truyền thông marketing đẩy, công cụ nào phát huy tác dụng hiệu quả nhất?",
+          "options": {
+            "A": "Xúc tiến bán",
+            "B": "Quảng cáo",
+            "C": "Quan hệ công chúng",
+            "D": "Bán hàng cá nhân"
+          },
+          "source": "Chương 9 / Câu 11",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c9-q12",
+          "number": 12,
+          "text": "Truyền thông marketing là những hoạt động ..., trao đổi thông tin về sản phẩm hoặc doanh nghiệp với đối tượng nhận tin mục tiêu nhằm thiết lập, duy trì mối quan hệ hợp tác tốt đẹp với họ.",
+          "options": {
+            "A": "thu hút",
+            "B": "khuyến khích",
+            "C": "chào hàng",
+            "D": "thúc đẩy"
+          },
+          "source": "Chương 9 / Câu 12",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c9-q13",
+          "number": 13,
+          "text": "Phương pháp xác định ngân sách truyền thông marketing được nhiều doanh nghiệp sử dụng nhất là:",
+          "options": {
+            "A": "Căn cứ mục tiêu và nhiệm vụ",
+            "B": "Tùy theo khả năng",
+            "C": "Tỷ lệ phần trăm trên doanh số bán",
+            "D": "Cân bằng cạnh tranh"
+          },
+          "source": "Chương 9 / Câu 13",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c9-q14",
+          "number": 14,
+          "text": "Công ty ABC vừa ra mắt một dòng sản phẩm nước giải khát mới, nhắm vào đối tượng khách hàng trẻ tuổi (18-25 tuổi). Công ty ABC nên ưu tiên công cụ truyền thông marketing nào để tiếp cận hiệu quả nhóm đối tượng mục tiêu này?",
+          "options": {
+            "A": "Email marketing",
+            "B": "Chào hàng tại hội chợ",
+            "C": "Quảng cáo trên báo chí",
+            "D": "Truyền thông marketing qua mạng xã hội"
+          },
+          "source": "Chương 9 / Câu 14",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c9-q15",
+          "number": 15,
+          "text": "Bản chất của hoạt động truyền thông marketing, ngoại trừ:",
+          "options": {
+            "A": "Tương tác và nhận phản hồi",
+            "B": "Phát triển sản phẩm mới",
+            "C": "Khuyến khích",
+            "D": "Truyền tin và kết nối"
+          },
+          "source": "Chương 9 / Câu 15",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c9-q16",
+          "number": 16,
+          "text": "Công ty A ra mắt một sản phẩm nước giải khát mới. Họ sử dụng các kênh truyền thông như quảng cáo trên TV, mạng xã hội và tổ chức sự kiện giới thiệu sản phẩm. Công cụ truyền thông marketing nào đã không được Công ty A sử dụng trong tình huống trên?",
+          "options": {
+            "A": "Quan hệ công chúng",
+            "B": "Marketing trực tiếp",
+            "C": "Xúc tiến bán",
+            "D": "Quảng cáo"
+          },
+          "source": "Chương 9 / Câu 16",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c9-q17",
+          "number": 17,
+          "text": "Quá trình truyền thông marketing gồm bao nhiêu nhóm thành phần:",
+          "options": {
+            "A": "4",
+            "B": "3",
+            "C": "6",
+            "D": "5"
+          },
+          "source": "Chương 9 / Câu 17",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c9-q18",
+          "number": 18,
+          "text": "Quá trình mà các ý tưởng được chuyển thành những hình thức có tính biểu tượng trong mô hình quá trình truyền thông marketing là:",
+          "options": {
+            "A": "Phản hồi",
+            "B": "Giải mã",
+            "C": "Mã hóa",
+            "D": "Phản ứng"
+          },
+          "source": "Chương 9 / Câu 18",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c9-q19",
+          "number": 19,
+          "text": "Việc giới thiệu các tính năng ưu việt của sản phẩm qua bao gói của nó được xem như là:",
+          "options": {
+            "A": "Quảng cáo",
+            "B": "Quan hệ công chúng",
+            "C": "Xúc tiến bán",
+            "D": "Marketing trực tiếp"
+          },
+          "source": "Chương 9 / Câu 19",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c9-q20",
+          "number": 20,
+          "text": "Trong giai đoạn “triển khai” của chu kỳ sống sản phẩm hàng tiêu dùng, công cụ truyền thông nào thường được sử dụng nhiều?",
+          "options": {
+            "A": "Xúc tiến bán",
+            "B": "Quan hệ công chúng",
+            "C": "Quảng cáo",
+            "D": "Bán hàng cá nhân"
+          },
+          "source": "Chương 9 / Câu 20",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c9-q21",
+          "number": 21,
+          "text": "... là việc marketing trên internet thông qua các trang web của doanh nghiệp, marketing qua email, video trực tuyến và blog.",
+          "options": {
+            "A": "Marketing trực tiếp",
+            "B": "Marketing qua catalogue",
+            "C": "Marketing trực tuyến",
+            "D": "Marketing qua điện thoại"
+          },
+          "source": "Chương 9 / Câu 21",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c9-q22",
+          "number": 22,
+          "text": "Trong các mục tiêu cụ thể sau đây, đâu KHÔNG phải là mục tiêu của truyền thông marketing?",
+          "options": {
+            "A": "Phát triển sản phẩm",
+            "B": "Tác động nhận thức",
+            "C": "Điều chỉnh doanh số",
+            "D": "Thông tin"
+          },
+          "source": "Chương 9 / Câu 22",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c9-q23",
+          "number": 23,
+          "text": "Người tiêu dùng bị phân tâm trong khi xem đoạn quảng cáo và bỏ lỡ những điểm chính của nó được gọi là thành phần nào trong các thành phần của quá trình truyền thông marketing:",
+          "options": {
+            "A": "Nhiễu",
+            "B": "Thông điệp",
+            "C": "Kênh truyền thông",
+            "D": "Mã hóa"
+          },
+          "source": "Chương 9 / Câu 23",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "chuong-10",
+      "title": "Chương 10",
+      "questions": [
+        {
+          "id": "marketing-can-ban-c10-q01",
+          "number": 1,
+          "text": "Yếu tố nào KHÔNG thuộc môi trường marketing toàn cầu:",
+          "options": {
+            "A": "Môi trường khu vực",
+            "B": "Môi trường văn hóa",
+            "C": "Môi trường chính trị",
+            "D": "Môi trường kinh tế"
+          },
+          "source": "Chương 10 / Câu 1",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c10-q02",
+          "number": 2,
+          "text": "Yếu tố nào KHÔNG thuộc “Khung tiêu chí bền vững môi trường và giá trị bền vững” của doanh nghiệp:",
+          "options": {
+            "A": "Công nghệ làm sạch mới",
+            "B": "Ngăn ngừa ô nhiễm môi trường",
+            "C": "Tầm nhìn phát triển bền vững",
+            "D": "Quản lý giá thị trường"
+          },
+          "source": "Chương 10 / Câu 2",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c10-q03",
+          "number": 3,
+          "text": "Yếu tố nào KHÔNG thuộc “Các tác động tiêu cực của marketing đến người tiêu dùng” thúc đẩy marketing bền vững:",
+          "options": {
+            "A": "Lỗi thời có chủ đích",
+            "B": "Dịch vụ tốt cho người tiêu dùng hoàn cảnh khó khăn",
+            "C": "Các hành vi lừa đảo",
+            "D": "Bán sản phẩm có hại hoặc không an toàn"
+          },
+          "source": "Chương 10 / Câu 3",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c10-q04",
+          "number": 4,
+          "text": "Các quyết định “Lựa chọn thị trường toàn cầu cần xâm nhập”, ngoại trừ nội dung nào:",
+          "options": {
+            "A": "Xác định quy mô doanh số dự kiến",
+            "B": "Đánh giá từng thị trường",
+            "C": "Quyết định số lượng quốc gia cần xâm nhập",
+            "D": "Quyết định xuất khẩu trực tiếp"
+          },
+          "source": "Chương 10 / Câu 4",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c10-q05",
+          "number": 5,
+          "text": "Đặc điểm chính của marketing toàn cầu là?",
+          "options": {
+            "A": "Tập trung vào chính sách xúc tiến thương mại",
+            "B": "Tập trung vào một thị trường cụ thể",
+            "C": "Bỏ qua sự khác biệt văn hóa khi tiếp cận thị trường quốc tế.",
+            "D": "Điều chỉnh chiến lược marketing phù hợp với từng quốc gia"
+          },
+          "source": "Chương 10 / Câu 5",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c10-q06",
+          "number": 6,
+          "text": "Nội dung nào sau đây KHÔNG phải là đặc điểm “Hành động xanh bền vững” của doanh nghiệp:",
+          "options": {
+            "A": "Hoạt động xanh bên trong doanh nghiệp",
+            "B": "Hoạt động xanh trong quá khứ",
+            "C": "Hoạt động xanh bên ngoài doanh nghiệp",
+            "D": "Hoạt động xanh trong tương lai"
+          },
+          "source": "Chương 10 / Câu 6",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c10-q07",
+          "number": 7,
+          "text": "Các hình thức Liên doanh để xâm nhập thị trường toàn cầu, ngoại trừ hình thức nào?",
+          "options": {
+            "A": "Hợp đồng quản lý",
+            "B": "Đầu tư trực tiếp",
+            "C": "Cấp phép/nhượng quyền",
+            "D": "Gia công theo hợp đồng"
+          },
+          "source": "Chương 10 / Câu 7",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c10-q08",
+          "number": 8,
+          "text": "Marketing mối quan hệ tập trung vào điều gì?",
+          "options": {
+            "A": "Thiết lập, duy trì và gia tăng mối quan hệ bền chặt với khách hàng và đối tác",
+            "B": "Đẩy mạnh doanh số bán hàng trong ngắn hạn",
+            "C": "Tập trung vào các chiến lược quảng cáo",
+            "D": "Thu hút khách hàng mới càng nhiều càng tốt"
+          },
+          "source": "Chương 10 / Câu 8",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c10-q09",
+          "number": 9,
+          "text": "Nội dung nào KHÔNG phải là một trong các xu thế phát triển của marketing:",
+          "options": {
+            "A": "Marketing bền vững",
+            "B": "Marketing mối quan hệ",
+            "C": "Marketing toàn cầu",
+            "D": "Marketing đại trà"
+          },
+          "source": "Chương 10 / Câu 9",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c10-q10",
+          "number": 10,
+          "text": "Nội dung nào là một trong các xu thế phát triển của marketing hiện nay:",
+          "options": {
+            "A": "Marketing bền vững",
+            "B": "Marketing mục tiêu",
+            "C": "Marketing đa dạng sản phẩm",
+            "D": "Marketing đại trà"
+          },
+          "source": "Chương 10 / Câu 10",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c10-q11",
+          "number": 11,
+          "text": "Marketing mối quan hệ là quá trình..., ... và ... mối quan hệ bền chặt và có lợi ích với khách hàng và các đối tác khác (Kotler & Keller, 2009). Từ nào KHÔNG có trong dấu ... là:",
+          "options": {
+            "A": "duy trì",
+            "B": "gia tăng",
+            "C": "thiết lập",
+            "D": "nghiên cứu"
+          },
+          "source": "Chương 10 / Câu 11",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c10-q12",
+          "number": 12,
+          "text": "Yếu tố nào KHÔNG phải là “Các tác động tiêu cực của marketing đến người tiêu dùng” thúc đẩy marketing bền vững:",
+          "options": {
+            "A": "Bán sản phẩm kém chất lượng",
+            "B": "Đa dạng hóa sản phẩm",
+            "C": "Lỗi thời có chủ đích",
+            "D": "Bán giá cao"
+          },
+          "source": "Chương 10 / Câu 12",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c10-q13",
+          "number": 13,
+          "text": "Marketing bền vững đòi hỏi những hành động có ... và môi trường, đáp ứng nhu cầu hiện tại của người tiêu dùng và doanh nghiệp, đồng thời duy trì hoặc nâng cao khả năng đáp ứng nhu cầu của các thế hệ tương lai (Philip Kotler & Gary Amstrong, 2021). Từ còn thiếu trong dấu...:",
+          "options": {
+            "A": "vai trò quan trọng",
+            "B": "trách nhiệm với xã hội",
+            "C": "chủ đích",
+            "D": "ý nghĩa nhân văn"
+          },
+          "source": "Chương 10 / Câu 13",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c10-q14",
+          "number": 14,
+          "text": "Yếu tố nào thuộc “Khung tiêu chí bền vững môi trường và giá trị bền vững” của doanh nghiệp:",
+          "options": {
+            "A": "Quản lý truyền thông",
+            "B": "Quản lý giá",
+            "C": "Quản lý sản phẩm",
+            "D": "Quản lý phân phối"
+          },
+          "source": "Chương 10 / Câu 14",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c10-q15",
+          "number": 15,
+          "text": "Nội dung nào KHÔNG phải cách thức xâm nhập thị trường toàn cầu:",
+          "options": {
+            "A": "Đầu tư trực tiếp",
+            "B": "Xuất khẩu",
+            "C": "Liên doanh",
+            "D": "Nhập khẩu"
+          },
+          "source": "Chương 10 / Câu 15",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c10-q16",
+          "number": 16,
+          "text": "Phương án nào KHÔNG phải nguyên tắc marketing bền vững:",
+          "options": {
+            "A": "Marketing đa dạng",
+            "B": "Marketing xã hội",
+            "C": "Marketing sứ mệnh",
+            "D": "Marketing đổi mới"
+          },
+          "source": "Chương 10 / Câu 16",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c10-q17",
+          "number": 17,
+          "text": "Yếu tố nào sau đây KHÔNG phải đặc điểm của marketing mối quan hệ:",
+          "options": {
+            "A": "Hướng đến dài hạn",
+            "B": "Hướng đến sự cam kết và mối quan hệ bền chặt",
+            "C": "Đôi bên cùng có lợi",
+            "D": "Phát triển cân bằng"
+          },
+          "source": "Chương 10 / Câu 17",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c10-q18",
+          "number": 18,
+          "text": "Nội dung nào sau đây KHÔNG thuộc đặc điểm “Hướng đến dài hạn” của marketing mối quan hệ:",
+          "options": {
+            "A": "Giữ chân khách hàng",
+            "B": "Gia tăng sự hài lòng của khách hàng",
+            "C": "Mở rộng thị trường",
+            "D": "Khiến khách hàng gắn bó"
+          },
+          "source": "Chương 10 / Câu 18",
+          "answer": "C"
+        },
+        {
+          "id": "marketing-can-ban-c10-q19",
+          "number": 19,
+          "text": "Nội dung nào KHÔNG phải vấn đề cơ bản của marketing toàn cầu:",
+          "options": {
+            "A": "Xác định ngân sách marketing",
+            "B": "Mở rộng thị trường toàn cầu",
+            "C": "Lựa chọn thị trường cần xâm nhập",
+            "D": "Xây dựng chương trình marketing toàn cầu"
+          },
+          "source": "Chương 10 / Câu 19",
+          "answer": "A"
+        },
+        {
+          "id": "marketing-can-ban-c10-q20",
+          "number": 20,
+          "text": "Phương án nào là nguyên tắc của marketing bền vững:",
+          "options": {
+            "A": "Marketing đại trà",
+            "B": "Marketing xã hội",
+            "C": "Marketing mục tiêu",
+            "D": "Marketing đa dạng"
+          },
+          "source": "Chương 10 / Câu 20",
+          "answer": "B"
+        },
+        {
+          "id": "marketing-can-ban-c10-q21",
+          "number": 21,
+          "text": "Chỉ ra yếu tố nào sau đây KHÔNG phải nguyên tắc marketing bền vững:",
+          "options": {
+            "A": "Marketing giá trị khách hàng",
+            "B": "Marketing sứ mệnh",
+            "C": "Marketing định hướng khách hàng",
+            "D": "Marketing định hướng tối đa hóa lợi nhuận"
+          },
+          "source": "Chương 10 / Câu 21",
+          "answer": "D"
+        },
+        {
+          "id": "marketing-can-ban-c10-q22",
+          "number": 22,
+          "text": "Yếu tố nào sau đây là đặc điểm của marketing mối quan hệ:",
+          "options": {
+            "A": "Khác biệt hóa sản phẩm",
+            "B": "Phát triển thị trường",
+            "C": "Thiết lập kênh phân phối",
+            "D": "Đôi bên cùng có lợi"
+          },
+          "source": "Chương 10 / Câu 22",
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

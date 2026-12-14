@@ -1,0 +1,2505 @@
+{
+  "id": "ung-dung-ai",
+  "title": "Ứng dụng trí tuệ nhân tạo trong kinh doanh",
+  "source": "https://docs.google.com/document/d/15_8SYFzhJjMYZk6lD2ez_KdW1jaWmeNWdLE-dV8Vx4U/edit?usp=sharing",
+  "chapters": [
+    {
+      "id": "chuong-1",
+      "title": "Chương 1",
+      "questions": [
+        {
+          "id": "ung-dung-ai-c1-q01",
+          "number": 1,
+          "text": "Kỹ thuật nào sau đây không được sử dụng để phân tích dữ liệu lớn?",
+          "options": {
+            "A": "Kỹ thuật điều tra survey",
+            "B": "Kỹ thuật học máy",
+            "C": "Khai thác dữ liệu data mining",
+            "D": "Phân tích thống kê"
+          },
+          "source": "Chương 1 / Câu 1",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q02",
+          "number": 2,
+          "text": "Một trong những thách thức lớn của AI là gì?",
+          "options": {
+            "A": "Chi phí thấp",
+            "B": "Thiếu dữ liệu",
+            "C": "Không cần bảo trì",
+            "D": "Dễ triển khai"
+          },
+          "source": "Chương 1 / Câu 2",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q03",
+          "number": 3,
+          "text": "“Áp dụng các kỹ thuật thống kê, khai phá dữ liệu, trí tuệ nhân tạo hoặc học máy để khám phá thông tin hữu ích” là mục tiêu của bước nào trong quá trình phân tích dữ liệu lớn?",
+          "options": {
+            "A": "Tổng hợp dữ liệu",
+            "B": "Trích xuất dữ liệu",
+            "C": "Trực quan hóa dữ liệu",
+            "D": "Phân tích dữ liệu"
+          },
+          "source": "Chương 1 / Câu 3",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q04",
+          "number": 4,
+          "text": "Một ứng dụng phổ biến của AI trong thương mại điện tử là gì?",
+          "options": {
+            "A": "Ngừng quảng cáo",
+            "B": "Giảm khách hàng",
+            "C": "Tăng giá cố định",
+            "D": "Gợi ý sản phẩm"
+          },
+          "source": "Chương 1 / Câu 4",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q05",
+          "number": 5,
+          "text": "Điểm khác biệt chính giữa học có giám sát và học không giám sát là gì?",
+          "options": {
+            "A": "Hai phương pháp hoàn toàn giống nhau",
+            "B": "Học có giám sát dùng dữ liệu lớn hơn",
+            "C": "Học không giám sát luôn chính xác hơn",
+            "D": "Học có giám sát sử dụng dữ liệu có nhãn, còn học không giám sát thì không"
+          },
+          "source": "Chương 1 / Câu 5",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q06",
+          "number": 6,
+          "text": "Phát biểu “Nghiên cứu năng lực thần kinh thông qua các mô hình tính toán” của (Charniak và McDermott, 1985), thuộc nhóm quan điểm nào trong lĩnh vực trí tuệ nhân tạo?",
+          "options": {
+            "A": "Tư duy như con người",
+            "B": "Hành vi như con người",
+            "C": "Hành vi hợp lý",
+            "D": "Tư duy hợp lý"
+          },
+          "source": "Chương 1 / Câu 6",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q07",
+          "number": 7,
+          "text": "Phát biểu “Tính toán thông minh là nghiên cứu về thiết kế các tác tử thông minh” của (Poole và cộng sự, 1998), thuộc nhóm quan điểm nào trong lĩnh vực trí tuệ nhân tạo?",
+          "options": {
+            "A": "Tư duy hợp lý",
+            "B": "Hành vi như con người",
+            "C": "Hành vi hợp lý",
+            "D": "Tư duy như con người"
+          },
+          "source": "Chương 1 / Câu 7",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q08",
+          "number": 8,
+          "text": "Apache Spark có ưu điểm gì nổi bật?",
+          "options": {
+            "A": "Xử lý dữ liệu trong bộ nhớ (in-memory)",
+            "B": "Xử lý dữ liệu chậm",
+            "C": "Chỉ dùng cho dữ liệu nhỏ",
+            "D": "Lưu trữ dữ liệu"
+          },
+          "source": "Chương 1 / Câu 8",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q09",
+          "number": 9,
+          "text": "Phát biểu “Nghệ thuật tạo ra máy móc thực hiện các chức năng đòi hỏi trí thông minh giống như khi con người thực hiện” của (Kurzweil, 1990), thuộc nhóm quan điểm nào trong lĩnh vực trí tuệ nhân tạo?",
+          "options": {
+            "A": "Hành vi hợp lý",
+            "B": "Tư duy như con người",
+            "C": "Hành vi như con người",
+            "D": "Tư duy hợp lý"
+          },
+          "source": "Chương 1 / Câu 9",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q10",
+          "number": 10,
+          "text": "Trong Học tăng cường (Reinforcement Learning), yếu tố nào sau đây mô tả đúng nhất cách mà mô hình học?",
+          "options": {
+            "A": "Học bằng cách tìm cấu trúc ẩn trong dữ liệu không có nhãn",
+            "B": "Học từ dữ liệu đã được gán nhãn sẵn để dự đoán kết quả",
+            "C": "Học thông qua quá trình “thử và sai”, tối ưu hóa hành động dựa trên phần thưởng nhận được",
+            "D": "Học bằng cách ghi nhớ toàn bộ dữ liệu đầu vào mà không cần tối ưu hóa"
+          },
+          "source": "Chương 1 / Câu 10",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q11",
+          "number": 11,
+          "text": "AGI (Artificial General Intelligence) là gì?",
+          "options": {
+            "A": "AI có khả năng như con người",
+            "B": "AI xử lý dữ liệu",
+            "C": "AI dùng trong game",
+            "D": "AI chỉ làm một việc"
+          },
+          "source": "Chương 1 / Câu 11",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q12",
+          "number": 12,
+          "text": "Một yêu cầu quan trọng của AI là gì?",
+          "options": {
+            "A": "Không cần logic",
+            "B": "Không cần học",
+            "C": "Không cần dữ liệu",
+            "D": "Có khả năng suy luận"
+          },
+          "source": "Chương 1 / Câu 12",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q13",
+          "number": 13,
+          "text": "Công cụ nào dùng để trực quan hóa dữ liệu?",
+          "options": {
+            "A": "Kafka",
+            "B": "Cassandra",
+            "C": "Hadoop",
+            "D": "Tableau"
+          },
+          "source": "Chương 1 / Câu 13",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q14",
+          "number": 14,
+          "text": "Chọn phát biểu đúng về Trí tuệ nhân tạo?",
+          "options": {
+            "A": "Trí tuệ nhân tạo là ngành khoa học nghiên cứu và mô phỏng các quá trình sáng tạo của con người nhằm tạo ra các sản phẩm thông minh có khả năng suy nghĩ, ra quyết định hoặc hỗ trợ ra quyết định như con người.",
+            "B": "Trí tuệ nhân tạo là mô phỏng các quá trình sáng tạo của con người trên máy tính điện tử, nhằm tạo ra các sản phẩm thông minh như con người.",
+            "C": "Trí tuệ nhân tạo là ngành khoa học nghiên cứu các quá trình sáng tạo của con người trên máy tính điện tử, nhằm tạo ra các sản phẩm thông minh có khả năng suy nghĩ, ra quyết định hoặc hỗ trợ ra quyết định như con người.",
+            "D": "Trí tuệ nhân tạo là ngành khoa học nghiên cứu và mô phỏng các quá trình sáng tạo của con người trên máy tính điện tử, nhằm tạo ra các sản phẩm thông minh có khả năng suy nghĩ, ra quyết định hoặc hỗ trợ ra quyết định như con người."
+          },
+          "source": "Chương 1 / Câu 14",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q15",
+          "number": 15,
+          "text": "Bài toán phân loại email spam thuộc loại học máy nào?",
+          "options": {
+            "A": "Học tăng cường",
+            "B": "Học không giám sát",
+            "C": "Học có giám sát",
+            "D": "Học chuyển giao"
+          },
+          "source": "Chương 1 / Câu 15",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q16",
+          "number": 16,
+          "text": "Một trong các ứng dụng của AI trong y tế là gì?",
+          "options": {
+            "A": "Chẩn đoán bệnh từ hình ảnh",
+            "B": "Khai thác khoáng sản",
+            "C": "Xây dựng cầu đường",
+            "D": "Sản xuất điện"
+          },
+          "source": "Chương 1 / Câu 16",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q17",
+          "number": 17,
+          "text": "Theo Quyết định số 1290/QĐ-BKHCN ngày 11/6/2024, đưa ra bộ hướng dẫn đầu tiên về các nguyên tắc nghiên cứu và phát triển hệ thống AI có trách nhiệm, có bao nhiêu nguyên tắc nghiên cứu phát triển hệ thống Trí tuệ nhân tạo có trách nhiệm",
+          "options": {
+            "A": "8",
+            "B": "9",
+            "C": "6",
+            "D": "7"
+          },
+          "source": "Chương 1 / Câu 17",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q18",
+          "number": 18,
+          "text": "Phát biểu “Nghiên cứu các mô hình tính toán giúp máy có nhận thức, có lập luận và hành động” của (Winston, 1992), thuộc nhóm quan điểm nào trong lĩnh vực trí tuệ nhân tạo?",
+          "options": {
+            "A": "Tư duy hợp lý",
+            "B": "Tư duy như con người",
+            "C": "Hành vi như con người",
+            "D": "Hành vi hợp lý"
+          },
+          "source": "Chương 1 / Câu 18",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q19",
+          "number": 19,
+          "text": "Trong nội dung chính của TCVN 13903:2023 thì phát biểu nào sau đây thuộc “Tính minh bạch và khả năng giải thích”?",
+          "options": {
+            "A": "Đảm bảo hệ thống AI hoạt động ổn định và có thể phục hồi sau các sự cố.",
+            "B": "Đảm bảo rằng hệ thống AI đưa ra các quyết định chính xác và không gây hại cho người dùng hoặc môi trường.",
+            "C": "Đảm bảo rằng các quyết định và hành vi của hệ thống AI có thể được hiểu và giải thích rõ ràng.",
+            "D": "Cho phép con người có thể kiểm soát và can thiệp vào hoạt động của hệ thống AI khi cần thiết"
+          },
+          "source": "Chương 1 / Câu 19",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q20",
+          "number": 20,
+          "text": "Các hệ thống xử lý dữ liệu lớn như Hadoop sử dụng mô hình lập trình nào?",
+          "options": {
+            "A": "Mô hình SOA",
+            "B": "Mô hình Publish-Subscribe",
+            "C": "Mô hình Client-Server",
+            "D": "Mô hình Map-Reduce"
+          },
+          "source": "Chương 1 / Câu 20",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q21",
+          "number": 21,
+          "text": "Mục tiêu chính của học tăng cường (Reinforcement Learning) là gì?",
+          "options": {
+            "A": "Giảm số chiều dữ liệu",
+            "B": "Phân cụm dữ liệu",
+            "C": "Gán nhãn dữ liệu",
+            "D": "Tối đa hóa phần thưởng trong dài hạn thông qua tương tác với môi trường"
+          },
+          "source": "Chương 1 / Câu 21",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q22",
+          "number": 22,
+          "text": "Dữ liệu lớn (Big Data) được định nghĩa là dữ liệu có đặc tính nào?",
+          "options": {
+            "A": "Dễ lưu trữ",
+            "B": "Khối lượng",
+            "C": "Có cấu trúc",
+            "D": "Dễ dùng"
+          },
+          "source": "Chương 1 / Câu 22",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q23",
+          "number": 23,
+          "text": "“Chọn ra phần dữ liệu liên quan đến bài toán” là mục tiêu của bước nào trong quá trình phân tích dữ liệu lớn?",
+          "options": {
+            "A": "Trực quan hóa dữ liệu",
+            "B": "Trích xuất dữ liệu",
+            "C": "Tổng hợp dữ liệu",
+            "D": "Phân tích dữ liệu"
+          },
+          "source": "Chương 1 / Câu 23",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q24",
+          "number": 24,
+          "text": "Tại sao AI không mang lại kết quả ngay lập tức?",
+          "options": {
+            "A": "Vì AI luôn sai",
+            "B": "Vì AI cần thời gian phát triển và cải tiến lâu dài",
+            "C": "Vì AI không cần dữ liệu",
+            "D": "Vì AI không hiệu quả"
+          },
+          "source": "Chương 1 / Câu 24",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q25",
+          "number": 25,
+          "text": "“Khám phá các mẫu, xu hướng và mối quan hệ ẩn — những điều mà mắt thường không nhận ra” là mục tiêu của bước nào trong quá trình phân tích dữ liệu lớn?",
+          "options": {
+            "A": "Trực quan hóa dữ liệu",
+            "B": "Tổng hợp dữ liệu",
+            "C": "Phân tích dữ liệu",
+            "D": "Trích xuất dữ liệu"
+          },
+          "source": "Chương 1 / Câu 25",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q26",
+          "number": 26,
+          "text": "Khái niệm nào sau đây không được coi là một trong những nền tảng của Trí tuệ nhân tạo?",
+          "options": {
+            "A": "Toán học rời rạc",
+            "B": "Mạng nơ-ron nhân tạo",
+            "C": "Vật lý lượng tử",
+            "D": "Học sâu"
+          },
+          "source": "Chương 1 / Câu 26",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q27",
+          "number": 27,
+          "text": "Khái niệm \"Dữ liệu 3V\" trong Cơ sở dữ liệu lớn bao gồm những gì?",
+          "options": {
+            "A": "Khối lượng, Tốc độ, Giá trị",
+            "B": "Khối lượng, Tốc độ, Liên kết",
+            "C": "Khối lượng, Tốc độ, Đa dạng",
+            "D": "Khối lượng, Biến động, Độ tin cậy"
+          },
+          "source": "Chương 1 / Câu 27",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q28",
+          "number": 28,
+          "text": "Ứng dụng nào của Trí tuệ nhân tạo không được sử dụng phổ biến trong kinh doanh?",
+          "options": {
+            "A": "Phân tích dữ liệu thị trường",
+            "B": "Thiết kế công nghệ nano",
+            "C": "Hệ thống khuyến nghị sản phẩm",
+            "D": "Lập kế hoạch sản xuất và chuỗi cung ứng"
+          },
+          "source": "Chương 1 / Câu 28",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q29",
+          "number": 29,
+          "text": "Ứng dụng nào của Trí tuệ nhân tạo có thể giúp doanh nghiệp tăng hiệu quả hoạt động và giảm chi phí vận hành?",
+          "options": {
+            "A": "Hệ thống nhận diện khuôn mặt",
+            "B": "Hệ thống nhận diện giọng nói",
+            "C": "Hệ thống phân tích dữ liệu khách hàng",
+            "D": "Hệ thống nhận dạng chữ viết"
+          },
+          "source": "Chương 1 / Câu 29",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q30",
+          "number": 30,
+          "text": "Nguyên tắc nào liên quan đến việc bảo vệ dữ liệu cá nhân trong AI?",
+          "options": {
+            "A": "Tính linh hoạt",
+            "B": "Quyền riêng tư",
+            "C": "Tính bền vững",
+            "D": "Tính sáng tạo"
+          },
+          "source": "Chương 1 / Câu 30",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q31",
+          "number": 31,
+          "text": "Ứng dụng quan trọng của Trí tuệ nhân tạo có thể giúp doanh nghiệp tăng doanh số bán hàng hiệu quả nhất?",
+          "options": {
+            "A": "Chatbot hỗ trợ nhân sự tuyển dụng",
+            "B": "Hệ thống dự báo nhân sự",
+            "C": "Hệ thống quản trị nhân sự",
+            "D": "Hệ thống gợi ý sản phẩm"
+          },
+          "source": "Chương 1 / Câu 31",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q32",
+          "number": 32,
+          "text": "Lĩnh vực nào của kinh doanh được coi là \"điểm nóng - hot\" nhất trong việc ứng dụng Trí tuệ nhân tạo?",
+          "options": {
+            "A": "Quản lý nguồn nhân lực",
+            "B": "Chuỗi cung ứng",
+            "C": "Marketing",
+            "D": "Kế toán và tài chính"
+          },
+          "source": "Chương 1 / Câu 32",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q33",
+          "number": 33,
+          "text": "Phát biểu “Phân tích này nhằm tìm hiểu nguyên nhân của sự cố hoặc vấn đề trong quá khứ, thông qua phân tích chi tiết, khai phá dữ liệu hoặc khôi phục dữ liệu” thuộc loại phân tích nào",
+          "options": {
+            "A": "Phân tích đề xuất",
+            "B": "Phân tích chuẩn đoán",
+            "C": "Phân tích mô tả",
+            "D": "Phân tích dự đoán"
+          },
+          "source": "Chương 1 / Câu 33",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q34",
+          "number": 34,
+          "text": "Thành phần nào không phải là một trong các thành phần cơ bản của hạ tầng quản lý dữ liệu lớn?",
+          "options": {
+            "A": "Nguồn dữ liệu",
+            "B": "Ứng dụng văn phòng",
+            "C": "Hệ thống xử lý phân tán",
+            "D": "Máy chủ lưu trữ"
+          },
+          "source": "Chương 1 / Câu 34",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q35",
+          "number": 35,
+          "text": "“Sử dụng các công cụ như Tableau, Power BI, để trình bày kết quả bằng biểu đồ, dashboard, đồ thị để dễ hiểu” là mục tiêu của bước nào trong quá trình phân tích dữ liệu lớn?",
+          "options": {
+            "A": "Phân tích dữ liệu",
+            "B": "Trích xuất dữ liệu",
+            "C": "Trực quan hóa dữ liệu",
+            "D": "Tổng hợp dữ liệu"
+          },
+          "source": "Chương 1 / Câu 35",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q36",
+          "number": 36,
+          "text": "Một số bài toán gồm nhận diện đối tượng, phát hiện vị trí đối tượng trong ảnh, theo dõi chuyển động hoặc phân đoạn ảnh thành nhiều vùng, thuộc loại bài toán nào?",
+          "options": {
+            "A": "Thị giác máy tính",
+            "B": "Xử lý ngôn ngữ tự nhiên",
+            "C": "Học sâu",
+            "D": "Robotics"
+          },
+          "source": "Chương 1 / Câu 36",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q37",
+          "number": 37,
+          "text": "Các nền tảng quản lý dữ liệu lớn như Hadoop hay Spark cung cấp các ngôn ngữ lập trình nào?",
+          "options": {
+            "A": "Java và Python",
+            "B": "SQL và NoSQL",
+            "C": "Java, Python, NoSQL và SQL",
+            "D": "Java, Python và SQL"
+          },
+          "source": "Chương 1 / Câu 37",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q38",
+          "number": 38,
+          "text": "Trong các định nghĩa (quan điểm) về Trí tuệ nhân tạo gồm:\n(1) Tư duy như con người; (2) Tư duy hợp lý; (3) Hành vi như con người; và (4) Hành vi hợp lý thì các định nghĩa (1) và (3) liên quan đến?",
+          "options": {
+            "A": "Tiêu chuẩn của sự hợp lý",
+            "B": "Quá trình suy nghĩ và suy diễn",
+            "C": "Các hành động",
+            "D": "Tiêu chuẩn con người"
+          },
+          "source": "Chương 1 / Câu 38",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q39",
+          "number": 39,
+          "text": "Công nghệ nào sau đây phù hợp nhất để lưu trữ dữ liệu dạng document (JSON)?",
+          "options": {
+            "A": "MongoDB",
+            "B": "Excel",
+            "C": "MySQL",
+            "D": "Oracle"
+          },
+          "source": "Chương 1 / Câu 39",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q40",
+          "number": 40,
+          "text": "Bước đầu tiên trong phân tích Big Data là gì?",
+          "options": {
+            "A": "Đánh giá nghiệp vụ",
+            "B": "Trực quan hóa",
+            "C": "Phân tích dữ liệu",
+            "D": "Tổng hợp dữ liệu"
+          },
+          "source": "Chương 1 / Câu 40",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q41",
+          "number": 41,
+          "text": "Đặc điểm “phần mềm được xây dựng bằng ngôn ngữ lập trình Java với cấu trúc gồm hơn 600 lớp và tổ chức thành 10 packages” là phát biểu về phần mềm nào?",
+          "options": {
+            "A": "Rapidminer",
+            "B": "Weka",
+            "C": "R",
+            "D": "Python"
+          },
+          "source": "Chương 1 / Câu 41",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q42",
+          "number": 42,
+          "text": "AI có thể gây ra rủi ro nào sau đây?",
+          "options": {
+            "A": "Không ảnh hưởng xã hội",
+            "B": "Tăng việc làm ngay lập tức",
+            "C": "Thất nghiệp do tự động hóa",
+            "D": "Không liên quan đến con người"
+          },
+          "source": "Chương 1 / Câu 42",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q43",
+          "number": 43,
+          "text": "Thuật toán nào sau đây thuộc học không giám sát?",
+          "options": {
+            "A": "SVM",
+            "B": "Decision Tree",
+            "C": "K-means",
+            "D": "Logistic Regression"
+          },
+          "source": "Chương 1 / Câu 43",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q44",
+          "number": 44,
+          "text": "Trong khâu giao nhận, ứng dụng trí tuệ nhân tạo nào giúp giảm chi phí trực tiếp bằng cách tự động hóa việc giao đơn?",
+          "options": {
+            "A": "Chatbot hỗ trợ khách hàng",
+            "B": "Phân tích dự báo doanh số",
+            "C": "Hệ thống giao đơn hàng tự động",
+            "D": "Hệ thống nhận diện giọng nói"
+          },
+          "source": "Chương 1 / Câu 44",
+          "answer": "C",
+          "explanation": "Hệ thống giao đơn tự động tác động trực tiếp đến chi phí ở khâu giao nhận. Nếu xét một bộ phận khác, chẳng hạn chăm sóc khách hàng, ứng dụng tiết kiệm chi phí tốt nhất có thể khác."
+        },
+        {
+          "id": "ung-dung-ai-c1-q45",
+          "number": 45,
+          "text": "Phát biểu “Phân tích này: được xây dựng nhằm đưa ra khuyến nghị hoặc giải pháp tối ưu cho một vấn đề cụ thể, thường kết hợp giữa phân tích mô tả và dự đoán, và dựa nhiều vào AI để tự động hóa quyết định” thuộc loại phân tích nào",
+          "options": {
+            "A": "Phân tích đề xuất",
+            "B": "Phân tích mô tả",
+            "C": "Phân tích chuẩn đoán",
+            "D": "Phân tích dự đoán"
+          },
+          "source": "Chương 1 / Câu 45",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q46",
+          "number": 46,
+          "text": "Bước làm sạch dữ liệu bao gồm những hoạt động nào?",
+          "options": {
+            "A": "Xử lý dữ liệu khuyết và loại bỏ dữ liệu lặp",
+            "B": "Chỉ xử lý dữ liệu nhiễu",
+            "C": "Xử lý dữ liệu khuyết, loại bỏ dữ liệu lặp, xử lý dữ liệu nhiễu",
+            "D": "Chỉ xử lý dữ liệu khuyết và dữ liệu lặp"
+          },
+          "source": "Chương 1 / Câu 46",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q47",
+          "number": 47,
+          "text": "Trong các định nghĩa (quan điểm) về Trí tuệ nhân tạo gồm:\n(1) Tư duy như con người; (2) Tư duy hợp lý; (3) Hành vi như con người; và (4) Hành vi hợp lý thì các định nghĩa (1) và (2) liên quan đến?",
+          "options": {
+            "A": "Tiêu chuẩn con người",
+            "B": "Quá trình suy nghĩ và suy diễn",
+            "C": "Tiêu chuẩn của sự hợp lý",
+            "D": "Các hành động"
+          },
+          "source": "Chương 1 / Câu 47",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q48",
+          "number": 48,
+          "text": "Trong bài toán chọn nhà cung cấp bằng học tăng cường, “Reward” đại diện cho điều gì?",
+          "options": {
+            "A": "Số lần thử nghiệm",
+            "B": "Số lượng dữ liệu",
+            "C": "Mức độ hiệu quả của quyết định chọn nhà cung cấp",
+            "D": "Thông tin về trạng thái hệ thống"
+          },
+          "source": "Chương 1 / Câu 48",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q49",
+          "number": 49,
+          "text": "Trong các định nghĩa (quan điểm) về Trí tuệ nhân tạo gồm:\n(1) Tư duy như con người; (2) Tư duy hợp lý; (3) Hành vi như con người; và (4) Hành vi hợp lý thì các định nghĩa (2) và (4) liên quan đến?",
+          "options": {
+            "A": "Các hành động",
+            "B": "Tiêu chuẩn của sự hợp lý",
+            "C": "Tiêu chuẩn con người",
+            "D": "Quá trình suy nghĩ và suy diễn"
+          },
+          "source": "Chương 1 / Câu 49",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q50",
+          "number": 50,
+          "text": "Trong nội dung chính của TCVN 13903:2023 thì phát biểu nào sau đây thuộc “Khả năng kiểm soát và giám sát”?",
+          "options": {
+            "A": "Đảm bảo hệ thống AI hoạt động ổn định và có thể phục hồi sau các sự cố.",
+            "B": "Đảm bảo rằng các quyết định và hành vi của hệ thống AI có thể được hiểu và giải thích rõ ràng.",
+            "C": "Cho phép con người có thể kiểm soát và can thiệp vào hoạt động của hệ thống AI khi cần thiết.",
+            "D": "Đảm bảo rằng hệ thống AI đưa ra các quyết định chính xác và không gây hại cho người dùng hoặc môi trường."
+          },
+          "source": "Chương 1 / Câu 50",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q51",
+          "number": 51,
+          "text": "Trong nội dung chính của TCVN 13903:2023 thì phát biểu nào sau đây thuộc “Độ tin cậy và khả năng phục hồi”?",
+          "options": {
+            "A": "Đảm bảo hệ thống AI hoạt động ổn định và có thể phục hồi sau các sự cố.",
+            "B": "Cho phép con người có thể kiểm soát và can thiệp vào hoạt động của hệ thống AI khi cần thiết.",
+            "C": "Đảm bảo rằng hệ thống AI đưa ra các quyết định chính xác và không gây hại cho người dùng hoặc môi trường.",
+            "D": "Đảm bảo rằng các quyết định và hành vi của hệ thống AI có thể được hiểu và giải thích rõ ràng."
+          },
+          "source": "Chương 1 / Câu 51",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q52",
+          "number": 52,
+          "text": "Phương án nào chủ yếu dùng để kết nối thiết bị và truyền dữ liệu, thay vì là công cụ hoặc hệ sinh thái xử lý dữ liệu lớn?",
+          "options": {
+            "A": "Spark",
+            "B": "Kafka",
+            "C": "Công nghệ mạng không dây",
+            "D": "Hadoop"
+          },
+          "source": "Chương 1 / Câu 52",
+          "answer": "C",
+          "explanation": "Mạng không dây chủ yếu kết nối thiết bị để truyền dữ liệu. Spark và Kafka có công cụ cho dữ liệu luồng, còn Hadoop MapReduce chủ yếu xử lý theo lô. Tiêu chí ở đây là chức năng kết nối, không phải tốc độ xử lý."
+        },
+        {
+          "id": "ung-dung-ai-c1-q53",
+          "number": 53,
+          "text": "Điểm khác biệt chính giữa Hadoop và Spark là gì?",
+          "options": {
+            "A": "Hadoop nhanh hơn Spark",
+            "B": "Hadoop không xử lý được Big Data",
+            "C": "Spark không hỗ trợ Machine Learning",
+            "D": "Spark xử lý dữ liệu trong bộ nhớ, Hadoop chủ yếu xử lý trên đĩa"
+          },
+          "source": "Chương 1 / Câu 53",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q54",
+          "number": 54,
+          "text": "Ngộ nhận nào sau đây về AI là đúng?",
+          "options": {
+            "A": "AI có trí tuệ cảm xúc như con người",
+            "B": "AI đã đạt đến trí tuệ tổng quát (AGI)",
+            "C": "AI chỉ thực hiện tốt các nhiệm vụ được huấn luyện cụ thể",
+            "D": "AI có thể thay thế toàn bộ công việc của con người"
+          },
+          "source": "Chương 1 / Câu 54",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q55",
+          "number": 55,
+          "text": "NoSQL phù hợp với loại dữ liệu nào?",
+          "options": {
+            "A": "Dữ liệu chỉ dạng bảng",
+            "B": "Dữ liệu nhỏ",
+            "C": "Dữ liệu cố định, có cấu trúc chặt chẽ",
+            "D": "Dữ liệu thay đổi linh hoạt, phi cấu trúc"
+          },
+          "source": "Chương 1 / Câu 55",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q56",
+          "number": 56,
+          "text": "Sai lầm trong quan điểm “càng phức tạp càng tốt” là gì?",
+          "options": {
+            "A": "Không dùng AI",
+            "B": "Áp dụng giải pháp quá phức tạp cho bài toán đơn giản",
+            "C": "Thiếu dữ liệu",
+            "D": "Không có mô hình"
+          },
+          "source": "Chương 1 / Câu 56",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q57",
+          "number": 57,
+          "text": "Trong Big Data, yếu tố nào KHÔNG thuộc 5V?",
+          "options": {
+            "A": "Validity",
+            "B": "Volume",
+            "C": "Velocity",
+            "D": "Variety"
+          },
+          "source": "Chương 1 / Câu 57",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q58",
+          "number": 58,
+          "text": "Trong các đặc tính của dữ liệu lớn, yếu tố nào là quan trọng nhất mô tả về dữ liệu lớn?",
+          "options": {
+            "A": "Đa dạng",
+            "B": "Khối lượng",
+            "C": "Xác thực",
+            "D": "Tốc độ"
+          },
+          "source": "Chương 1 / Câu 58",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q59",
+          "number": 59,
+          "text": "Một ví dụ về ứng dụng AI trong giáo dục là gì?",
+          "options": {
+            "A": "Sản xuất thép",
+            "B": "Khai thác dầu khí",
+            "C": "Xây dựng nhà máy",
+            "D": "Cá nhân hóa lộ trình học"
+          },
+          "source": "Chương 1 / Câu 59",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q60",
+          "number": 60,
+          "text": "Có bao nhiêu điều nhầm lẫn về vấn đề đạo đức khi ứng dụng Trí tuệ nhân tạo?",
+          "options": {
+            "A": "4",
+            "B": "3",
+            "C": "5",
+            "D": "6"
+          },
+          "source": "Chương 1 / Câu 60",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q61",
+          "number": 61,
+          "text": "Phát biểu “Nghiên cứu cách thức làm cho máy tính làm được những việc trí tuệ có thể tốt hơn con người” của (Rich and Knight, 1991), thuộc nhóm quan điểm nào trong lĩnh vực trí tuệ nhân tạo?",
+          "options": {
+            "A": "Tư duy như con người",
+            "B": "Tư duy hợp lý",
+            "C": "Hành vi như con người",
+            "D": "Hành vi hợp lý"
+          },
+          "source": "Chương 1 / Câu 61",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q62",
+          "number": 62,
+          "text": "Trong các định nghĩa (quan điểm) về Trí tuệ nhân tạo gồm:\n(1) Tư duy như con người; (2) Tư duy hợp lý; (3) Hành vi như con người; và (4) Hành vi hợp lý thì các định nghĩa (3) và (4) liên quan đến?",
+          "options": {
+            "A": "Tiêu chuẩn của sự hợp lý",
+            "B": "Tiêu chuẩn con người",
+            "C": "Quá trình suy nghĩ và suy diễn",
+            "D": "Các hành động"
+          },
+          "source": "Chương 1 / Câu 62",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q63",
+          "number": 63,
+          "text": "“Chuẩn hóa và kết hợp các nguồn dữ liệu khác nhau” là mục tiêu của bước nào trong quá trình phân tích dữ liệu lớn?",
+          "options": {
+            "A": "Trích xuất dữ liệu",
+            "B": "Tổng hợp dữ liệu",
+            "C": "Trực quan hóa dữ liệu",
+            "D": "Phân tích dữ liệu"
+          },
+          "source": "Chương 1 / Câu 63",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q64",
+          "number": 64,
+          "text": "Lĩnh vực nào của kinh doanh hưởng lợi ít nhất từ việc ứng dụng Trí tuệ nhân tạo?",
+          "options": {
+            "A": "Tài chính",
+            "B": "Quản trị nhân sự",
+            "C": "Vận hành và chuỗi cung ứng",
+            "D": "Marketing"
+          },
+          "source": "Chương 1 / Câu 64",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c1-q65",
+          "number": 65,
+          "text": "Một vai trò quan trọng của AI trong doanh nghiệp là gì?",
+          "options": {
+            "A": "Thay thế toàn bộ con người",
+            "B": "Giảm công nghệ",
+            "C": "Tăng hiệu quả vận hành",
+            "D": "Giảm dữ liệu"
+          },
+          "source": "Chương 1 / Câu 65",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q66",
+          "number": 66,
+          "text": "Khó khăn lớn nhất trong việc ứng dụng Trí tuệ nhân tạo trong kinh doanh là gì?",
+          "options": {
+            "A": "Thiếu chuyên gia",
+            "B": "Thiếu cơ sở vật chất",
+            "C": "Thiếu nguồn nhân lực",
+            "D": "Lo ngại về vấn đề bảo mật và quyền riêng tư"
+          },
+          "source": "Chương 1 / Câu 66",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c1-q67",
+          "number": 67,
+          "text": "Học máy (Machine Learning) là gì?",
+          "options": {
+            "A": "Máy tính thay thế hoàn toàn con người trong mọi lĩnh vực",
+            "B": "Máy tính chỉ lưu trữ dữ liệu mà không xử lý",
+            "C": "Máy tính có khả năng tự học từ dữ liệu để cải thiện hiệu suất",
+            "D": "Máy tính chỉ thực hiện các phép tính theo chương trình cố định"
+          },
+          "source": "Chương 1 / Câu 67",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q68",
+          "number": 68,
+          "text": "Nếu phân loại theo năng lực, trí tuệ nhân tạo thường được chia thành bao nhiêu nhóm?",
+          "options": {
+            "A": "3",
+            "B": "6",
+            "C": "4",
+            "D": "5"
+          },
+          "source": "Chương 1 / Câu 68",
+          "answer": "A",
+          "explanation": "Theo năng lực, cách phân loại này gồm AI hẹp (ANI), AI tổng quát (AGI) và siêu trí tuệ nhân tạo (ASI). Cách phân loại theo chức năng có thể cho số nhóm khác."
+        },
+        {
+          "id": "ung-dung-ai-c1-q69",
+          "number": 69,
+          "text": "Học sâu (Deep Learning) khác học máy truyền thống ở điểm nào?",
+          "options": {
+            "A": "Dựa trên mạng nơ-ron nhiều lớp",
+            "B": "Không cần tính toán",
+            "C": "Không sử dụng dữ liệu",
+            "D": "Chỉ dùng cho văn bản"
+          },
+          "source": "Chương 1 / Câu 69",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q70",
+          "number": 70,
+          "text": "Trong học máy, thành phần nào dùng để đo lường sự khác biệt giữa dự đoán và giá trị thực tế?",
+          "options": {
+            "A": "Hàm mất mát (Loss function)",
+            "B": "Mô hình",
+            "C": "Thuật toán phân cụm",
+            "D": "Dữ liệu huấn luyện"
+          },
+          "source": "Chương 1 / Câu 70",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q71",
+          "number": 71,
+          "text": "Phát biểu “Phân tích này: tóm tắt dữ liệu quá khứ để trả lời câu hỏi “Điều gì đã xảy ra?”. Phân tích mô tả là việc giải thích dữ liệu lịch sử để hiểu rõ hơn những thay đổi xảy ra, giúp trả lời những câu hỏi về điều gì đã xảy ra. Đây là dạng phân tích có giá trị thấp nhất, chỉ cần yêu cầu kỹ năng phân tích tương đối cơ bản” thuộc loại phân tích nào",
+          "options": {
+            "A": "Phân tích chuẩn đoán",
+            "B": "Phân tích dự đoán",
+            "C": "Phân tích mô tả",
+            "D": "Phân tích đề xuất"
+          },
+          "source": "Chương 1 / Câu 71",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q72",
+          "number": 72,
+          "text": "Công nghệ nào sau đây dùng để lưu trữ dữ liệu phân tán trong Big Data?",
+          "options": {
+            "A": "Hadoop",
+            "B": "PowerPoint",
+            "C": "Word",
+            "D": "Excel"
+          },
+          "source": "Chương 1 / Câu 72",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q73",
+          "number": 73,
+          "text": "Các thách thức khi ứng dụng trí tuệ nhân tạo trong kinh doanh là:",
+          "options": {
+            "A": "Dùng AI có thể giải thích được cho các quyết định của hệ thống",
+            "B": "Dùng AI có thể giải thích được các quyết định quản lý",
+            "C": "Hệ thống có chi phí cao",
+            "D": "Có thể tích hợp các hệ thống trí tuệ nhân tạo vào quy trình kinh doanh hiện có"
+          },
+          "source": "Chương 1 / Câu 73",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c1-q74",
+          "number": 74,
+          "text": "AI yếu (Narrow AI) có đặc điểm nào sau đây?",
+          "options": {
+            "A": "Chỉ thực hiện một nhiệm vụ cụ thể",
+            "B": "Tự suy nghĩ độc lập hoàn toàn",
+            "C": "Có thể làm mọi việc như con người",
+            "D": "Có ý thức như con người"
+          },
+          "source": "Chương 1 / Câu 74",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c1-q75",
+          "number": 75,
+          "text": "Vai trò nào của AI giúp doanh nghiệp đưa ra quyết định tốt hơn dựa trên dữ liệu?",
+          "options": {
+            "A": "Tự động hóa sản xuất",
+            "B": "Thiết kế phần cứng",
+            "C": "Lập trình hệ điều hành",
+            "D": "Phân tích dữ liệu lớn"
+          },
+          "source": "Chương 1 / Câu 75",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "chuong-2",
+      "title": "Chương 2",
+      "questions": [
+        {
+          "id": "ung-dung-ai-c2-q01",
+          "number": 1,
+          "text": "Power BI là viết tắt của cụm từ nào?",
+          "options": {
+            "A": "Powerful Business Interaction",
+            "B": "Power Business Intelligence",
+            "C": "Power Business Integration",
+            "D": "Power Big Intelligence"
+          },
+          "source": "Chương 2 / Câu 1",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q02",
+          "number": 2,
+          "text": "Hàm DISTINCTCOUNT() trong DAX dùng để làm gì?",
+          "options": {
+            "A": "Nhóm dữ liệu theo giá trị trong cột",
+            "B": "Đếm tổng số giá trị trong một cột",
+            "C": "Lọc ra các giá trị khác nhau trong một cột",
+            "D": "Đếm số giá trị khác nhau trong một cột"
+          },
+          "source": "Chương 2 / Câu 2",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q03",
+          "number": 3,
+          "text": "Mục tiêu chính của Data Story là gì?",
+          "options": {
+            "A": "Truyền tải thông tin rõ ràng",
+            "B": "Tăng số dòng dữ liệu",
+            "C": "Giảm số lượng biểu đồ",
+            "D": "Tăng dung lượng dữ liệu"
+          },
+          "source": "Chương 2 / Câu 3",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c2-q04",
+          "number": 4,
+          "text": "Trong Power BI, slicer ảnh hưởng đến loại context nào trong DAX?",
+          "options": {
+            "A": "Row context",
+            "B": "Execution context",
+            "C": "Filter context",
+            "D": "Query context"
+          },
+          "source": "Chương 2 / Câu 4",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c2-q05",
+          "number": 5,
+          "text": "Loại biểu đồ nào phù hợp nhất để so sánh giá trị giữa các danh mục độc lập?",
+          "options": {
+            "A": "Biểu đồ phân tán (scatter plot)",
+            "B": "Biểu đồ thanh (bar chart)",
+            "C": "Biểu đồ cột chồng (stacked bar chart)",
+            "D": "Biểu đồ tròn (pie chart)"
+          },
+          "source": "Chương 2 / Câu 5",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q06",
+          "number": 6,
+          "text": "Fields Pane dùng để:",
+          "options": {
+            "A": "Quản lý trường dữ liệu",
+            "B": "Xuất dữ liệu",
+            "C": "Màu sắc",
+            "D": "Chia sẻ"
+          },
+          "source": "Chương 2 / Câu 6",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c2-q07",
+          "number": 7,
+          "text": "Công cụ làm sạch và biến đổi dữ liệu trong Power BI Desktop là:",
+          "options": {
+            "A": "Power Query",
+            "B": "Power Connect",
+            "C": "Power Refresh",
+            "D": "Power Model"
+          },
+          "source": "Chương 2 / Câu 7",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c2-q08",
+          "number": 8,
+          "text": "Trong Power BI, thành phần chính của Card gồm bao nhiêu phần?",
+          "options": {
+            "A": "5",
+            "B": "3",
+            "C": "4",
+            "D": "2"
+          },
+          "source": "Chương 2 / Câu 8",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q09",
+          "number": 9,
+          "text": "Hàm IF() trong DAX có ít nhất bao nhiêu tham số?",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "4",
+            "D": "3"
+          },
+          "source": "Chương 2 / Câu 9",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q10",
+          "number": 10,
+          "text": "Visualization trong Power BI dùng để:",
+          "options": {
+            "A": "Lập trình hệ thống",
+            "B": "Lưu dữ liệu",
+            "C": "Mua bản quyền",
+            "D": "Tạo biểu đồ trực quan"
+          },
+          "source": "Chương 2 / Câu 10",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q11",
+          "number": 11,
+          "text": "Khi dữ liệu địa lý không rõ ranh giới, không nên dùng:",
+          "options": {
+            "A": "Azure Map",
+            "B": "Scatter",
+            "C": "Map",
+            "D": "Filled Map"
+          },
+          "source": "Chương 2 / Câu 11",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q12",
+          "number": 12,
+          "text": "Funnel Chart dùng để phân tích:",
+          "options": {
+            "A": "Địa lý",
+            "B": "DAX",
+            "C": "Quy trình giảm dần",
+            "D": "Thời gian"
+          },
+          "source": "Chương 2 / Câu 12",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c2-q13",
+          "number": 13,
+          "text": "Trong Power BI, khi sử dụng slicer trên cột có giá trị Null, điều gì xảy ra?",
+          "options": {
+            "A": "Null luôn hiển thị",
+            "B": "Null không thể lọc",
+            "C": "Power BI lỗi",
+            "D": "Null có thể bị loại bỏ hoặc hiển thị tùy filter"
+          },
+          "source": "Chương 2 / Câu 13",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q14",
+          "number": 14,
+          "text": "Hàm MOD() trong DAX trả về gì?",
+          "options": {
+            "A": "Chuỗi",
+            "B": "Phần dư",
+            "C": "Tổng",
+            "D": "Trung bình"
+          },
+          "source": "Chương 2 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q15",
+          "number": 15,
+          "text": "Microsoft Power BI hỗ trợ phân tích dữ liệu từ những nguồn nào?",
+          "options": {
+            "A": "Chỉ dữ liệu định lượng",
+            "B": "Chỉ dữ liệu từ hệ sinh thái Microsoft",
+            "C": "Chỉ dữ liệu định tính",
+            "D": "Kết hợp bảng tính Excel, cơ sở dữ liệu đám mây, và dữ liệu cục bộ"
+          },
+          "source": "Chương 2 / Câu 15",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q16",
+          "number": 16,
+          "text": "Hàm DATEADD() trong DAX dùng để làm gì??",
+          "options": {
+            "A": "Tính số ngày từ một mốc đến hiện tại",
+            "B": "Tính khoảng cách giữa hai mốc thời gian",
+            "C": "Dịch chuyển một cột ngày theo đơn vị thời gian xác định (ngày, tháng, năm, …)",
+            "D": "Lọc dữ liệu theo điều kiện ngày"
+          },
+          "source": "Chương 2 / Câu 16",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c2-q17",
+          "number": 17,
+          "text": "Khi làm Stacked Area Chart nên áp dụng khi:",
+          "options": {
+            "A": "Dữ liệu rời rạc",
+            "B": "Có 1 chỉ số chia nhiều nhóm & theo thời gian",
+            "C": "Có nhiều chỉ số khác nhau",
+            "D": "Không theo thời gian"
+          },
+          "source": "Chương 2 / Câu 17",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q18",
+          "number": 18,
+          "text": "Power BI Desktop là:",
+          "options": {
+            "A": "Ứng dụng miễn phí cài trên máy tính để tạo báo cáo",
+            "B": "Phiên bản server nội bộ",
+            "C": "Ứng dụng trả phí trên máy tính",
+            "D": "Phiên bản web"
+          },
+          "source": "Chương 2 / Câu 18",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c2-q19",
+          "number": 19,
+          "text": "Trong Power BI, Slicer dùng để?",
+          "options": {
+            "A": "Vẽ chart",
+            "B": "Lọc dữ liệu",
+            "C": "Tạo bảng",
+            "D": "Tính toán"
+          },
+          "source": "Chương 2 / Câu 19",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q20",
+          "number": 20,
+          "text": "Hàm CALENDAR() trong DAX trả về kết quả gì?",
+          "options": {
+            "A": "Một tập hợp giá trị được lọc theo điều kiện",
+            "B": "Một bảng chứa một cột các ngày liên tiếp",
+            "C": "Một cột ngày trong bảng hiện tại",
+            "D": "Một giá trị ngày cụ thể"
+          },
+          "source": "Chương 2 / Câu 20",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q21",
+          "number": 21,
+          "text": "Trong Power BI, khi chọn nhiều giá trị trong Slicer dạng list, điều gì xảy ra?",
+          "options": {
+            "A": "Áp dụng OR",
+            "B": "Không lọc",
+            "C": "Lỗi dữ liệu",
+            "D": "Áp dụng AND"
+          },
+          "source": "Chương 2 / Câu 21",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c2-q22",
+          "number": 22,
+          "text": "Power BI hiện có thể sử dụng trên những nền tảng nào?",
+          "options": {
+            "A": "Chỉ Desktop",
+            "B": "Web, Desktop, Mobile",
+            "C": "Desktop và Web",
+            "D": "Mobile và Desktop"
+          },
+          "source": "Chương 2 / Câu 22",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q23",
+          "number": 23,
+          "text": "Khi muốn nối nhiều bảng dữ liệu thì sẽ sử dụng thao tác nào dưới đây:",
+          "options": {
+            "A": "Split Column",
+            "B": "Merge Queries",
+            "C": "Tooltip",
+            "D": "Pivot"
+          },
+          "source": "Chương 2 / Câu 23",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q24",
+          "number": 24,
+          "text": "Hàm DIVIDE() trong DAX tránh lỗi gì?",
+          "options": {
+            "A": "Chia cho 0",
+            "B": "Sai kiểu",
+            "C": "Null",
+            "D": "Trùng dữ liệu"
+          },
+          "source": "Chương 2 / Câu 24",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c2-q25",
+          "number": 25,
+          "text": "Hàm SUM() trong DAX dùng để?",
+          "options": {
+            "A": "Đếm",
+            "B": "Lọc",
+            "C": "Sắp xếp",
+            "D": "Tính tổng"
+          },
+          "source": "Chương 2 / Câu 25",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q26",
+          "number": 26,
+          "text": "Hàm REMOVEFILTERS() trong DAX dùng để?",
+          "options": {
+            "A": "Tạo bảng",
+            "B": "Thêm filter",
+            "C": "Xóa filter",
+            "D": "Nối chuỗi"
+          },
+          "source": "Chương 2 / Câu 26",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c2-q27",
+          "number": 27,
+          "text": "Get Data dùng để:",
+          "options": {
+            "A": "Xuất báo cáo",
+            "B": "Sao lưu báo cáo",
+            "C": "Kết nối dữ liệu",
+            "D": "Lưu dữ liệu"
+          },
+          "source": "Chương 2 / Câu 27",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c2-q28",
+          "number": 28,
+          "text": "Power BI Report Server phù hợp cho tổ chức nào?",
+          "options": {
+            "A": "Không quan tâm bảo mật",
+            "B": "Cá nhân sử dụng",
+            "C": "Muốn chia sẻ công khai",
+            "D": "Yêu cầu bảo mật cao, lưu nội bộ"
+          },
+          "source": "Chương 2 / Câu 28",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q29",
+          "number": 29,
+          "text": "Hàm DATE() trong DAX trả về giá trị nào sau đây?",
+          "options": {
+            "A": "True nếu giá trị kiểm tra là giá trị kiểu DATE, ngược lại là False",
+            "B": "Số ngày giữa hai mốc thời gian",
+            "C": "Một chuỗi biểu diễn ngày tháng",
+            "D": "Một giá trị kiểu Date (ngày tháng)"
+          },
+          "source": "Chương 2 / Câu 29",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q30",
+          "number": 30,
+          "text": "Data story là gì?",
+          "options": {
+            "A": "Lưu trữ dữ liệu",
+            "B": "Kết hợp dữ liệu, hình ảnh và kể chuyện",
+            "C": "Phân tích dữ liệu bằng code",
+            "D": "Làm sạch dữ liệu"
+          },
+          "source": "Chương 2 / Câu 30",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q31",
+          "number": 31,
+          "text": "Thành phần Tooltips trong các biểu đồ dùng để:",
+          "options": {
+            "A": "Xuất PDF",
+            "B": "Hiển thị thông tin phụ",
+            "C": "Đổi màu",
+            "D": "Reset dữ liệu"
+          },
+          "source": "Chương 2 / Câu 31",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q32",
+          "number": 32,
+          "text": "Hàm DATEDIFF() trong DAX dùng để làm gì?",
+          "options": {
+            "A": "Tính tổng số ngày từ một mốc đến hiện tại",
+            "B": "Kiểm tra hai ngày có bằng nhau hay không",
+            "C": "Lọc các giá trị ngày nằm giữa hai mốc",
+            "D": "Tính khoảng cách thời gian giữa hai mốc theo đơn vị xác định (ngày, tháng, năm,…)"
+          },
+          "source": "Chương 2 / Câu 32",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q33",
+          "number": 33,
+          "text": "DAX là gì?",
+          "options": {
+            "A": "Hệ điều hành",
+            "B": "Ngôn ngữ công thức",
+            "C": "Database",
+            "D": "Ngôn ngữ hình thức"
+          },
+          "source": "Chương 2 / Câu 33",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q34",
+          "number": 34,
+          "text": "Trong nhóm biểu đồ Bar & Column chart, biểu đồ 100% Stacked Column thể hiện",
+          "options": {
+            "A": "Tỷ lệ (%)",
+            "B": "Chuỗi thời gian",
+            "C": "Giá trị tuyệt đối",
+            "D": "Số lượng"
+          },
+          "source": "Chương 2 / Câu 34",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c2-q35",
+          "number": 35,
+          "text": "Trong nhóm biểu đồ về Map, điểm khác cơ bản giữa biểu đồ Filled Map khác Map là:",
+          "options": {
+            "A": "Không cần dữ liệu",
+            "B": "Tô vùng địa lý",
+            "C": "Có bong bóng",
+            "D": "Có Tooltips"
+          },
+          "source": "Chương 2 / Câu 35",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q36",
+          "number": 36,
+          "text": "Power BI Report Server phù hợp nhất với tổ chức:",
+          "options": {
+            "A": "Cá nhân",
+            "B": "Không cần bảo mật",
+            "C": "Bảo mật cao/on-premises",
+            "D": "Startup"
+          },
+          "source": "Chương 2 / Câu 36",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c2-q37",
+          "number": 37,
+          "text": "Trong Power BI, khi nào nên dùng FORMAT?",
+          "options": {
+            "A": "Khi cần filter",
+            "B": "Khi dữ liệu lớn",
+            "C": "Khi cần hiển thị text đặc biệt",
+            "D": "Khi cần tính toán tiếp"
+          },
+          "source": "Chương 2 / Câu 37",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c2-q38",
+          "number": 38,
+          "text": "Trong Power BI, khi cập nhật Bookmark (Update), điều gì xảy ra?",
+          "options": {
+            "A": "Ghi đè trạng thái hiện tại vào Bookmark",
+            "B": "Xóa Bookmark",
+            "C": "Reset dữ liệu",
+            "D": "Tạo Bookmark mới"
+          },
+          "source": "Chương 2 / Câu 38",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c2-q39",
+          "number": 39,
+          "text": "Hàm SAMEPERIODLASTYEAR() trong DAX dùng để làm gì?",
+          "options": {
+            "A": "Kết hợp nhiều cột thời gian thành một",
+            "B": "Lọc dữ liệu theo một khoảng thời gian",
+            "C": "Tạo bảng chứa các ngày trong khoảng xác định",
+            "D": "Trả về tập các ngày tương ứng cùng kỳ năm trước"
+          },
+          "source": "Chương 2 / Câu 39",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q40",
+          "number": 40,
+          "text": "Data Story giúp gì cho doanh nghiệp?",
+          "options": {
+            "A": "Giảm dữ liệu",
+            "B": "Giảm phân tích",
+            "C": "Tăng lỗi",
+            "D": "Ra quyết định tốt hơn"
+          },
+          "source": "Chương 2 / Câu 40",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c2-q41",
+          "number": 41,
+          "text": "Power BI được phát triển bởi hãng nào?",
+          "options": {
+            "A": "Microsoft",
+            "B": "Google",
+            "C": "Oracle",
+            "D": "IBM"
+          },
+          "source": "Chương 2 / Câu 41",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c2-q42",
+          "number": 42,
+          "text": "Công ty muốn so sánh doanh số của 5 sản phẩm trong 4 quý liên tiếp. Loại biểu đồ nào phù hợp nhất?",
+          "options": {
+            "A": "Biểu đồ phân tán (Scatter Plot)",
+            "B": "Biểu đồ cột nhóm (Clustered Column Chart)",
+            "C": "Biểu đồ xếp chồng 100% (100% Stacked Column Chart)",
+            "D": "Biểu đồ phễu (Funnel Chart)"
+          },
+          "source": "Chương 2 / Câu 42",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q43",
+          "number": 43,
+          "text": "Hàm ROUND() trong DAX dùng để?",
+          "options": {
+            "A": "Nối chuỗi",
+            "B": "Đếm",
+            "C": "Làm tròn",
+            "D": "Lọc"
+          },
+          "source": "Chương 2 / Câu 43",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c2-q44",
+          "number": 44,
+          "text": "Trong Power BI, khi Analyze cho thấy một dimension ảnh hưởng lớn nhất, điều đó có nghĩa là gì?",
+          "options": {
+            "A": "Dimension đó có nhiều null",
+            "B": "Dimension đó giải thích phần lớn sự thay đổi/phân phối",
+            "C": "Dimension đó có nhiều dữ liệu nhất",
+            "D": "Dimension đó là khóa chính"
+          },
+          "source": "Chương 2 / Câu 44",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c2-q45",
+          "number": 45,
+          "text": "Trong Power BI, slicer dạng “Between” thường dùng cho kiểu dữ liệu nào?",
+          "options": {
+            "A": "Text",
+            "B": "Image",
+            "C": "Numeric hoặc Date",
+            "D": "Boolean"
+          },
+          "source": "Chương 2 / Câu 45",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "chuong-3",
+      "title": "Chương 3",
+      "questions": [
+        {
+          "id": "ung-dung-ai-c3-q01",
+          "number": 1,
+          "text": "Canva hỗ trợ mindmap tốt ở điểm nào?",
+          "options": {
+            "A": "Giao diện kéo thả và nhiều mẫu",
+            "B": "Không có mẫu",
+            "C": "Không chia sẻ",
+            "D": "Chỉ code"
+          },
+          "source": "Chương 3 / Câu 1",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q02",
+          "number": 2,
+          "text": "Trong kinh doanh, One-Shot có thể dùng để?",
+          "options": {
+            "A": "Xây dựng phần cứng",
+            "B": "Huấn luyện AI từ đầu",
+            "C": "Quản lý server",
+            "D": "Tạo mẫu email marketing theo ví dụ"
+          },
+          "source": "Chương 3 / Câu 2",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c3-q03",
+          "number": 3,
+          "text": "Tiêu chí quan trọng nhất để đánh giá prompt hiệu quả là gì?",
+          "options": {
+            "A": "Thời gian gõ",
+            "B": "Số từ khóa kỹ thuật",
+            "C": "Độ dài prompt",
+            "D": "Đáp ứng đúng mục tiêu và yêu cầu đầu ra"
+          },
+          "source": "Chương 3 / Câu 3",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c3-q04",
+          "number": 4,
+          "text": "Thành phần quan trọng nhất của chatbot AI là gì?",
+          "options": {
+            "A": "Hệ điều hành",
+            "B": "Mô hình xử lý ngôn ngữ tự nhiên (NLP)",
+            "C": "Phần cứng lớn",
+            "D": "Giao diện phức tạp"
+          },
+          "source": "Chương 3 / Câu 4",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q05",
+          "number": 5,
+          "text": "Lợi ích nổi bật của chatbot AI so với rule-based là gì?",
+          "options": {
+            "A": "Không cần dữ liệu",
+            "B": "Chỉ trả lời kịch bản",
+            "C": "Chỉ hoạt động giờ hành chính",
+            "D": "Hiểu ngôn ngữ tự nhiên và học hỏi"
+          },
+          "source": "Chương 3 / Câu 5",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c3-q06",
+          "number": 6,
+          "text": "Nhận định nào đúng về vai trò của kỹ thuật xây dựng prompt?",
+          "options": {
+            "A": "Prompt chỉ quan trọng trong lập trình",
+            "B": "Prompt tốt quyết định trực tiếp chất lượng đầu ra của AI",
+            "C": "Chỉ cần dữ liệu lớn",
+            "D": "Prompt không ảnh hưởng kết quả"
+          },
+          "source": "Chương 3 / Câu 6",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q07",
+          "number": 7,
+          "text": "Mối quan hệ đúng giữa kỹ năng prompt và ứng dụng AI trong kinh doanh là gì?",
+          "options": {
+            "A": "Kỹ năng prompt là năng lực cốt lõi",
+            "B": "Chỉ mang tính phụ trợ",
+            "C": "Prompt không cần thiết",
+            "D": "Prompt chỉ cho lập trình viên"
+          },
+          "source": "Chương 3 / Câu 7",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q08",
+          "number": 8,
+          "text": "Trong kỹ thuật prompt nâng cao, việc chỉ định “vai trò” cho AI nhằm mục đích gì?",
+          "options": {
+            "A": "Làm tăng tốc độ xử lý phần cứng",
+            "B": "Giảm chi phí triển khai AI",
+            "C": "Thay thế hoàn toàn nhà quản lý",
+            "D": "Giúp AI định hướng cách suy luận và trả lời sát với ngữ cảnh kinh doanh"
+          },
+          "source": "Chương 3 / Câu 8",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c3-q09",
+          "number": 9,
+          "text": "One-Shot Prompting là gì?",
+          "options": {
+            "A": "Cung cấp nhiều ví dụ",
+            "B": "Phương pháp cung cấp đúng một ví dụ minh họa cho AI",
+            "C": "Không cung cấp ví dụ",
+            "D": "Huấn luyện lại mô hình"
+          },
+          "source": "Chương 3 / Câu 9",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q10",
+          "number": 10,
+          "text": "Zero-Shot thường phù hợp với loại nhiệm vụ nào?",
+          "options": {
+            "A": "Nhiệm vụ chỉ dành cho chuyên gia",
+            "B": "Nhiệm vụ cần nhiều dữ liệu huấn luyện",
+            "C": "Nhiệm vụ yêu cầu huấn luyện sâu",
+            "D": "Nhiệm vụ đơn giản, phổ biến"
+          },
+          "source": "Chương 3 / Câu 10",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c3-q11",
+          "number": 11,
+          "text": "Vai trò của chatbot AI trong chuyển đổi số doanh nghiệp là gì?",
+          "options": {
+            "A": "Nâng cao trải nghiệm khách hàng và tối ưu chi phí",
+            "B": "Chỉ cho doanh nghiệp công nghệ",
+            "C": "Không ảnh hưởng kinh doanh",
+            "D": "Thay thế hoàn toàn nhân viên"
+          },
+          "source": "Chương 3 / Câu 11",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q12",
+          "number": 12,
+          "text": "AI chatbot có thể thay thế hoàn toàn con người không?",
+          "options": {
+            "A": "Không, chỉ hỗ trợ",
+            "B": "Chỉ dùng nội bộ",
+            "C": "Có hoàn toàn",
+            "D": "Không dùng được"
+          },
+          "source": "Chương 3 / Câu 12",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q13",
+          "number": 13,
+          "text": "Bước quan trọng nhất khi dùng AI tạo mind map chiến lược là gì?",
+          "options": {
+            "A": "In ra giấy",
+            "B": "Xác định chủ đề trung tâm và các nhánh chính",
+            "C": "Chọn màu sắc",
+            "D": "Trang trí hình ảnh"
+          },
+          "source": "Chương 3 / Câu 13",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q14",
+          "number": 14,
+          "text": "Mục đích chính của AI trong xây dựng bản đồ tư duy là gì?",
+          "options": {
+            "A": "Hệ thống hóa ý tưởng và hỗ trợ ra quyết định",
+            "B": "Thiết kế phần cứng",
+            "C": "Thay thế tư duy con người",
+            "D": "Tăng dung lượng lưu trữ"
+          },
+          "source": "Chương 3 / Câu 14",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q15",
+          "number": 15,
+          "text": "Chỉ định định dạng đầu ra trong prompt có tác dụng gì?",
+          "options": {
+            "A": "Không ảnh hưởng",
+            "B": "Chỉ mang tính thẩm mỹ",
+            "C": "Giúp kết quả dễ đọc và ra quyết định",
+            "D": "Giảm độ chính xác"
+          },
+          "source": "Chương 3 / Câu 15",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c3-q16",
+          "number": 16,
+          "text": "Hạn chế của One-Shot Prompting là gì?",
+          "options": {
+            "A": "Không dùng được AI",
+            "B": "Phụ thuộc chất lượng ví dụ duy nhất",
+            "C": "Không cần prompt",
+            "D": "Không tạo được kết quả"
+          },
+          "source": "Chương 3 / Câu 16",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q17",
+          "number": 17,
+          "text": "So sánh các phiên bản prompt nhằm mục đích gì?",
+          "options": {
+            "A": "Giảm thời gian dùng AI",
+            "B": "Xác định prompt tối ưu nhất",
+            "C": "Đánh giá phần cứng",
+            "D": "Tăng số prompt"
+          },
+          "source": "Chương 3 / Câu 17",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q18",
+          "number": 18,
+          "text": "Điểm khác biệt chính của One-Shot so với Zero-Shot là gì?",
+          "options": {
+            "A": "Có một ví dụ minh họa",
+            "B": "Có nhiều dữ liệu huấn luyện",
+            "C": "Không cần prompt",
+            "D": "Chỉ dùng cho hình ảnh"
+          },
+          "source": "Chương 3 / Câu 18",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q19",
+          "number": 19,
+          "text": "Prompt hiệu quả khi kết quả AI có đặc điểm nào?",
+          "options": {
+            "A": "Phù hợp ngữ cảnh và dùng ngay",
+            "B": "Chung chung",
+            "C": "Chỉ lý thuyết",
+            "D": "Dài nhất có thể"
+          },
+          "source": "Chương 3 / Câu 19",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q20",
+          "number": 20,
+          "text": "Yếu tố nào quan trọng nhất giúp prompt cho ChatGPT trong kinh doanh đạt hiệu quả cao?",
+          "options": {
+            "A": "Chỉ đặt câu hỏi dạng Yes/No",
+            "B": "Sử dụng nhiều thuật ngữ kỹ thuật phức tạp",
+            "C": "Mô tả rõ mục tiêu, bối cảnh và yêu cầu đầu ra",
+            "D": "Viết prompt càng ngắn càng tốt"
+          },
+          "source": "Chương 3 / Câu 20",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c3-q21",
+          "number": 21,
+          "text": "Tại sao AI cần dữ liệu lớn?",
+          "options": {
+            "A": "Để học và cải thiện kết quả",
+            "B": "Không cần dữ liệu",
+            "C": "Để lưu file",
+            "D": "Để giảm hiệu suất"
+          },
+          "source": "Chương 3 / Câu 21",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q22",
+          "number": 22,
+          "text": "Ưu điểm của Zero-Shot Prompting là gì?",
+          "options": {
+            "A": "Thay thế hoàn toàn con người",
+            "B": "Tiết kiệm thời gian và không cần chuẩn bị ví dụ",
+            "C": "Luôn chính xác tuyệt đối",
+            "D": "Không cần dữ liệu đầu vào"
+          },
+          "source": "Chương 3 / Câu 22",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q23",
+          "number": 23,
+          "text": "Vì sao prompt mơ hồ dẫn đến kết quả AI kém chất lượng?",
+          "options": {
+            "A": "Phần cứng yếu",
+            "B": "Dữ liệu luôn sai",
+            "C": "AI thiếu thông tin và định hướng",
+            "D": "AI không hiểu ngôn ngữ"
+          },
+          "source": "Chương 3 / Câu 23",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c3-q24",
+          "number": 24,
+          "text": "Khi AI cho kết quả chưa đạt, cách điều chỉnh prompt phù hợp là gì?",
+          "options": {
+            "A": "Đổi công cụ AI",
+            "B": "Phân tích điểm chưa đạt và chỉnh sửa cụ thể hơn",
+            "C": "Giữ nguyên prompt",
+            "D": "Giảm yêu cầu"
+          },
+          "source": "Chương 3 / Câu 24",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q25",
+          "number": 25,
+          "text": "Trong kinh doanh, Zero-Shot có thể dùng để làm gì?",
+          "options": {
+            "A": "Tạo nội dung marketing nhanh chóng",
+            "B": "Tối ưu CPU",
+            "C": "Huấn luyện mô hình AI mới",
+            "D": "Xây dựng phần cứng AI"
+          },
+          "source": "Chương 3 / Câu 25",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q26",
+          "number": 26,
+          "text": "Lợi ích nổi bật của AI tạo mind map so với thủ công là gì?",
+          "options": {
+            "A": "Không cần người dùng",
+            "B": "Giảm nhu cầu phân tích",
+            "C": "Chỉ cho cá nhân",
+            "D": "Tạo cấu trúc nhanh và dễ điều chỉnh"
+          },
+          "source": "Chương 3 / Câu 26",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c3-q27",
+          "number": 27,
+          "text": "Ưu điểm của One-Shot Prompting là gì?",
+          "options": {
+            "A": "Cân bằng giữa đơn giản và hiệu quả",
+            "B": "Không cần kiểm tra",
+            "C": "Luôn chính xác tuyệt đối",
+            "D": "Không cần dữ liệu"
+          },
+          "source": "Chương 3 / Câu 27",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q28",
+          "number": 28,
+          "text": "Khi xây dựng prompt để AI hỗ trợ phân tích báo cáo kinh doanh, cách tiếp cận nào là phù hợp nhất?",
+          "options": {
+            "A": "Cung cấp dữ liệu, vai trò AI và định dạng kết quả mong muốn",
+            "B": "Chỉ yêu cầu AI “phân tích giúp tôi”",
+            "C": "Để AI tự quyết định nội dung phân tích",
+            "D": "Đưa dữ liệu nhưng không nêu mục đích"
+          },
+          "source": "Chương 3 / Câu 28",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q29",
+          "number": 29,
+          "text": "Precision trả lời câu hỏi nào?",
+          "options": {
+            "A": "Bao nhiêu người dùng",
+            "B": "Tốc độ mạng nhanh hay chậm",
+            "C": "Có bao nhiêu dữ liệu",
+            "D": "Khi mô hình dự đoán “có”, mức độ đáng tin là bao nhiêu"
+          },
+          "source": "Chương 3 / Câu 29",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c3-q30",
+          "number": 30,
+          "text": "Prompt nào thể hiện rõ ràng và cụ thể trong kinh doanh?",
+          "options": {
+            "A": "Phân tích giúp tôi",
+            "B": "Nói chung về marketing",
+            "C": "Viết gì đó về kinh doanh",
+            "D": "Bạn là chuyên gia marketing, hãy phân tích chiến dịch X trong 300 từ"
+          },
+          "source": "Chương 3 / Câu 30",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c3-q31",
+          "number": 31,
+          "text": "Bước kiểm tra chatbot trong Dialogflow giúp gì?",
+          "options": {
+            "A": "Lưu dữ liệu",
+            "B": "Đánh giá phản hồi chatbot có đúng không",
+            "C": "Xóa lỗi",
+            "D": "Tăng tốc hệ thống"
+          },
+          "source": "Chương 3 / Câu 31",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q32",
+          "number": 32,
+          "text": "AI xây dựng mindmap hiệu quả nhất khi nào?",
+          "options": {
+            "A": "Không kiểm tra kết quả",
+            "B": "Có dữ liệu đầu vào rõ ràng và mục tiêu cụ thể",
+            "C": "Không xác định chủ đề",
+            "D": "Chỉ vài từ khóa rời rạc"
+          },
+          "source": "Chương 3 / Câu 32",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q33",
+          "number": 33,
+          "text": "Gemini phù hợp nhất khi nào?",
+          "options": {
+            "A": "Chỉ xử lý ảnh",
+            "B": "Cần xử lý dữ liệu đa dạng",
+            "C": "Chỉ offline",
+            "D": "Không có dữ liệu"
+          },
+          "source": "Chương 3 / Câu 33",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c3-q34",
+          "number": 34,
+          "text": "Mục tiêu chính của chatbot trong kinh doanh là gì?",
+          "options": {
+            "A": "Chỉ giải trí",
+            "B": "Thay thế toàn bộ công nghệ thông tin",
+            "C": "Không cần tích hợp",
+            "D": "Tự động hóa giao tiếp và nâng cao dịch vụ"
+          },
+          "source": "Chương 3 / Câu 34",
+          "answer": "D",
+          "explanation": "Chatbot tự động xử lý các trao đổi thường gặp để phản hồi nhanh hơn và hỗ trợ nâng cao chất lượng dịch vụ."
+        },
+        {
+          "id": "ung-dung-ai-c3-q35",
+          "number": 35,
+          "text": "Vai trò của đánh giá prompt trong chiến lược AI doanh nghiệp là gì?",
+          "options": {
+            "A": "Tối ưu chất lượng đầu ra và giá trị ứng dụng",
+            "B": "Chỉ cho lập trình viên",
+            "C": "Chỉ mang tính hình thức",
+            "D": "Không cần đánh giá"
+          },
+          "source": "Chương 3 / Câu 35",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q36",
+          "number": 36,
+          "text": "Trong XMind, phím Tab có chức năng gì?",
+          "options": {
+            "A": "Xóa",
+            "B": "In",
+            "C": "Lưu file",
+            "D": "Thêm nhánh con"
+          },
+          "source": "Chương 3 / Câu 36",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c3-q37",
+          "number": 37,
+          "text": "Yếu tố giúp chatbot tư vấn chính xác hơn là gì?",
+          "options": {
+            "A": "Không cập nhật dữ liệu",
+            "B": "Tăng màu giao diện",
+            "C": "Huấn luyện bằng dữ liệu hội thoại phù hợp",
+            "D": "Giảm câu hỏi"
+          },
+          "source": "Chương 3 / Câu 37",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c3-q38",
+          "number": 38,
+          "text": "Hạn chế chính của Zero-Shot Prompting là gì?",
+          "options": {
+            "A": "Không sử dụng được AI",
+            "B": "Không có đầu ra",
+            "C": "Độ chính xác có thể thấp với bài toán phức tạp",
+            "D": "Không cần dữ liệu"
+          },
+          "source": "Chương 3 / Câu 38",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c3-q39",
+          "number": 39,
+          "text": "Đặc điểm chính của Zero-Shot Prompting là gì?",
+          "options": {
+            "A": "Không sử dụng dữ liệu mẫu trong prompt",
+            "B": "Luôn cần dữ liệu lớn",
+            "C": "Không dùng được trong NLP",
+            "D": "Chỉ áp dụng cho học có giám sát"
+          },
+          "source": "Chương 3 / Câu 39",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q40",
+          "number": 40,
+          "text": "Trong ứng dụng AI vào kinh doanh, “prompt” được hiểu đúng nhất là gì?",
+          "options": {
+            "A": "Câu lệnh hoặc mô tả đầu vào dùng để hướng dẫn AI thực hiện nhiệm vụ",
+            "B": "Kết quả đầu ra do AI sinh ra",
+            "C": "Phần cứng xử lý dữ liệu AI",
+            "D": "Thuật toán huấn luyện mô hình AI"
+          },
+          "source": "Chương 3 / Câu 40",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q41",
+          "number": 41,
+          "text": "Vai trò đúng của AI trong xây dựng bản đồ tư duy là gì?",
+          "options": {
+            "A": "Luôn đúng mọi bối cảnh",
+            "B": "Chỉ doanh nghiệp công nghệ",
+            "C": "Công cụ hỗ trợ tăng cường tư duy hệ thống",
+            "D": "Thay thế nhà quản lý"
+          },
+          "source": "Chương 3 / Câu 41",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c3-q42",
+          "number": 42,
+          "text": "One-Shot Prompting giúp AI làm gì tốt hơn?",
+          "options": {
+            "A": "Tăng tốc CPU",
+            "B": "Giảm bộ nhớ",
+            "C": "Không có tác dụng",
+            "D": "Hiểu định dạng và yêu cầu đầu ra"
+          },
+          "source": "Chương 3 / Câu 42",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c3-q43",
+          "number": 43,
+          "text": "Khi xây dựng prompt cho AI chăm sóc khách hàng, nội dung cần ưu tiên là gì?",
+          "options": {
+            "A": "Xác định rõ vai trò AI và ngữ cảnh giao tiếp",
+            "B": "Chỉ yêu cầu trả lời nhanh",
+            "C": "Dùng nhiều từ khóa kỹ thuật",
+            "D": "Không cần nêu đối tượng khách hàng"
+          },
+          "source": "Chương 3 / Câu 43",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q44",
+          "number": 44,
+          "text": "Trong Dialog Flow, Intent là gì?",
+          "options": {
+            "A": "Ý định hoặc mục tiêu người dùng",
+            "B": "API",
+            "C": "Dữ liệu lưu trữ",
+            "D": "File cấu hình"
+          },
+          "source": "Chương 3 / Câu 44",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c3-q45",
+          "number": 45,
+          "text": "Accuracy trong đánh giá prompt phản ánh điều gì?",
+          "options": {
+            "A": "Độ dài câu trả lời",
+            "B": "Số lượng token",
+            "C": "Tỷ lệ dự đoán đúng trên tổng số dự đoán",
+            "D": "Tốc độ xử lý"
+          },
+          "source": "Chương 3 / Câu 45",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "chuong-4",
+      "title": "Chương 4",
+      "questions": [
+        {
+          "id": "ung-dung-ai-c4-q01",
+          "number": 1,
+          "text": "Kỹ thuật AI nào thường được sử dụng trong chatbot chăm sóc khách hàng?",
+          "options": {
+            "A": "Xử lý ngôn ngữ tự nhiên (NLP) và mô hình hội thoại",
+            "B": "PCA",
+            "C": "Linear Regression",
+            "D": "ARIMA"
+          },
+          "source": "Chương 4 / Câu 1",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c4-q02",
+          "number": 2,
+          "text": "Nguồn dữ liệu nào thường được sử dụng trong các ứng dụng AI quản lý nhân sự?",
+          "options": {
+            "A": "Dữ liệu hồ sơ nhân viên, hiệu suất, đánh giá và đào tạo.",
+            "B": "Dữ liệu kế toán doanh nghiệp",
+            "C": "Dữ liệu khí tượng.",
+            "D": "Dữ liệu thị trường chứng khoán."
+          },
+          "source": "Chương 4 / Câu 2",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c4-q03",
+          "number": 3,
+          "text": "Thuật toán nào sau đây thường được sử dụng cho bài toán phân khúc khách hàng?",
+          "options": {
+            "A": "Apriori Algorithm",
+            "B": "Linear Regression",
+            "C": "K-means Clustering",
+            "D": "ARIMA"
+          },
+          "source": "Chương 4 / Câu 3",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c4-q04",
+          "number": 4,
+          "text": "Đâu là lợi ích của việc ứng dụng AI trong marketing?",
+          "options": {
+            "A": "Tăng số lượng nhân sự marketing",
+            "B": "Cá nhân hóa trải nghiệm khách hàng ở quy mô lớn.",
+            "C": "Không cần nghiên cứu thị trường",
+            "D": "Giảm hoàn toàn chi phí marketing"
+          },
+          "source": "Chương 4 / Câu 4",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c4-q05",
+          "number": 5,
+          "text": "Trong phát hiện gian lận tài chính (fraud detection), kỹ thuật nào được sử dụng phổ biến?",
+          "options": {
+            "A": "Phân cụm không giám sát và anomaly detection",
+            "B": "PCA thuần túy",
+            "C": "ARIMA",
+            "D": "Hồi quy tuyến tính"
+          },
+          "source": "Chương 4 / Câu 5",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c4-q06",
+          "number": 6,
+          "text": "Rủi ro lớn nhất khi ứng dụng AI trong quản lý nhân sự là gì?",
+          "options": {
+            "A": "Nguy cơ thiên lệch, phân biệt đối xử và xâm phạm quyền riêng tư nhân viên",
+            "B": "AI chỉ phù hợp với doanh nghiệp công nghệ",
+            "C": "AI không xử lý được dữ liệu lớn",
+            "D": "Chi phí triển khai cao"
+          },
+          "source": "Chương 4 / Câu 6",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c4-q07",
+          "number": 7,
+          "text": "Chỉ số nào thường được sử dụng để đánh giá hiệu quả mô hình dự đoán nghỉ việc của nhân viên?",
+          "options": {
+            "A": "ROE",
+            "B": "CPI",
+            "C": "Accuracy, Precision, Recall, AUC",
+            "D": "GDP"
+          },
+          "source": "Chương 4 / Câu 7",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c4-q08",
+          "number": 8,
+          "text": "Rủi ro lớn nhất khi ứng dụng AI trong lĩnh vực tài chính là gì?",
+          "options": {
+            "A": "Rủi ro thiên lệch mô hình và thiếu minh bạch trong quyết định",
+            "B": "AI chỉ dùng cho ngân hàng",
+            "C": "AI không xử lý được dữ liệu lớn",
+            "D": "Chi phí phần cứng cao"
+          },
+          "source": "Chương 4 / Câu 8",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c4-q09",
+          "number": 9,
+          "text": "Bước nào sau đây không thuộc quy trình triển khai AI trong logistics?",
+          "options": {
+            "A": "Triển khai và giám sát hệ thống",
+            "B": "Huấn luyện và đánh giá mô hình",
+            "C": "Thu thập và tiền xử lý dữ liệu vận hành",
+            "D": "Đàm phán hợp đồng vận tải với đối tác"
+          },
+          "source": "Chương 4 / Câu 9",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c4-q10",
+          "number": 10,
+          "text": "Ứng dụng AI trong lĩnh vực tài chính được hiểu đúng nhất là gì?",
+          "options": {
+            "A": "Thay thế hoàn toàn chuyên gia tài chính",
+            "B": "Giao dịch chứng khoán trực tuyến",
+            "C": "Sử dụng phần mềm kế toán tự động",
+            "D": "Ứng dụng thuật toán thông minh để phân tích dữ liệu tài chính và hỗ trợ ra quyết định"
+          },
+          "source": "Chương 4 / Câu 10",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c4-q11",
+          "number": 11,
+          "text": "Nguồn dữ liệu nào thường được sử dụng trong các ứng dụng AI vào lĩnh vực bán hàng và chăm sóc khách hàng?",
+          "options": {
+            "A": "Dữ liệu giao dịch, lịch sử tương tác và phản hồi khách hàng",
+            "B": "Dữ liệu khí hậu",
+            "C": "Dữ liệu sản xuất",
+            "D": "Dữ liệu kế toán nội bộ"
+          },
+          "source": "Chương 4 / Câu 11",
+          "answer": "A"
+        },
+        {
+          "id": "ung-dung-ai-c4-q12",
+          "number": 12,
+          "text": "Bước nào sau đây không thuộc quy trình triển khai AI trong phân tích tài chính?",
+          "options": {
+            "A": "Đánh giá và hiệu chỉnh mô hình",
+            "B": "Công bố báo cáo tài chính theo chuẩn kế toán",
+            "C": "Thu thập và làm sạch dữ liệu",
+            "D": "Huấn luyện và kiểm định mô hình"
+          },
+          "source": "Chương 4 / Câu 12",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c4-q13",
+          "number": 13,
+          "text": "Đâu là lợi ích của ứng dụng AI trong quản lý nhân sự?",
+          "options": {
+            "A": "Tăng khối lượng giấy tờ nhân sự",
+            "B": "Loại bỏ yếu tố con người trong tuyển dụng",
+            "C": "Giảm hoàn toàn chi phí tiền lương",
+            "D": "Nâng cao chất lượng tuyển dụng và quản trị nhân lực dựa trên dữ liệu"
+          },
+          "source": "Chương 4 / Câu 13",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c4-q14",
+          "number": 14,
+          "text": "Nguồn dữ liệu nào thường được sử dụng trong các ứng dụng AI logistics?",
+          "options": {
+            "A": "Dữ liệu giáo dục",
+            "B": "Dữ liệu GPS, đơn hàng, tồn kho và thời gian giao nhận",
+            "C": "Dữ liệu nhân khẩu học",
+            "D": "Dữ liệu y tế"
+          },
+          "source": "Chương 4 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c4-q15",
+          "number": 15,
+          "text": "Ứng dụng AI trong quản lý nhân sự được hiểu đúng nhất là gì?",
+          "options": {
+            "A": "Thay thế hoàn toàn bộ phận nhân sự",
+            "B": "Sử dụng phần mềm chấm công tự động",
+            "C": "Ứng dụng các thuật toán thông minh để phân tích dữ liệu nhân sự và hỗ trợ ra quyết định quản lý người lao động",
+            "D": "Số hóa hồ sơ nhân viên"
+          },
+          "source": "Chương 4 / Câu 15",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c4-q16",
+          "number": 16,
+          "text": "Nguồn dữ liệu nào thường được sử dụng trong các ứng dụng AI tài chính?",
+          "options": {
+            "A": "Dữ liệu khí tượng",
+            "B": "Dữ liệu hành vi tiêu dùng chung",
+            "C": "Dữ liệu tài chính – tín dụng – giao dịch",
+            "D": "Dữ liệu giáo dục"
+          },
+          "source": "Chương 4 / Câu 16",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c4-q17",
+          "number": 17,
+          "text": "AI được sử dụng trong quản lý kho để làm gì là chủ yếu?",
+          "options": {
+            "A": "Tăng số lượng kho",
+            "B": "Thay thế nhân viên kho",
+            "C": "Dự đoán nhu cầu xuất – nhập và tối ưu bố trí kho",
+            "D": "Chỉ ghi nhận tồn kho"
+          },
+          "source": "Chương 4 / Câu 17",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c4-q18",
+          "number": 18,
+          "text": "Ứng dụng AI trong bán hàng và chăm sóc khách hàng được hiểu đúng nhất là gì?",
+          "options": {
+            "A": "Thay thế hoàn toàn nhân viên bán hàng",
+            "B": "Ứng dụng thuật toán thông minh để phân tích dữ liệu khách hàng và hỗ trợ tương tác, bán hàng hiệu quả hơn",
+            "C": "Tự động gửi email hàng loạt",
+            "D": "Sử dụng phần mềm quản lý khách hàng (CRM) truyền thống"
+          },
+          "source": "Chương 4 / Câu 18",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c4-q19",
+          "number": 19,
+          "text": "Ứng dụng AI trong logistics được hiểu đúng nhất là gì?",
+          "options": {
+            "A": "Sử dụng phần mềm quản lý kho truyền thống",
+            "B": "Thay thế hoàn toàn nhân viên logistics",
+            "C": "Số hóa chứng từ vận tải",
+            "D": "Ứng dụng thuật toán thông minh để tối ưu vận chuyển, kho bãi và dòng hàng hóa dựa trên dữ liệu"
+          },
+          "source": "Chương 4 / Câu 19",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c4-q20",
+          "number": 20,
+          "text": "Đâu là lợi ích của ứng dụng AI trong tài chính?",
+          "options": {
+            "A": "Loại bỏ hoàn toàn rủi ro tài chính",
+            "B": "Giảm vai trò của cơ quan quản lý",
+            "C": "Nâng cao khả năng dự báo rủi ro và ra quyết định kịp thời",
+            "D": "Tăng lợi nhuận trong mọi điều kiện thị trường"
+          },
+          "source": "Chương 4 / Câu 20",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c4-q21",
+          "number": 21,
+          "text": "AI trong marketing được hiểu đúng nhất là gì?",
+          "options": {
+            "A": "Quảng bá sản phẩm trên mạng xã hội",
+            "B": "Ứng dụng các thuật toán thông minh để phân tích dữ liệu và hỗ trợ ra quyết định marketing",
+            "C": "Gửi email hàng loạt tự động",
+            "D": "Thay thế hoàn toàn con người trong marketing"
+          },
+          "source": "Chương 4 / Câu 21",
+          "answer": "B"
+        },
+        {
+          "id": "ung-dung-ai-c4-q22",
+          "number": 22,
+          "text": "Nguồn dữ liệu nào thường được sử dụng nhiều nhất trong các ứng dụng AI marketing?",
+          "options": {
+            "A": "Dữ liệu khí tượng thủy văn",
+            "B": "Dữ liệu điều tra dân số",
+            "C": "Dữ liệu hành vi khách hàng",
+            "D": "Dữ liệu kế toán nội bộ"
+          },
+          "source": "Chương 4 / Câu 22",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c4-q23",
+          "number": 23,
+          "text": "Đâu là là lợi ích của AI trong chăm sóc khách hàng?",
+          "options": {
+            "A": "Tăng số lượng nhân viên chăm sóc khách hàng",
+            "B": "Loại bỏ hoàn toàn khiếu nại",
+            "C": "Phục vụ khách hàng 24/7 và cá nhân hóa trải nghiệm",
+            "D": "Giảm hoàn toàn chi phí vận hành"
+          },
+          "source": "Chương 4 / Câu 23",
+          "answer": "C"
+        },
+        {
+          "id": "ung-dung-ai-c4-q24",
+          "number": 24,
+          "text": "Chỉ số nào sau đây thường được sử dụng để đánh giá hiệu quả mô hình dự đoán hành vi khách hàng?",
+          "options": {
+            "A": "GDP Growth Rate",
+            "B": "CPI (Consumer Price Index)",
+            "C": "ROA (Return on Assets)",
+            "D": "Accuracy, Precision, Recall hoặc AUC"
+          },
+          "source": "Chương 4 / Câu 24",
+          "answer": "D"
+        },
+        {
+          "id": "ung-dung-ai-c4-q25",
+          "number": 25,
+          "text": "AI được sử dụng trong bán hàng để cá nhân hóa đề xuất sản phẩm chủ yếu dựa trên kỹ thuật nào?",
+          "options": {
+            "A": "ARIMA",
+            "B": "K-means thuần túy",
+            "C": "Collaborative Filtering và Recommendation Systems",
+            "D": "Phân tích hồi quy tuyến tính"
+          },
+          "source": "Chương 4 / Câu 25",
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

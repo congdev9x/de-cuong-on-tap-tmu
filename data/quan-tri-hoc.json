@@ -1,0 +1,2333 @@
+{
+  "id": "quan-tri-hoc",
+  "title": "Quản trị học",
+  "source": "https://docs.google.com/document/d/15_8SYFzhJjMYZk6lD2ez_KdW1jaWmeNWdLE-dV8Vx4U/edit?usp=sharing",
+  "chapters": [
+    {
+      "id": "chuong-1",
+      "title": "Chương 1",
+      "questions": [
+        {
+          "id": "quan-tri-hoc-c1-q01",
+          "number": 1,
+          "text": "“Thường chỉ áp dụng thành công được trong môi trường ổn định” là nhược điểm của lý thuyết quản trị nào?",
+          "options": {
+            "A": "Lý thuyết quản trị tân cổ điển và lý thuyết quản trị quan liêu.",
+            "B": "Lý thuyết quản trị tích hợp và lý thuyết quản trị Nhật Bản.",
+            "C": "Lý thuyết quản trị tâm lý và lý thuyết quản trị hành vi.",
+            "D": "Lý thuyết quản trị khoa học và lý thuyết quản trị hành chính."
+          },
+          "source": "Chương 1 / Câu 1",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q02",
+          "number": 2,
+          "text": "Lý thuyết quản trị hành chính của Henry Fayol gồm có bao nhiêu nguyên tắc?",
+          "options": {
+            "A": "10",
+            "B": "4",
+            "C": "6",
+            "D": "14"
+          },
+          "source": "Chương 1 / Câu 2",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q03",
+          "number": 3,
+          "text": "Ảnh hưởng của dịch bệnh Covid-19 khiến công ty X phải giảm bớt số lượng chi nhánh dự kiến mở tại các tỉnh phía nam. Yếu tố môi trường nào không có tác động trực tiếp đến việc điều chỉnh này?",
+          "options": {
+            "A": "Điều kiện tự nhiên",
+            "B": "Khoa học công nghệ",
+            "C": "Văn hóa xã hội",
+            "D": "Kinh tế"
+          },
+          "source": "Chương 1 / Câu 3",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q04",
+          "number": 4,
+          "text": "Thỏa thuận thương mại quốc tế nằm trong nhóm yếu tố môi trường nào sau đây?",
+          "options": {
+            "A": "Xã hội",
+            "B": "Chính trị",
+            "C": "Kỹ thuật",
+            "D": "Kinh tế"
+          },
+          "source": "Chương 1 / Câu 4",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q05",
+          "number": 5,
+          "text": "Thành viên trong một tổ chức có thể chia thành các nhóm sau:",
+          "options": {
+            "A": "Nhà quản trị cấp cao, cấp trung gian và cấp cơ sở.",
+            "B": "Hội đồng quản trị và các cổ đông.",
+            "C": "Nhà quản trị và người thừa hành.",
+            "D": "Giám đốc, nhân viên và cộng tác viên."
+          },
+          "source": "Chương 1 / Câu 5",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q06",
+          "number": 6,
+          "text": "Nhận định hợp lý nhất về quản trị:",
+          "options": {
+            "A": "Là quá trình phối hợp hoạt động các cá nhân trong tổ chức nhằm đạt mục tiêu có hiệu quả.",
+            "B": "Huy động và sử dụng mọi nguồn lực của tổ chức.",
+            "C": "Nhằm đạt được mục tiêu bằng mọi phương thức có thể.",
+            "D": "Không nhất thiết phải luôn quan tâm đến yếu tố môi trường."
+          },
+          "source": "Chương 1 / Câu 6",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q07",
+          "number": 7,
+          "text": "Trong bối cảnh dịch bệnh khiến người tiêu dùng hạn chế đến cửa hàng và chuyển sang đặt hàng online, đây là dấu hiệu ảnh hưởng của các yếu tố môi trường nào?",
+          "options": {
+            "A": "Kinh tế, khoa học công nghệ và điều kiện tự nhiên.",
+            "B": "Chính trị - pháp luật, văn hóa xã hội và điều kiện tự nhiên.",
+            "C": "Khoa học công nghệ, văn hóa xã hội và điều kiện tự nhiên.",
+            "D": "Chính trị - pháp luật, văn hóa xã hội và khoa học công nghệ."
+          },
+          "source": "Chương 1 / Câu 7",
+          "answer": "C",
+          "explanation": "Hạ tầng mua sắm trực tuyến thuộc nhóm khoa học công nghệ, thay đổi thói quen mua sắm thuộc nhóm văn hóa xã hội, còn dịch bệnh là tác động từ điều kiện tự nhiên."
+        },
+        {
+          "id": "quan-tri-hoc-c1-q08",
+          "number": 8,
+          "text": "Theo Stephen Robbins, quản trị bao gồm những chức năng nào?",
+          "options": {
+            "A": "Hoạch định, tổ chức, lãnh đạo, kiểm soát.",
+            "B": "Định hướng, quản lý tài chính, giám sát, đào tạo.",
+            "C": "Xây dựng kế hoạch, giao tiếp, kiểm tra, đánh giá.",
+            "D": "Lập kế hoạch, ra quyết định, điều phối, giám sát."
+          },
+          "source": "Chương 1 / Câu 8",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q09",
+          "number": 9,
+          "text": "Theo Chester Barnard, tổ chức được định nghĩa là gì?",
+          "options": {
+            "A": "Một tập hợp các cá nhân hoạt động với mục tiêu chung vì lợi nhuận.",
+            "B": "Một nhóm cá nhân hoạt động độc lập.",
+            "C": "Một nhóm người làm việc cùng nhau.",
+            "D": "Hệ thống các hoạt động hay nỗ lực của hai hay nhiều người một cách có ý thức."
+          },
+          "source": "Chương 1 / Câu 9",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q10",
+          "number": 10,
+          "text": "Điền từ vào chỗ trống:\nLý thuyết quản trị … có nhược điểm là chưa chú ý đến những nhu cầu xã hội, tâm lý chi tiết của người lao động, coi con người như “đinh vít” trong cỗ máy.",
+          "options": {
+            "A": "hành chính",
+            "B": "hành vi",
+            "C": "khoa học",
+            "D": "hiện đại"
+          },
+          "source": "Chương 1 / Câu 10",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q11",
+          "number": 11,
+          "text": "Sự thay đổi từ môi trường bên ngoài đặt ra yêu cầu sự cần thiết tổ chức thực hành quản trị sự thay đổi tổ chức. Yếu tố nào không thuộc nhóm yếu tố khách quan:",
+          "options": {
+            "A": "Giảm bớt thiệt hại do điều kiện thời tiết gây ra.",
+            "B": "Yêu cầu từ các cổ đông trong doanh nghiệp.",
+            "C": "Chủ động đối phó với những ảnh hưởng từ suy thoái kinh tế.",
+            "D": "Thích ứng với những thay đổi về chính sách quản lý trong ngành."
+          },
+          "source": "Chương 1 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q12",
+          "number": 12,
+          "text": "Câu nào đúng khi đề cập đến sự phổ biến của các chức năng quản trị?",
+          "options": {
+            "A": "Có sự khác biệt trong việc thực hiện chức năng quản trị giữa các nhóm ngành khác nhau.",
+            "B": "Chức năng quản trị giống nhau giữa các cấp bậc và lĩnh vực.",
+            "C": "Bản chất chức năng quản trị áp dụng trong lĩnh vực kinh tế và phi kinh tế không tương đồng.",
+            "D": "Có sự khác nhau khi thực hiện chức năng giữa nhà quản trị châu Á và nhà quản trị châu Âu."
+          },
+          "source": "Chương 1 / Câu 12",
+          "answer": "B",
+          "explanation": "Hoạch định, tổ chức, lãnh đạo và kiểm soát là các chức năng chung ở mọi cấp quản trị và lĩnh vực. Mức độ và cách triển khai có thể khác nhau."
+        },
+        {
+          "id": "quan-tri-hoc-c1-q13",
+          "number": 13,
+          "text": "Ai được xem là cha đẻ của phương pháp quản trị khoa học?",
+          "options": {
+            "A": "Elton Mayo",
+            "B": "Frederic Winslow Taylor",
+            "C": "Henry Fayol",
+            "D": "Max Weber"
+          },
+          "source": "Chương 1 / Câu 13",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q14",
+          "number": 14,
+          "text": "Nội dung của bước thứ 4 trong mô hình quản trị sự thay đổi do Michael Beer đề xuất năm 1990 là:",
+          "options": {
+            "A": "Xác định vấn đề và phát triển giải pháp cho vấn đề.",
+            "B": "Hành động tập trung vào kết quả.",
+            "C": "Tập hợp những nhà lãnh đạo thích hợp để thực hiện sự thay đổi.",
+            "D": "Thay đổi từ vòng ngoài sau đó sang các bộ phận khác."
+          },
+          "source": "Chương 1 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q15",
+          "number": 15,
+          "text": "Hoạt động quản trị cần thiết cho đối tượng nào?",
+          "options": {
+            "A": "Các tổ chức lợi nhuận và các tổ chức phi lợi nhuận.",
+            "B": "B.Các công ty lớn, tập đoàn đa quốc gia.",
+            "C": "Các tổ chức hành chính, đoàn thể.",
+            "D": "Chỉ các doanh nghiệp thương mại, dịch vụ."
+          },
+          "source": "Chương 1 / Câu 15",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q16",
+          "number": 16,
+          "text": "Nhận định đúng về tính nghệ thuật của hoạt động quản trị là:",
+          "options": {
+            "A": "Không thể học được.",
+            "B": "Do di truyền.",
+            "C": "Tích lũy qua trải nghiệm thực tế.",
+            "D": "Khả năng vốn có của nhà quản trị."
+          },
+          "source": "Chương 1 / Câu 16",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q17",
+          "number": 17,
+          "text": "Bốn chức năng cơ bản của hoạt động quản trị doanh nghiệp là:",
+          "options": {
+            "A": "Hoạch định, tổ chức, lãnh đạo và kiểm soát.",
+            "B": "Hoạch định, điều phối, chỉ đạo, lập ngân quỹ.",
+            "C": "Lập kế hoạch, bố trí nhân sự, điều khiển, thanh tra.",
+            "D": "Lập kế hoạch, kỷ luật, tập trung điều hành, giám sát."
+          },
+          "source": "Chương 1 / Câu 17",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q18",
+          "number": 18,
+          "text": "Nói quản trị là một nghệ thuật vì:",
+          "options": {
+            "A": "Tổng hợp, khái quát từ thực tiễn hoạt động quản trị có tính kế thừa.",
+            "B": "B.Sử dụng thành tựu của các môn khoa học khác nhau nhằm giải quyết vấn đề quản trị.",
+            "C": "Được ứng dụng linh hoạt theo bối cảnh cụ thể.",
+            "D": "Hoạt động quản trị được chuyên nghiệp hóa và đào tạo bài bản."
+          },
+          "source": "Chương 1 / Câu 18",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q19",
+          "number": 19,
+          "text": "Các yếu tố thuộc môi trường đặc thù mà nhà quản trị cần phải quan tâm là:",
+          "options": {
+            "A": "Người tiêu dùng, đối thủ cạnh tranh, cơ quan thuế và các tổ chức xã hội.",
+            "B": "Đối thủ cạnh tranh trực tiếp và tiềm ẩn. người cung ứng, các hiệp hội bảo vệ người tiêu dùng.",
+            "C": "Người mới thâm nhập, các nhà đầu tư, thị trường lao động và chính phủ.",
+            "D": "Nhà cung ứng, khách hàng, đối thủ cạnh tranh và các nhóm cơ quan hữu quan."
+          },
+          "source": "Chương 1 / Câu 19",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q20",
+          "number": 20,
+          "text": "Ưu tiên của các nhà quản trị trong việc duy trì sự tồn tại và phát triển của tổ chức:",
+          "options": {
+            "A": "Tăng cường hoạt động truyền thông để tăng sự hiện diện thương hiệu và sản phẩm/dịch vụ.",
+            "B": "Trang bị công nghệ cao để tạo ra sản phẩm chất lượng tốt nhất.",
+            "C": "Tăng cường thực hiện hoạt động xã hội nhằm thu hút sự chú ý của khách hàng và các bên liên quan.",
+            "D": "Chi phí tối thiểu, hiệu quả tối đa."
+          },
+          "source": "Chương 1 / Câu 20",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q21",
+          "number": 21,
+          "text": "Cuộc canh tranh giữa Apple và Samsung thông qua việc liên tục phát triển các mẫu điện thoại thông minh hàng năm là một nội dung thuộc nhóm yếu tố môi trường nào?",
+          "options": {
+            "A": "Khoa học công nghệ",
+            "B": "Chính trị",
+            "C": "Văn hóa xã hội",
+            "D": "Kinh tế"
+          },
+          "source": "Chương 1 / Câu 21",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q22",
+          "number": 22,
+          "text": "Trong quản trị, ai là chủ thể của hoạt động quản trị?",
+          "options": {
+            "A": "Người thừa hành.",
+            "B": "Nhà quản trị, người thừa hành và những người có liên quan.",
+            "C": "Nhà quản trị.",
+            "D": "Cả nhà quản trị và người thừa hành."
+          },
+          "source": "Chương 1 / Câu 22",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q23",
+          "number": 23,
+          "text": "Tác giả học thuyết Y là:",
+          "options": {
+            "A": "Henry Fayol",
+            "B": "Douglas McGregor",
+            "C": "Frederick Willslow Taylor",
+            "D": "Massaki Iwai"
+          },
+          "source": "Chương 1 / Câu 23",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q24",
+          "number": 24,
+          "text": "Việc Ngân hàng Nhà nước Việt Nam điều chỉnh trần lãi suất huy động tiết kiệm là yếu tố tác động của nhóm môi trường nào?",
+          "options": {
+            "A": "Xã hội",
+            "B": "Kinh tế",
+            "C": "Khoa học công nghệ",
+            "D": "Nhà cung cấp"
+          },
+          "source": "Chương 1 / Câu 24",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c1-q25",
+          "number": 25,
+          "text": "Theo Peter Drucker, yếu tố nào không thay đổi?",
+          "options": {
+            "A": "Cơ cấu tổ chức của doanh nghiệp.",
+            "B": "Những vấn đề cơ bản của quản lý.",
+            "C": "Công nghệ áp dụng trong quản trị.",
+            "D": "Phương pháp quản trị."
+          },
+          "source": "Chương 1 / Câu 25",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "chuong-2",
+      "title": "Chương 2",
+      "questions": [
+        {
+          "id": "quan-tri-hoc-c2-q01",
+          "number": 1,
+          "text": "Cấp độ cao nhất của việc thực hiện trách nhiệm xã hội là:",
+          "options": {
+            "A": "Trách nhiệm pháp lý.",
+            "B": "Trách nhiệm tự do.",
+            "C": "Trách nhiệm đạo đức.",
+            "D": "Trách nhiệm kinh tế."
+          },
+          "source": "Chương 2 / Câu 1",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q02",
+          "number": 2,
+          "text": "Việc doanh nghiệp áp dụng chính sách hỗ trợ đưa đón người lao động bằng xe chung của doanh nghiệp nhằm giảm lượng khí thải lưu thông là nội dung của trách nhiệm xã hội nào?",
+          "options": {
+            "A": "Trách nhiệm pháp lý.",
+            "B": "Trách nhiệm đạo đức.",
+            "C": "Trách nhiệm kinh tế.",
+            "D": "Trách nhiệm tự do."
+          },
+          "source": "Chương 2 / Câu 2",
+          "answer": "B",
+          "explanation": "Đưa đón bằng xe chung để giảm phát thải thể hiện trách nhiệm đạo đức với môi trường. Tình huống không nêu nghĩa vụ pháp lý cụ thể."
+        },
+        {
+          "id": "quan-tri-hoc-c2-q03",
+          "number": 3,
+          "text": "Nhà quản trị là ai?",
+          "options": {
+            "A": "Người đứng ở vị trí cao nhất trong một tổ chức.",
+            "B": "Người có chuyên môn kỹ thuật cao, chịu trách nhiệm huấn luyện, đào tạo và giám sát công việc của nhân viên.",
+            "C": "Người đảm nhận chức vụ nhất định trong tổ chức, điều khiển công việc của các bộ phận, cá nhân dưới quyền và chịu trách nhiệm trước kết quả hoạt động của họ.",
+            "D": "Là người có khả năng tác động đến người khác để họ thực hiện công việc và không phải chịu trách nhiệm về kết quả công việc của những người khác."
+          },
+          "source": "Chương 2 / Câu 3",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q04",
+          "number": 4,
+          "text": "Hoạch định chiến lược doanh nghiệp thường là công việc thuộc trách nhiệm của nhà quản trị cấp nào?",
+          "options": {
+            "A": "Tất cả các nhà quản trị trong tổ chức.",
+            "B": "Cấp trung.",
+            "C": "Cấp cơ sở.",
+            "D": "Cấp cao."
+          },
+          "source": "Chương 2 / Câu 4",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q05",
+          "number": 5,
+          "text": "Nội dung nào sau đây thuộc nhóm vai trò ra quyết định của nhà quản trị?",
+          "options": {
+            "A": "Là người đại diện.",
+            "B": "Truyền đạt thông tin.",
+            "C": "Là người lãnh đạo.",
+            "D": "Phân phối các nguồn lực."
+          },
+          "source": "Chương 2 / Câu 5",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q06",
+          "number": 6,
+          "text": "Kỹ năng chuyên môn là kỹ năng cần thiết nhất đối với nhà quản trị cấp cơ sở là vì lý do nào sau đây?",
+          "options": {
+            "A": "Khả năng phối hợp với các đơn vị khác khi thực hiện kế hoạch.",
+            "B": "Xây dựng bầu không khí hợp tác trong một tập thể đơn vị phụ trách.",
+            "C": "Nắm bắt những sự thay đổi trong môi trường kinh doanh để có thể đề ra giải pháp ứng phó kịp thời.",
+            "D": "Tính chuyên môn hóa và sự gắn liền vai trò và trách nhiệm phụ trách."
+          },
+          "source": "Chương 2 / Câu 6",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q07",
+          "number": 7,
+          "text": "Theo Henry Mintzberg, nhóm vai trò nào sau đây thuộc nhóm vai trò liên kết của nhà quản trị?",
+          "options": {
+            "A": "Người ra quyết định, người tổ chức, người đổi mới.",
+            "B": "Người đàm phán, người điều phối, người giám sát.",
+            "C": "Người đại diện, người lãnh đạo, người liên lạc.",
+            "D": "Người giám sát, người phát ngôn, người đại diện."
+          },
+          "source": "Chương 2 / Câu 7",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q08",
+          "number": 8,
+          "text": "Nhà quản trị cấp cơ sở dành thời gian thực hiện chức năng quản trị nào nhiều nhất?",
+          "options": {
+            "A": "Hoạch định",
+            "B": "Tổ chức",
+            "C": "Lãnh đạo",
+            "D": "Kiểm soát"
+          },
+          "source": "Chương 2 / Câu 8",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q09",
+          "number": 9,
+          "text": "Theo Mintzberg, vai trò thông tin của nhà quản trị bao gồm những gì?",
+          "options": {
+            "A": "Kỹ năng kỹ thuật, nhân sự, khái niệm.",
+            "B": "Tiếp nhận thông tin, xử lý thông tin, truyền đạt và cung cấp thông tin.",
+            "C": "Lập kế hoạch, điều phối, kiểm tra.",
+            "D": "Hoạch định, tổ chức, kiểm soát."
+          },
+          "source": "Chương 2 / Câu 9",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q10",
+          "number": 10,
+          "text": "Nội dung trách nhiệm tự do:",
+          "options": {
+            "A": "Các hành vi thực hiện đóng góp giá trị phát triển cộng đồng.",
+            "B": "Phát huy tối đa nguồn lực.",
+            "C": "Tự do kinh doanh trong khuôn khổ pháp luật cho phép.",
+            "D": "Dựa trên cơ sở lương tâm."
+          },
+          "source": "Chương 2 / Câu 10",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q11",
+          "number": 11,
+          "text": "Trong điều kiện bùng nổ của mạng xã hội như hiện nay, vai trò nào của nhà quản trị được thể hiện rõ nhất?",
+          "options": {
+            "A": "Vai trò ra quyết định.",
+            "B": "Vai trò thông tin.",
+            "C": "Vai trò liên kết.",
+            "D": "Vai trò phụ trách."
+          },
+          "source": "Chương 2 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q12",
+          "number": 12,
+          "text": "Yếu tố nào sau đây thuộc kỹ năng nhân sự của nhà quản trị?",
+          "options": {
+            "A": "Hiểu rõ mô hình kinh doanh của doanh nghiệp.",
+            "B": "Xây dựng kế hoạch kinh doanh của doanh nghiệp.",
+            "C": "Hiểu về sản phẩm kinh doanh của doanh nghiệp.",
+            "D": "Khả năng phối hợp hoạt động các thành viên trong tổ chức."
+          },
+          "source": "Chương 2 / Câu 12",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q13",
+          "number": 13,
+          "text": "Điền từ vào chỗ trống:\nKhả năng … giúp cho nhà quản trị có cái nhìn tổng quan về tổ chức, định hướng cho hoạt động của tổ chức.",
+          "options": {
+            "A": "nhận thức và phán đoán",
+            "B": "thu thập và xử lý thông tin",
+            "C": "học tập và khái quát hóa",
+            "D": "quan sát và truyền tải thông điệp"
+          },
+          "source": "Chương 2 / Câu 13",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q14",
+          "number": 14,
+          "text": "Phát biểu nào dưới đây không đúng về mối quan hệ giữa các cấp bậc quản trị và kỹ năng quản trị?",
+          "options": {
+            "A": "Cấp trung gian cần có kỹ năng nhân sự nhiều nhất.",
+            "B": "Cấp bậc quản trị càng cao thì càng cần kỹ năng tư duy.",
+            "C": "Cấp bậc quản trị càng thấp thì càng cần kỹ năng chuyên môn.",
+            "D": "Cần có sự cân đối kỹ năng theo yêu cầu về cấp độ nhà quản trị."
+          },
+          "source": "Chương 2 / Câu 14",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q15",
+          "number": 15,
+          "text": "Theo Henry Mintzberg, nhóm vai trò nào sau đây thuộc nhóm vai trò ra quyết định của nhà quản trị?",
+          "options": {
+            "A": "Người kiểm tra, người lập kế hoạch, người quản lý tài chính.",
+            "B": "Người phụ trách, người loại bỏ các vi phạm, người đàm phán.",
+            "C": "Người đại diện, người lãnh đạo, người liên lạc.",
+            "D": "Người phát ngôn, người truyền tin, người giám sát."
+          },
+          "source": "Chương 2 / Câu 15",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q16",
+          "number": 16,
+          "text": "Phát biểu nào sau đây không đúng về nhà quản trị?",
+          "options": {
+            "A": "Người giữ một vị trí nhất định trong tổ chức và điều khiển công việc của những người khác.",
+            "B": "Người hoàn thành mục tiêu thông qua những người khác.",
+            "C": "Người lập kế hoạch, tổ chức, lãnh đạo và kiểm soát con người, tài chính, vật chất và thông tin một cách có hiệu quả để đạt được mục tiêu.",
+            "D": "Người trực tiếp làm một công việc hay một nhiệm vụ và không phải chịu trách nhiệm về hoạt động của những người khác."
+          },
+          "source": "Chương 2 / Câu 16",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q17",
+          "number": 17,
+          "text": "Chương trình Tôi yêu Việt Nam của Honda phát sóng với nội dung phổ biến kiến thức về an toàn giao thông, hướng dẫn lái xe thuộc phạm vi nội dung trách nhiệm xã hội nào?",
+          "options": {
+            "A": "Trách nhiệm kinh tế.",
+            "B": "Trách nhiệm pháp lý và trách nhiệm kinh tế.",
+            "C": "Trách nhiệm pháp lý.",
+            "D": "Trách nhiệm tự do và trách nhiệm đạo đức."
+          },
+          "source": "Chương 2 / Câu 17",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q18",
+          "number": 18,
+          "text": "Nhà quản trị cần phải có các kỹ năng cơ bản bao gồm:",
+          "options": {
+            "A": "Chuyên môn, nhân sự, tư duy.",
+            "B": "Hoạch định, tổ chức, lãnh đạo và kiểm soát.",
+            "C": "Tài chính, marketing và quản lý.",
+            "D": "Khởi nghiệp, huy động và bố trí sử dụng nguồn lực đầu tư."
+          },
+          "source": "Chương 2 / Câu 18",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q19",
+          "number": 19,
+          "text": "Các nhà quản trị trong doanh nghiệp thường được chia thành?",
+          "options": {
+            "A": "2 cấp bậc",
+            "B": "3 cấp bậc",
+            "C": "4 cấp bậc",
+            "D": "5 cấp bậc"
+          },
+          "source": "Chương 2 / Câu 19",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q20",
+          "number": 20,
+          "text": "Nhiệm vụ nào sau đây không thuộc về trách nhiệm của nhà quản trị cấp cơ sở?",
+          "options": {
+            "A": "Trực tiếp sử dụng các nguồn lực của tổ chức trong tác nghiệp.",
+            "B": "Phân tích môi trường để xác định mục tiêu chiến lược.",
+            "C": "Lên kế hoạch công việc cụ thể cho nhân viên thừa hành.",
+            "D": "Trực tiếp tham gia các hoạt động tác nghiệp cùng nhân viên."
+          },
+          "source": "Chương 2 / Câu 20",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q21",
+          "number": 21,
+          "text": "Nhà quản trị cấp cao chịu trách nhiệm chính về điều gì?",
+          "options": {
+            "A": "Thực hiện các công việc tác nghiệp hằng ngày.",
+            "B": "Theo dõi việc thực hiện quy trình sản xuất.",
+            "C": "Giám sát hoạt động trực tiếp của nhân viên.",
+            "D": "Xây dựng chiến lược và định hướng phát triển của tổ chức."
+          },
+          "source": "Chương 2 / Câu 21",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q22",
+          "number": 22,
+          "text": "Nhận định nào sau đây không đúng về việc thực hiện trách nhiệm xã hội của nhà quản trị?",
+          "options": {
+            "A": "Nhà quản trị không nhất thiết phải quan tâm và thực hiện các trách nhiệm ngoài kinh tế và pháp lý.",
+            "B": "Không nên dành quá nhiều thời gian thực hiện trách nhiệm xã hội nếu ảnh hưởng đến các mục tiêu chiến lược của doanh nghiệp.",
+            "C": "Đảm bảo môi trường làm việc an toàn, thuận lợi cho người lao động cũng là thực hiện trách nhiệm xã hội.",
+            "D": "Có thể gặp phải phản đối từ phía dư luận và cộng đồng địa phương."
+          },
+          "source": "Chương 2 / Câu 22",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q23",
+          "number": 23,
+          "text": "Một trong những nhiệm vụ ưu tiên của nhà quản trị cấp trung là:",
+          "options": {
+            "A": "Xác định phương hướng phát triển của tổ chức.",
+            "B": "Xây dựng chiến lược và mục tiêu dài hạn của tổ chức.",
+            "C": "Trực tiếp tham gia các hoạt động tác nghiệp cùng với nhân viên thực hiện mục tiêu chung.",
+            "D": "Xây dựng các kế hoạch chiến thuật phối hợp hoạt động, công việc để hoàn thành mục tiêu chung."
+          },
+          "source": "Chương 2 / Câu 23",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q24",
+          "number": 24,
+          "text": "Các nhóm vai trò của nhà quản trị là:",
+          "options": {
+            "A": "Nhóm vai trò đại diện, vai trò thông tin và vai trò tạo lập quan hệ.",
+            "B": "Nhóm vai trò giao tiếp, vai trò phụ trách và vai trò ra quyết định.",
+            "C": "Nhóm vai trò liên kết, vai trò thông tin và vai trò ra quyết định.",
+            "D": "Nhóm vai trò tạo động lực, vai trò lãnh đạo và vai trò đàm phán."
+          },
+          "source": "Chương 2 / Câu 24",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c2-q25",
+          "number": 25,
+          "text": "Theo Henry Mintzberg (1975), nhà quản trị có bao nhiêu vai trò cụ thể?",
+          "options": {
+            "A": "9",
+            "B": "10",
+            "C": "4",
+            "D": "6"
+          },
+          "source": "Chương 2 / Câu 25",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "chuong-3",
+      "title": "Chương 3",
+      "questions": [
+        {
+          "id": "quan-tri-hoc-c3-q01",
+          "number": 1,
+          "text": "Các quyết định quản trị có đặc điểm:",
+          "options": {
+            "A": "Là sản phẩm trí tuệ của tập thể.",
+            "B": "Là sản phẩm trí tuệ mang tính sáng tạo của tập thể nhân viên.",
+            "C": "Là sản phẩm trí tuệ mang tính sáng tạo của nhà quản trị.",
+            "D": "Là sản phẩm trí tuệ mang tính khách quan của nhà quản trị."
+          },
+          "source": "Chương 3 / Câu 1",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q02",
+          "number": 2,
+          "text": "Quyết định nào không phải quyết định liên quan đến hoạch định?",
+          "options": {
+            "A": "Quyết định ra văn bản hướng dẫn nhân viên dưới quyền thực hiện một công việc nào đó.",
+            "B": "Quyết định về các mục tiêu của tổ chức.",
+            "C": "Quyết định lựa chọn các phương án chiến lược.",
+            "D": "Quyết định về sứ mệnh, tầm nhìn."
+          },
+          "source": "Chương 3 / Câu 2",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q03",
+          "number": 3,
+          "text": "Khi đánh giá giá trị của thông tin quản trị, yếu tố quan trọng nhất cần xem xét là gì?",
+          "options": {
+            "A": "Sự phổ biến của thông tin trên các phương tiện truyền thông.",
+            "B": "Độ dài của báo cáo thông tin.",
+            "C": "Mức độ chính xác và kịp thời của thông tin.",
+            "D": "Mức độ bảo mật của thông tin."
+          },
+          "source": "Chương 3 / Câu 3",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q04",
+          "number": 4,
+          "text": "Xác định giá trị và sự phù hợp của từng phương án – giải pháp là bước nào trong quá trình ra quyết định quản trị?",
+          "options": {
+            "A": "Xác định và nhận diện vấn đề.",
+            "B": "Đánh giá các phương án.",
+            "C": "Lựa chọn phương án tối ưu.",
+            "D": "Xây dựng các phương án khả thi."
+          },
+          "source": "Chương 3 / Câu 4",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q05",
+          "number": 5,
+          "text": "Trong quá trình ra quyết định, phương án được chọn thường là phương án:",
+          "options": {
+            "A": "Phương án có nhiều ưu điểm nhất trong số các giải pháp.",
+            "B": "Phương án tiết kiệm thời gian nhất.",
+            "C": "Phương án được tất cả mọi người tán thành.",
+            "D": "Phương án tiết kiệm chi phí nhất."
+          },
+          "source": "Chương 3 / Câu 5",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q06",
+          "number": 6,
+          "text": "Phương pháp ra quyết định quản trị mang tính định tính là:",
+          "options": {
+            "A": "Phương pháp mô hình hóa.",
+            "B": "Phương pháp cây quyết định.",
+            "C": "Phương pháp chuyên gia.",
+            "D": "Phương pháp ma trận lợi ích."
+          },
+          "source": "Chương 3 / Câu 6",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q07",
+          "number": 7,
+          "text": "Thông tin quản trị là gì?",
+          "options": {
+            "A": "Dữ liệu thô được thu thập từ nhiều nguồn khác nhau nhưng chưa qua xử lý.",
+            "B": "Bất kể mọi dữ liệu mà nhà quản trị có thể thu thập được.",
+            "C": "Dữ liệu đã được xử lý, phân tích và có ý nghĩa trong việc hỗ trợ ra quyết định quản trị.",
+            "D": "Chỉ bao gồm các báo cáo tài chính của doanh nghiệp."
+          },
+          "source": "Chương 3 / Câu 7",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q08",
+          "number": 8,
+          "text": "Nhân tố nào không thuộc nhóm nhân tố cá nhân nhà quản trị có ảnh hưởng đến việc ra quyết định?",
+          "options": {
+            "A": "Tính cách.",
+            "B": "Các mối quan hệ cá nhân.",
+            "C": "Kinh nghiệm.",
+            "D": "Hiểu biết."
+          },
+          "source": "Chương 3 / Câu 8",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q09",
+          "number": 9,
+          "text": "Nhận định nào đúng về hoạt động ra quyết định của nhà quản trị?",
+          "options": {
+            "A": "Dựa trên cơ sở đầu vào là dữ liệu.",
+            "B": "Bản chất thể hiện tính nghệ thuật.",
+            "C": "Là một hành vi sáng tạo nhằm giải quyết một vấn đề đã chín muồi.",
+            "D": "Mang tính khoa học thuần túy."
+          },
+          "source": "Chương 3 / Câu 9",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q10",
+          "number": 10,
+          "text": "Đặc điểm nào sau đây không phải là một tiêu chí đánh giá chất lượng thông tin trong quản trị?",
+          "options": {
+            "A": "Tính toàn diện.",
+            "B": "Tính phù hợp.",
+            "C": "Độ chính xác.",
+            "D": "Tính kịp thời."
+          },
+          "source": "Chương 3 / Câu 10",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q11",
+          "number": 11,
+          "text": "Điền từ vào chỗ trống:\nThông tin quản trị là những … và … được thu nhận, được hiểu và được đánh giá là có ích trong quá trình quản trị của tổ chức.",
+          "options": {
+            "A": "căn cứ, nội dung",
+            "B": "tin tức, tín hiệu mới",
+            "C": "thông tin, dữ liệu",
+            "D": "dấu hiệu, biểu hiện"
+          },
+          "source": "Chương 3 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q12",
+          "number": 12,
+          "text": "Quyết định quản trị được đề ra dựa trên kinh nghiệm cá nhân của nhà quản trị có được coi là dựa trên cơ sở khoa học không?",
+          "options": {
+            "A": "Hoàn toàn có.",
+            "B": "Không thể kết luận được.",
+            "C": "Có, tùy từng quyết định.",
+            "D": "Hoàn toàn không."
+          },
+          "source": "Chương 3 / Câu 12",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q13",
+          "number": 13,
+          "text": "Để xác định và nhận diện vấn đề nhà quản trị cần thiết phải thu thập thông tin đảm bảo yêu cầu:",
+          "options": {
+            "A": "Càng nhiều càng tốt.",
+            "B": "Đầy đủ và chính xác.",
+            "C": "Càng ít càng tốt.",
+            "D": "Mới nhất có thể."
+          },
+          "source": "Chương 3 / Câu 13",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q14",
+          "number": 14,
+          "text": "Nhân tố chủ quan ảnh hưởng đến việc ra quyết định quản trị?",
+          "options": {
+            "A": "Tầm nhìn, sứ mạng, mục tiêu.",
+            "B": "Mức độ ổn định của môi trường.",
+            "C": "Thời gian.",
+            "D": "Tính thời sự của thông tin."
+          },
+          "source": "Chương 3 / Câu 14",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q15",
+          "number": 15,
+          "text": "Loại quyết định nào được thiết lập dựa trên cơ sở phân loại về cách thức nhà quản trị ra quyết định?",
+          "options": {
+            "A": "Quyết định trực giác.",
+            "B": "Quyết định được lập trình hóa.",
+            "C": "Quyết định ngắn hạn.",
+            "D": "Quyết định chiến lược."
+          },
+          "source": "Chương 3 / Câu 15",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q16",
+          "number": 16,
+          "text": "Quyết định quản trị được phân loại theo tính chất của quy trình ra quyết định. Quyết định nào dưới đây không thuộc nhóm quyết định được lập trình hóa?",
+          "options": {
+            "A": "Thiết lập và phát triển chiến lược mở rộng thị trường quốc tế.",
+            "B": "Nhập thêm hàng dựa trên doanh số.",
+            "C": "Ghi sổ một khoản chi phí phát sinh.",
+            "D": "Điều chỉnh dây chuyền sản xuất theo định mức tiêu chuẩn."
+          },
+          "source": "Chương 3 / Câu 16",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q17",
+          "number": 17,
+          "text": "Giám đốc ký quyết định cử trưởng phòng kinh doanh khu vực phía Bắc vào miền Trung phát triển thị trường mới. Đây là …",
+          "options": {
+            "A": "thông tin không chính thức.",
+            "B": "thông tin chỉ đạo.",
+            "C": "thông tin đầu vào.",
+            "D": "thông tin thực hiện."
+          },
+          "source": "Chương 3 / Câu 17",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q18",
+          "number": 18,
+          "text": "Nhận định chính xác nhất về quy trình ra quyết định quản trị?",
+          "options": {
+            "A": "Thảo luận với các bên liên quan và thống nhất hành động.",
+            "B": "Xác định vấn đề và đưa ra quyết định.",
+            "C": "Quy trình nhiều bước từ khi xác định vấn đề cho đến khi đánh giá quyết định tối ưu được chọn.",
+            "D": "Chọn phương án tốt nhất và triển khai thực hiện phương án đó."
+          },
+          "source": "Chương 3 / Câu 18",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q19",
+          "number": 19,
+          "text": "Quyết định lập trình hóa được sử dụng chủ yếu đối với các vấn đề:",
+          "options": {
+            "A": "Mới xảy ra lần đầu.",
+            "B": "Chưa thể kết luận được.",
+            "C": "Thường xuyên gặp.",
+            "D": "Vấn đề phức tạp cần sự tham gia các bên liên quan."
+          },
+          "source": "Chương 3 / Câu 19",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q20",
+          "number": 20,
+          "text": "Quá trình ra quyết định quản trị thường bao gồm mấy bước?",
+          "options": {
+            "A": "5",
+            "B": "4",
+            "C": "6",
+            "D": "7"
+          },
+          "source": "Chương 3 / Câu 20",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q21",
+          "number": 21,
+          "text": "Thông tin trong nhóm chính thức được thực hiện thông qua:",
+          "options": {
+            "A": "Kênh chính thức.",
+            "B": "Tin đồn.",
+            "C": "Truyền miệng.",
+            "D": "Bạn bè, người quen."
+          },
+          "source": "Chương 3 / Câu 21",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q22",
+          "number": 22,
+          "text": "Phân loại thông tin quản trị theo phạm vi sử dụng, có bao nhiêu loại chính?",
+          "options": {
+            "A": "2 loại: Thông tin định lượng và thông tin định tính.",
+            "B": "3 loại: Thông tin chiến lược, thông tin chiến thuật và thông tin kiểm soát.",
+            "C": "2 loại: Thông tin nội bộ và thông tin bên ngoài.",
+            "D": "3 loại: Thông tin đầu vào, thông tin đầu ra và thông tin phản hồi."
+          },
+          "source": "Chương 3 / Câu 22",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q23",
+          "number": 23,
+          "text": "Các phương án giải quyết vấn đề được xây dựng và đánh giá phải đảm bảo tiêu chí:",
+          "options": {
+            "A": "Càng nhiều càng tốt về số lượng.",
+            "B": "Được nhân viên thừa hành đồng thuận cao.",
+            "C": "Có tính khả thi.",
+            "D": "Luôn dựa trên ý kiến các chuyên gia hàng đầu."
+          },
+          "source": "Chương 3 / Câu 23",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q24",
+          "number": 24,
+          "text": "Yêu cầu đối với quyết định quản trị không bao gồm nội dung:",
+          "options": {
+            "A": "Có tính hệ thống.",
+            "B": "Khách quan và khoa học.",
+            "C": "Có tính toàn diện.",
+            "D": "Có tính pháp lý."
+          },
+          "source": "Chương 3 / Câu 24",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c3-q25",
+          "number": 25,
+          "text": "Yêu cầu về mặt chất lượng đối với thông tin quản trị:",
+          "options": {
+            "A": "Khách quan, thời sự.",
+            "B": "Chính xác, toàn diện.",
+            "C": "Đầy đủ, hệ thống.",
+            "D": "Kịp thời, tổng hợp."
+          },
+          "source": "Chương 3 / Câu 25",
+          "answer": "A",
+          "explanation": "Theo cách phân biệt trong giáo trình, tính thời sự thuộc chất lượng thông tin. Các đặc điểm như đầy đủ, toàn diện, hệ thống và tổng hợp dùng để đánh giá dung lượng thông tin."
+        }
+      ]
+    },
+    {
+      "id": "chuong-4",
+      "title": "Chương 4",
+      "questions": [
+        {
+          "id": "quan-tri-hoc-c4-q01",
+          "number": 1,
+          "text": "Khi xây dựng thủ tục cho một tác nghiệp cụ thể, nhà quản trị cần phải đảm bảo thủ tục đó được xây dựng:",
+          "options": {
+            "A": "Như nhau đối với mọi tình huống nhưng cần có sự điều chỉnh cho phù hợp.",
+            "B": "Riêng cho từng tình huống cụ thể.",
+            "C": "Điều chỉnh dựa trên yêu cầu của người thực hiện tác nghiệp.",
+            "D": "Như nhau đối với mọi tình huống."
+          },
+          "source": "Chương 4 / Câu 1",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q02",
+          "number": 2,
+          "text": "Khi đã hoạch định chi tiết, các hoạt động trong tổ chức được tiến hành theo những nội dung đã hoạch định một cách:",
+          "options": {
+            "A": "Máy móc",
+            "B": "Cứng nhắc",
+            "C": "Linh hoạt",
+            "D": "Tự do"
+          },
+          "source": "Chương 4 / Câu 2",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q03",
+          "number": 3,
+          "text": "Trong một tổ chức, tại một thời điểm, luôn luôn có nhiều mục tiêu, vì vậy, các nhà quản trị phải:",
+          "options": {
+            "A": "Thực hiện tất cả các mục tiêu đồng thời, không ưu tiên mục tiêu nào.",
+            "B": "Chỉ thực hiện một số mục tiêu trọng yếu, loại bỏ ngay các mục tiêu khác.",
+            "C": "Hoàn thành mục tiêu trọng yếu trước, sau đó hoàn thành các mục tiêu khác.",
+            "D": "Thực hiện tất cả các mục tiêu đồng thời, có thứ tự ưu tiên."
+          },
+          "source": "Chương 4 / Câu 3",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q04",
+          "number": 4,
+          "text": "Các tổ chức giống nhau về quy mô, loại hình tổ chức, môi trường hoạt động thì sứ mệnh của chúng:",
+          "options": {
+            "A": "Tương tự nhau.",
+            "B": "Giống nhau hoàn toàn.",
+            "C": "Vẫn khác nhau, tùy từng tổ chức.",
+            "D": "Theo một chuẩn nhất định."
+          },
+          "source": "Chương 4 / Câu 4",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q05",
+          "number": 5,
+          "text": "Các nội dung hoạch định được thực hiện:",
+          "options": {
+            "A": "Độc lập với nhau.",
+            "B": "Đồng thời và liên quan với nhau.",
+            "C": "Linh hoạt, không cần theo trình tự.",
+            "D": "Theo trình tự và liên quan với nhau."
+          },
+          "source": "Chương 4 / Câu 5",
+          "answer": "D",
+          "explanation": "Quá trình hoạch định có trình tự liên kết: xác định mục tiêu trước để làm cơ sở chọn chiến lược và xây dựng kế hoạch hành động."
+        },
+        {
+          "id": "quan-tri-hoc-c4-q06",
+          "number": 6,
+          "text": "Trong hoạch định, khi nhìn nhận về tương lai hoạt động của tổ chức, nhà quản trị nên thể hiện thái độ … .",
+          "options": {
+            "A": "tích cực",
+            "B": "nghi ngờ",
+            "C": "tiêu cực",
+            "D": "thận trọng"
+          },
+          "source": "Chương 4 / Câu 6",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q07",
+          "number": 7,
+          "text": "Sản phẩm của hoạch định chứa đựng những yếu tố chủ quan của các nhà quản trị cho nên đây có thể là nguyên nhân khiến công tác hoạch định:",
+          "options": {
+            "A": "Thiếu đi toàn bộ những thông tin có chất lượng.",
+            "B": "Mang tính bảo thủ của người làm hoạch định.",
+            "C": "Gò bó sự sáng tạo của người thực hiện.",
+            "D": "Chỉ nói đến thực trạng của doanh nghiệp chứ không chỉ ra những điểm bất cập."
+          },
+          "source": "Chương 4 / Câu 7",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q08",
+          "number": 8,
+          "text": "Hoạch định quá cụ thể, chi tiết có thể gây ra những vấn đề như:",
+          "options": {
+            "A": "Làm hoạt động của tổ chức trở nên máy móc, cứng nhắc.",
+            "B": "Triệt tiêu sự sáng tạo của tổ chức.",
+            "C": "Hoàn toàn không có vấn đề gì.",
+            "D": "Phát sinh những xung đột trong tổ chức."
+          },
+          "source": "Chương 4 / Câu 8",
+          "answer": "A",
+          "explanation": "Khi kế hoạch ấn định quá nhiều chi tiết, tổ chức dễ bám cứng vào các bước đã định và khó điều chỉnh khi điều kiện thay đổi."
+        },
+        {
+          "id": "quan-tri-hoc-c4-q09",
+          "number": 9,
+          "text": "Nếu những kết quả trên thực tế không diễn ra đúng như đã hoạch định thì quá trình hoạch định như vậy là:",
+          "options": {
+            "A": "Vô nghĩa.",
+            "B": "Vẫn có ý nghĩa.",
+            "C": "Không cần thiết.",
+            "D": "Vô lý."
+          },
+          "source": "Chương 4 / Câu 9",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q10",
+          "number": 10,
+          "text": "Nói “mục tiêu quyết định diễn biến của toàn bộ quá trình quản trị, là căn cứ đánh giá sự thành công hay thất bại của toàn bộ quá trình quản trị” là:",
+          "options": {
+            "A": "Không thể xác định được là đúng hay sai.",
+            "B": "Hoàn toàn sai.",
+            "C": "Không hoàn toàn đúng.",
+            "D": "Hoàn toàn đúng."
+          },
+          "source": "Chương 4 / Câu 10",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q11",
+          "number": 11,
+          "text": "Đâu là hạn chế của hoạch định?",
+          "options": {
+            "A": "Không giúp ích trong quản trị.",
+            "B": "Chỉ áp dụng cho doanh nghiệp nhỏ.",
+            "C": "Tốn nhiều thời gian và chi phí.",
+            "D": "Không ảnh hưởng đến kết quả kinh doanh."
+          },
+          "source": "Chương 4 / Câu 11",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q12",
+          "number": 12,
+          "text": "Hoạch định là chức năng cơ bản của quản trị nhằm:",
+          "options": {
+            "A": "Xác định mục tiêu và định hướng hoạt động của tổ chức.",
+            "B": "Triển khai thực hiện những công việc cụ thể của tổ chức.",
+            "C": "Tạo động lực thúc đẩy cho nhân viên.",
+            "D": "Phân công công việc cụ thể cho từng bộ phận và cá nhân."
+          },
+          "source": "Chương 4 / Câu 12",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q13",
+          "number": 13,
+          "text": "Loại hoạch định nào tập trung vào hoạt động hàng ngày?",
+          "options": {
+            "A": "Hoạch định chiến thuật.",
+            "B": "Hoạch định chiến lược.",
+            "C": "Hoạch định dài hạn.",
+            "D": "Hoạch định tác nghiệp."
+          },
+          "source": "Chương 4 / Câu 13",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q14",
+          "number": 14,
+          "text": "Đối với các quy tắc của tổ chức, mọi người cần thực hiện một cách:",
+          "options": {
+            "A": "Linh hoạt",
+            "B": "Tuần tự",
+            "C": "Sáng tạo",
+            "D": "Nghiêm túc"
+          },
+          "source": "Chương 4 / Câu 14",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q15",
+          "number": 15,
+          "text": "Chiến lược hoạt động của tổ chức mang tính:",
+          "options": {
+            "A": "Chung chung và không nói đến hoạt động tác nghiệp.",
+            "B": "Khái quát và mang tính định hướng.",
+            "C": "Chi tiết từng chức năng, từng hoạt động.",
+            "D": "Chi tiết cho từng bộ phận, từng cá nhân."
+          },
+          "source": "Chương 4 / Câu 15",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q16",
+          "number": 16,
+          "text": "Mục tiêu chung cho toàn bộ tổ chức thường do nhà quản trị cấp nào xác định?",
+          "options": {
+            "A": "Nhà quản trị cấp trung.",
+            "B": "Nhà quản trị cấp cao.",
+            "C": "Người thừa hành.",
+            "D": "Nhà quản trị cấp cơ sở."
+          },
+          "source": "Chương 4 / Câu 16",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q17",
+          "number": 17,
+          "text": "Bản chất của hoạch định là hoạt động mang tính:",
+          "options": {
+            "A": "Mạo hiểm.",
+            "B": "Chủ động.",
+            "C": "Không ổn định.",
+            "D": "Thụ động."
+          },
+          "source": "Chương 4 / Câu 17",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q18",
+          "number": 18,
+          "text": "Hoạch định tạo cơ sở và thuận lợi cho quá trình kiểm soát thông qua việc:",
+          "options": {
+            "A": "Chỉ rõ các chỉ tiêu cần thực hiện.",
+            "B": "Phân công công việc cụ thể tới cá nhân.",
+            "C": "Đặt ra các tình huống trong quá trình thực hiện.",
+            "D": "Hướng dẫn người kiểm soát về thời gian."
+          },
+          "source": "Chương 4 / Câu 18",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q19",
+          "number": 19,
+          "text": "Một kế hoạch chiến lược tốt phải đảm bảo yếu tố nào?",
+          "options": {
+            "A": "Không cần đánh giá.",
+            "B": "Có mục tiêu rõ ràng.",
+            "C": "Dựa trên cảm tính.",
+            "D": "Không thay đổi theo tình hình thực tế."
+          },
+          "source": "Chương 4 / Câu 19",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q20",
+          "number": 20,
+          "text": "Điền từ vào chỗ trống:\nĐể đảm bảo rằng mục tiêu chiến lược có thể thực hiện được, chúng phải đáp ứng nguyên tắc SMART. Trong đó, chữ A trong SMART đại diện cho yếu tố ... .",
+          "options": {
+            "A": "Chính xác",
+            "B": "Linh hoạt",
+            "C": "Thích ứng",
+            "D": "Có thể đạt được"
+          },
+          "source": "Chương 4 / Câu 20",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q21",
+          "number": 21,
+          "text": "Sứ mệnh của tổ chức:",
+          "options": {
+            "A": "Không thể thay đổi.",
+            "B": "Bền vững nhưng không phải là bất biến.",
+            "C": "Thay đổi thường xuyên.",
+            "D": "Thay đổi định kỳ."
+          },
+          "source": "Chương 4 / Câu 21",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q22",
+          "number": 22,
+          "text": "Sứ mệnh của tổ chức phản ánh:",
+          "options": {
+            "A": "Quy mô của tổ chức đó.",
+            "B": "Tương quan giữa tổ chức đó với các tổ chức khác.",
+            "C": "Lý do tồn tại của tổ chức đó.",
+            "D": "Năng lực tài chính của tổ chức đó."
+          },
+          "source": "Chương 4 / Câu 22",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q23",
+          "number": 23,
+          "text": "Hoạch định tốt có thể giúp các nhà quản trị:",
+          "options": {
+            "A": "Đảm bảo tương lai tổ chức.",
+            "B": "Giảm thiểu tính không chắc chắn.",
+            "C": "Loại bỏ được sự thay đổi.",
+            "D": "Loại bỏ hết các tác động bất lợi."
+          },
+          "source": "Chương 4 / Câu 23",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q24",
+          "number": 24,
+          "text": "Hoạch định có mối quan hệ như thế nào với các chức năng khác của quản trị?",
+          "options": {
+            "A": "Chỉ cần thực hiện khi có sự cố.",
+            "B": "Có mối quan hệ qua lại với các chức năng khác.",
+            "C": "Hoàn toàn độc lập với các chức năng khác.",
+            "D": "Không liên quan đến lãnh đạo."
+          },
+          "source": "Chương 4 / Câu 24",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c4-q25",
+          "number": 25,
+          "text": "Thủ tục mô tả chuỗi các hành động cần thiết được thực hiện:",
+          "options": {
+            "A": "Một cách logic.",
+            "B": "Đồng thời và linh hoạt.",
+            "C": "Một cách linh hoạt.",
+            "D": "Một cách chặt chẽ theo trình tự thời gian."
+          },
+          "source": "Chương 4 / Câu 25",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "chuong-5",
+      "title": "Chương 5",
+      "questions": [
+        {
+          "id": "quan-tri-hoc-c5-q01",
+          "number": 1,
+          "text": "Cách thức nhà quản trị có thể nâng cao hiệu quả quản trị thông qua hệ thống tổ chức không chính thức là:",
+          "options": {
+            "A": "Ngăn cản sự tồn tại của hệ thống này.",
+            "B": "Không can thiệp và để tổ chức này tự do hoạt động.",
+            "C": "Thường xuyên thu thập không tin từ hệ thống này.",
+            "D": "Không cho phép hệ thống này tham gia vào quá trình ra quyết định quản trị."
+          },
+          "source": "Chương 5 / Câu 1",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q02",
+          "number": 2,
+          "text": "Một trong những lợi ích quan trọng nhất của phân quyền là gì?",
+          "options": {
+            "A": "Làm cho tổ chức trở nên phức tạp hơn.",
+            "B": "Giúp nhà quản trị kiểm soát tất cả các quyết định.",
+            "C": "Giúp doanh nghiệp phản ứng nhanh hơn với sự thay đổi của môi trường.",
+            "D": "Giảm trách nhiệm của nhà lãnh đạo cấp cao."
+          },
+          "source": "Chương 5 / Câu 2",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q03",
+          "number": 3,
+          "text": "Văn hóa tổ chức là hệ thống những giá trị, những niềm tin, những quy phạm được chia sẻ bởi:",
+          "options": {
+            "A": "Toàn bộ thành viên trong tổ chức.",
+            "B": "Các nhà quản trị trong tổ chức.",
+            "C": "Tổ chức và các bên liên quan.",
+            "D": "Tập thể người thừa hành trong tổ chức."
+          },
+          "source": "Chương 5 / Câu 3",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q04",
+          "number": 4,
+          "text": "Hệ thống giá trị được tuyên bố là một yếu tố cấu thành văn hóa tổ chức. Yếu tố này có thể bao gồm:",
+          "options": {
+            "A": "Các giá trị cốt lõi của doanh nghiệp.",
+            "B": "Khẩu hiệu của doanh nghiệp.",
+            "C": "Các quy ước bất thành văn trong doanh nghiệp.",
+            "D": "Logo của doanh nghiệp."
+          },
+          "source": "Chương 5 / Câu 4",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q05",
+          "number": 5,
+          "text": "Quá trình phân quyền bao gồm các bước theo thứ tự sau:",
+          "options": {
+            "A": "Giao nhiệm vụ → Xác định kết quả mong muốn → Giao quyền hạn để thực hiện nhiệm vụ → Kiểm tra việc thực hiện nhiệm vụ của người được phân quyền.",
+            "B": "Xác định kết quả mong muốn → Giao quyền hạn để thực hiện nhiệm vụ → Giao nhiệm vụ → Kiểm tra việc thực hiện nhiệm vụ của người được phân quyền.",
+            "C": "Xác định kết quả mong muốn → Giao nhiệm vụ → Giao quyền hạn để thực hiện nhiệm vụ → Kiểm tra việc thực hiện nhiệm vụ của người được phân quyền.",
+            "D": "Giao quyền hạn để thực hiện nhiệm vụ → Giao nhiệm vụ → Xác định kết quả mong muốn → Kiểm tra việc thực hiện nhiệm vụ của người được phân quyền."
+          },
+          "source": "Chương 5 / Câu 5",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q06",
+          "number": 6,
+          "text": "Cấu trúc tổ chức giúp cho nhân viên làm việc một cách hiệu quả bằng cách:",
+          "options": {
+            "A": "Cho phép nhân viên quyết định dự án mà tổ chức cần thực hiện.",
+            "B": "Cho phép nhân viên biết được những điều gì đang kỳ vọng ở họ thông qua các quy tắc, thủ tục hoạt động và tiêu chuẩn công việc.",
+            "C": "Cho phép nhân viên tham gia xác định sứ mạng, mục tiêu của tổ chức.",
+            "D": "Cho phép nhân viên xây dựng chiến lược của tổ chức."
+          },
+          "source": "Chương 5 / Câu 6",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q07",
+          "number": 7,
+          "text": "Yếu tố nào sau đây là ưu điểm của cấu trúc tổ chức dạng ma trận?",
+          "options": {
+            "A": "Đơn giản hóa việc đào tạo và huấn luyện nhân sự.",
+            "B": "Rèn luyện kỹ năng tổng hợp cho các nhà quản trị chức năng.",
+            "C": "Các nhà quản trị cấp thấp thấy rõ trách nhiệm của mình.",
+            "D": "Chú ý đến những đặc điểm của thị trường địa phương."
+          },
+          "source": "Chương 5 / Câu 7",
+          "answer": "B",
+          "explanation": "Cấu trúc ma trận đòi hỏi phối hợp giữa các chức năng và dự án, qua đó rèn năng lực tổng hợp. Hai tuyến chỉ đạo còn có thể làm trách nhiệm khó phân định."
+        },
+        {
+          "id": "quan-tri-hoc-c5-q08",
+          "number": 8,
+          "text": "Đâu không phải là vai trò của công tác tổ chức là:",
+          "options": {
+            "A": "Sử dụng có hiệu quả các nguồn lực của tổ chức, đặc biệt là nguồn nhân lực.",
+            "B": "Tác động đến động cơ làm việc của các thành viên trong tổ chức.",
+            "C": "Tạo “nền móng” cho hoạt động của tổ chức nói chung và hoạt động quản trị nói riêng.",
+            "D": "Tạo ra văn hóa tổ chức."
+          },
+          "source": "Chương 5 / Câu 8",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q09",
+          "number": 9,
+          "text": "Nhà quản trị không thể xác định một cách dễ dàng trách nhiệm của các bộ phận về việc giảm sút lợi nhuận của tổ chức khi tổ chức đó:",
+          "options": {
+            "A": "Phân chia các bộ phận theo khách hàng.",
+            "B": "Đa dạng hóa theo sản phẩm hoặc thị trường.",
+            "C": "Phân chia các bộ phận theo chức năng.",
+            "D": "Phân chia các bộ phận theo khu vực địa lý."
+          },
+          "source": "Chương 5 / Câu 9",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q10",
+          "number": 10,
+          "text": "Tổ chức không chính thức là gì?",
+          "options": {
+            "A": "Hệ thống được hình thành một cách tự phát dựa trên các mối quan hệ cá nhân.",
+            "B": "Hệ thống tổ chức được lập kế hoạch chi tiết.",
+            "C": "Một loại cấu trúc tổ chức theo chức năng.",
+            "D": "Tổ chức hoạt động hợp pháp theo pháp luật."
+          },
+          "source": "Chương 5 / Câu 10",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q11",
+          "number": 11,
+          "text": "Mục tiêu của nhóm phi chính thức được xác định bởi:",
+          "options": {
+            "A": "Nhà quản trị cấp trên quy định.",
+            "B": "Sự thỏa thuận của các thành viên trong nhóm.",
+            "C": "Lựa chọn ngẫu nhiên các mục tiêu tổ chức quy định.",
+            "D": "Thủ lĩnh nhóm quy định."
+          },
+          "source": "Chương 5 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q12",
+          "number": 12,
+          "text": "Cấu trúc tổ chức chức năng là cấu trúc chia tổ chức thành các:",
+          "options": {
+            "A": "Tuyến khách hàng.",
+            "B": "Tuyến chức năng.",
+            "C": "Tuyến mặt hàng.",
+            "D": "Tuyến công việc."
+          },
+          "source": "Chương 5 / Câu 12",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q13",
+          "number": 13,
+          "text": "Phân quyền trong tổ chức theo các yếu tố xác định giá cả, chọn lựa đầu tư, đa dạng hóa sản phẩm là hình thức phân quyền nào sau đây:",
+          "options": {
+            "A": "Theo quyền hạn.",
+            "B": "Theo chức năng.",
+            "C": "Theo chiến lược.",
+            "D": "Theo nhu cầu."
+          },
+          "source": "Chương 5 / Câu 13",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q14",
+          "number": 14,
+          "text": "Chức năng tổ chức trong quản trị giúp doanh nghiệp đạt được mục tiêu bằng cách:",
+          "options": {
+            "A": "Xây dựng chiến lược dài hạn.",
+            "B": "Phân bổ nguồn lực hợp lý.",
+            "C": "Xây dựng chiến lược ngắn hạn.",
+            "D": "Kiểm tra và đánh giá kết quả."
+          },
+          "source": "Chương 5 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q15",
+          "number": 15,
+          "text": "Trong công tác phân quyền, quyền hạn được giao gắn với:",
+          "options": {
+            "A": "Khả năng.",
+            "B": "Vị thế.",
+            "C": "Quyền lực.",
+            "D": "Trách nhiệm."
+          },
+          "source": "Chương 5 / Câu 15",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q16",
+          "number": 16,
+          "text": "Công việc nào sau đây không thuộc hoạt động của chức năng tổ chức?",
+          "options": {
+            "A": "Phân chia công việc cho các bộ phận, cá nhân cụ thể.",
+            "B": "Thiết lập mối quan hệ giữa các bộ phận.",
+            "C": "Định rõ chức trách, nhiệm vụ, quyền hạn của mỗi bộ phận, cá nhân.",
+            "D": "Dự trù phân bổ ngân sách cho từng bộ phận."
+          },
+          "source": "Chương 5 / Câu 16",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q17",
+          "number": 17,
+          "text": "Hệ thống tổ chức không chính thức được hình thành:",
+          "options": {
+            "A": "Theo yêu cầu của công việc.",
+            "B": "Theo ý muốn của các cá nhân.",
+            "C": "Theo chiến lược được xác định.",
+            "D": "Theo ý muốn của nhà quản trị."
+          },
+          "source": "Chương 5 / Câu 17",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q18",
+          "number": 18,
+          "text": "Khi một công ty mở rộng nhanh chóng, yếu tố nào cần được điều chỉnh trong tổ chức?",
+          "options": {
+            "A": "Cơ cấu tổ chức.",
+            "B": "Chế độ lương thưởng.",
+            "C": "Chiến lược kinh doanh.",
+            "D": "Văn hóa doanh nghiệp."
+          },
+          "source": "Chương 5 / Câu 18",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q19",
+          "number": 19,
+          "text": "Phân quyền trong tổ chức theo các yếu tố sản xuất, cung ứng, nhân sự, tài chính là hình thức phân quyền nào sau đây:",
+          "options": {
+            "A": "Theo mục tiêu.",
+            "B": "Theo chức năng.",
+            "C": "Theo kế hoạch.",
+            "D": "Theo chiến lược."
+          },
+          "source": "Chương 5 / Câu 19",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q20",
+          "number": 20,
+          "text": "Sơ đồ cơ cấu tổ chức cung cấp thông tin về 4 khía cạnh quan trọng của tổ chức, đó là:",
+          "options": {
+            "A": "Các nhiệm vụ, sự phân chia, cấp bậc quản trị và quyền hành.",
+            "B": "Các nhiệm vụ, các tiêu chuẩn, cấp bậc quản trị và quyền hành.",
+            "C": "Các mục tiêu, sự phân chia, cấp bậc quản trị và quyền hành.",
+            "D": "Các mục tiêu, sự phối hợp, cấp bậc quản trị và quyền hành."
+          },
+          "source": "Chương 5 / Câu 20",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q21",
+          "number": 21,
+          "text": "Số lượng các cấp, các khâu trong cấu trúc tổ chức thể hiện đặc điểm nào:",
+          "options": {
+            "A": "Tính tiêu chuẩn hóa.",
+            "B": "Tính phức tạp.",
+            "C": "Tính tập trung.",
+            "D": "Tính phụ thuộc."
+          },
+          "source": "Chương 5 / Câu 21",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q22",
+          "number": 22,
+          "text": "Yếu tố nào sau đây không thuộc quá trình phân quyền:",
+          "options": {
+            "A": "Kiểm tra, theo dõi việc thực hiện nhiệm vụ.",
+            "B": "Xác định mục tiêu phân quyền.",
+            "C": "Giao nhiệm vụ, quyền hạn cho người thực hiện nhiệm vụ.",
+            "D": "Đào tạo người được giao nhiệm vụ."
+          },
+          "source": "Chương 5 / Câu 22",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q23",
+          "number": 23,
+          "text": "Tầm hạn quản trị càng lớn thì:",
+          "options": {
+            "A": "Nhà quản trị cần ít kỹ năng lãnh đạo hơn.",
+            "B": "Nhà quản trị có thể giám sát chi tiết hơn.",
+            "C": "Cấu trúc tổ chức trở nên chặt chẽ hơn.",
+            "D": "Số lượng cấp dưới mà một nhà quản trị giám sát càng nhiều."
+          },
+          "source": "Chương 5 / Câu 23",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q24",
+          "number": 24,
+          "text": "Trước khi phân chia quyền hành cho cấp dưới, nhà quản trị phải phân chia:",
+          "options": {
+            "A": "Nhiệm vụ.",
+            "B": "Kiểm tra.",
+            "C": "Trách nhiệm.",
+            "D": "Quyền lợi."
+          },
+          "source": "Chương 5 / Câu 24",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c5-q25",
+          "number": 25,
+          "text": "Nguyên tắc nào sau đây không thuộc nguyên tắc cấu trúc tổ chức:",
+          "options": {
+            "A": "Linh hoạt.",
+            "B": "Thống nhất chỉ huy.",
+            "C": "Chức năng.",
+            "D": "Cân đối."
+          },
+          "source": "Chương 5 / Câu 25",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "chuong-6",
+      "title": "Chương 6",
+      "questions": [
+        {
+          "id": "quan-tri-hoc-c6-q01",
+          "number": 1,
+          "text": "Trong một doanh nghiệp đầy bất ổn, nhà quản trị nên sử dụng phong cách lãnh đạo nào để nhanh chóng lập lại trật tự cho tổ chức?",
+          "options": {
+            "A": "Phong cách lãnh đạo chuyên quyền.",
+            "B": "Phong cách lãnh đạo dân chủ.",
+            "C": "Cả phong cách lãnh đạo chuyên quyền và tự do.",
+            "D": "Phong cách lãnh đạo tự do."
+          },
+          "source": "Chương 6 / Câu 1",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q02",
+          "number": 2,
+          "text": "Phong cách lãnh đạo chuyên quyền không mang đặc điểm nào sau đây?",
+          "options": {
+            "A": "Nhà quản trị không quan tâm đến ý kiến tập thể mà chỉ dựa vào năng lực, kinh nghiệm cá nhân để ra quyết định.",
+            "B": "Nhà quản trị chú trọng đến hình thức tác động không chính thức.",
+            "C": "Phù hợp với những tập thể thiếu kỷ luật, không tự giác, công việc trì trệ, cần sự chấn chỉnh.",
+            "D": "Không phát huy tính chủ động sáng tạo của cấp dưới do luôn đòi hỏi sự phục tùng tuyệt đối."
+          },
+          "source": "Chương 6 / Câu 2",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q03",
+          "number": 3,
+          "text": "Phát biểu nào sau đây sai về xung đột?",
+          "options": {
+            "A": "Nguyên nhân của xung đột đôi khi bắt nguồn từ chính nhà quản trị.",
+            "B": "Trong tổ chức chỉ tồn tại xung đột giữa các nhóm.",
+            "C": "Tùy vào từng tình huống cụ thể, nhà quản trị có thể sử dụng các phương pháp xử lý xung đột khác nhau.",
+            "D": "Ngay cả trong một tổ chức quản trị tốt cũng có xung đột."
+          },
+          "source": "Chương 6 / Câu 3",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q04",
+          "number": 4,
+          "text": "Sức mạnh của động cơ phụ thuộc vào giá trị:",
+          "options": {
+            "A": "Vật chất.",
+            "B": "Xã hội.",
+            "C": "Con người.",
+            "D": "Phần thưởng và khả năng nhận thức phần thưởng đó."
+          },
+          "source": "Chương 6 / Câu 4",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q05",
+          "number": 5,
+          "text": "Phong cách chuyên quyền KHÔNG mang đặc điểm sau đây:",
+          "options": {
+            "A": "Không quan tâm đến ý kiến tập thể mà chỉ dựa vào năng lực, kinh nghiệm cá nhân để ra quyết định.",
+            "B": "Nhà quản trị chú trọng đến hình thức tác động không chính thức.",
+            "C": "Không phát huy tính chủ động sáng tạo của cấp dưới do luôn đòi hỏi sự phục tùng tuyệt đối.",
+            "D": "Phù hợp với những tập thể thiếu kỷ luật, không tự giác, công việc trì trệ,... cần sự chấn chỉnh."
+          },
+          "source": "Chương 6 / Câu 5",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q06",
+          "number": 6,
+          "text": "Phong cách lãnh đạo tự do nên được sử dụng trong trường hợp nào?",
+          "options": {
+            "A": "Khi cấp dưới có trình độ thấp.",
+            "B": "Khi tổ chức có nhiều xung đột, bất ổn.",
+            "C": "Khi cấp dưới không tự giác trong thực hiện công việc.",
+            "D": "Khi cần phát huy tính tự chủ, sáng tạo của cấp dưới."
+          },
+          "source": "Chương 6 / Câu 6",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q07",
+          "number": 7,
+          "text": "Quá trình ủy quyền bao gồm các bước theo thứ tự sau:",
+          "options": {
+            "A": "Giao nhiệm vụ → Xác định kết quả mong muốn → Giao quyền hạn để thực hiện nhiệm vụ → Kiểm tra việc thực hiện nhiệm vụ của người được ủy quyền.",
+            "B": "Giao quyền hạn để thực hiện nhiệm vụ → Giao nhiệm vụ → Xác định kết quả mong muốn → Kiểm tra việc thực hiện nhiệm vụ của người được ủy quyền.",
+            "C": "Xác định kết quả mong muốn → Giao quyền hạn để thực hiện nhiệm vụ → Giao nhiệm vụ → Kiểm tra việc thực hiện nhiệm vụ của người được ủy quyền.",
+            "D": "Xác định kết quả mong muốn → Giao nhiệm vụ → Giao quyền hạn để thực hiện nhiệm vụ → Kiểm ta việc thực hiện nhiệm vụ của người được ủy quyền."
+          },
+          "source": "Chương 6 / Câu 7",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q08",
+          "number": 8,
+          "text": "Trong giai đoạn chuẩn hóa của nhóm, nhà quản trị cần:",
+          "options": {
+            "A": "Không làm gì cả.",
+            "B": "Tận dụng năng lực, kĩ năng của mỗi thành viên để giải quyết vấn đề.",
+            "C": "Nhận dạng đúng đắn mâu thuẫn trong nhóm.",
+            "D": "Tạo điều kiện cho các thành viên giúp đỡ lẫn nhau, chia sẻ thông tin, tăng cường sự phối hợp."
+          },
+          "source": "Chương 6 / Câu 8",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q09",
+          "number": 9,
+          "text": "Phát biểu nào sau đây đúng về phong cách lãnh đạo dân chủ?",
+          "options": {
+            "A": "Phát huy được năng lực, trí tuệ của tập thể.",
+            "B": "Kiểm tra chặt chẽ, nghiêm khắc đối với cấp dưới.",
+            "C": "Nhà quản trị đóng vai trò là người cung cấp thông tin.",
+            "D": "Nhà quản trị không có tác động đối với cấp dưới."
+          },
+          "source": "Chương 6 / Câu 9",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q10",
+          "number": 10,
+          "text": "Phương pháp xử lý xung đột nào dễ gây ra sự bất mãn, chống đối, lục đục trong nội bộ?",
+          "options": {
+            "A": "Phương pháp né tránh.",
+            "B": "Phương pháp cưỡng bức.",
+            "C": "Phương pháp giải quyết tận gốc vấn đề.",
+            "D": "Phương pháp xoa dịu."
+          },
+          "source": "Chương 6 / Câu 10",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q11",
+          "number": 11,
+          "text": "Xung đột trong tổ chức có thể xảy ra xuất phát từ:",
+          "options": {
+            "A": "Giao tiếp tồi.",
+            "B": "Sự phân phối nguồn lực hợp lý.",
+            "C": "Sự tương xứng giữa nhiệm vụ và quyền hạn.",
+            "D": "Sự thống nhất về mục tiêu giữa các cá nhân, bộ phận."
+          },
+          "source": "Chương 6 / Câu 11",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q12",
+          "number": 12,
+          "text": "Theo nguồn gốc hình thành, nhóm làm việc trong tổ chức được chia thành:",
+          "options": {
+            "A": "Nhóm chính thức và nhóm phi chính thức.",
+            "B": "Nhóm làm việc chính và nhóm làm việc phụ.",
+            "C": "Nhóm chỉ đạo và nhóm thực hiện.",
+            "D": "Nhóm các nhà quản trị và nhóm nhân viên."
+          },
+          "source": "Chương 6 / Câu 12",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q13",
+          "number": 13,
+          "text": "Sử dụng phong cách lãnh đạo dân chủ mang lại ưu điểm nào sau đây?",
+          "options": {
+            "A": "Nhà quản trị cấp cao có điều kiện thời gian để tập trung sức lực vào vấn đề chiến lược.",
+            "B": "Giải quyết mọi vấn đề một cách nhanh chóng.",
+            "C": "Nhà quản trị phát huy được năng lực và phẩm chất cá nhân.",
+            "D": "Nhà quản trị tạo được mối quan hệ tốt đẹp với nhân viên."
+          },
+          "source": "Chương 6 / Câu 13",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q14",
+          "number": 14,
+          "text": "Phong cách lãnh đạo mà theo đó nhà quản trị chủ yếu sử dụng uy tín cá nhân để đưa ra những tác động đến những người dưới quyền được gọi là phong cách lãnh đạo:",
+          "options": {
+            "A": "Chuyên quyền.",
+            "B": "Kết hợp",
+            "C": "Tự do.",
+            "D": "Dân chủ."
+          },
+          "source": "Chương 6 / Câu 14",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q15",
+          "number": 15,
+          "text": "Để lãnh đạo thành công, nhà quản trị cần:",
+          "options": {
+            "A": "Ưu tiên mục tiêu của các bộ phận quan trọng trong tổ chức.",
+            "B": "Ưu tiên các mục tiêu của mỗi cá nhân.",
+            "C": "Ưu tiên các mục tiêu chung của toàn tổ chức.",
+            "D": "Kết hợp hài hòa giữa các mục tiêu."
+          },
+          "source": "Chương 6 / Câu 15",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q16",
+          "number": 16,
+          "text": "Có bao nhiêu giai đoạn trong quá trình phát triển nhóm?",
+          "options": {
+            "A": "4",
+            "B": "6",
+            "C": "5",
+            "D": "3"
+          },
+          "source": "Chương 6 / Câu 16",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q17",
+          "number": 17,
+          "text": "Phương pháp xử lý né tránh xung đột là phương pháp:",
+          "options": {
+            "A": "Nhà quản trị bắt buộc cấp dưới phải theo cách giải quyết của nhà quản trị.",
+            "B": "Nhà quản trị không làm gì cả.",
+            "C": "Nhà quản trị cố gắng không đưa ra những quyết định, hành động dễ dẫn đến xung đột.",
+            "D": "Nhà quản trị đưa ra quyết định thỏa hiệp."
+          },
+          "source": "Chương 6 / Câu 17",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q18",
+          "number": 18,
+          "text": "Điền từ vào chỗ trống:\nPhong cách lãnh đạo chuyên quyền là phong cách mà theo đó nhà quản trị ... để tác động đến nhân viên dưới quyền.",
+          "options": {
+            "A": "chủ yếu sử dụng uy tín cá nhân",
+            "B": "chủ yếu sử dụng uy tín chức vụ",
+            "C": "giao mục tiêu",
+            "D": "ít sử dụng quyền lực"
+          },
+          "source": "Chương 6 / Câu 18",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q19",
+          "number": 19,
+          "text": "Phát biểu nào sau đây đúng về động cơ?",
+          "options": {
+            "A": "Khi con người có động cơ, họ sẽ nỗ lực làm việc, định hướng hành động vào thực hiện mục tiêu.",
+            "B": "Nhà quản trị không cần quan tâm đến động cơ của nhân viên.",
+            "C": "Động cơ của mọi cá nhân trong một tổ chức là giống nhau.",
+            "D": "Lý thuyết tâm lý xã hội dùng kích thích kinh tế để động viên nhân viên làm việc."
+          },
+          "source": "Chương 6 / Câu 19",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q20",
+          "number": 20,
+          "text": "Đâu là nhược điểm của phong cách lãnh đạo tự do?",
+          "options": {
+            "A": "Dễ bỏ lỡ thời cơ.",
+            "B": "Triệt tiêu tính chủ động, sáng tạo của các thành viên trong tổ chức.",
+            "C": "Công việc có thể bị trì trệ.",
+            "D": "Nhà quản trị cấp cao có thể có điều kiện thời gian để tập trung sức lực vào vấn đề chiến lược."
+          },
+          "source": "Chương 6 / Câu 20",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q21",
+          "number": 21,
+          "text": "Nhà quản trị thực hiện chức năng lãnh đạo thông qua:",
+          "options": {
+            "A": "Xác định mục tiêu và cách thức để đạt được mục tiêu đó.",
+            "B": "Gây ảnh hưởng đến nhân viên để họ tự nguyện thực hiện các mục tiêu của tổ chức.",
+            "C": "Xác định thành quả đạt được so với mục tiêu đề ra, tìm nguyên nhân sai lệch (nếu có) và đưa ra biện pháp điều chỉnh.",
+            "D": "Thiết kế cơ cấu bộ máy, tổ chức công việc và phân quyền."
+          },
+          "source": "Chương 6 / Câu 21",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q22",
+          "number": 22,
+          "text": "Trong một tổ chức, có thể hiểu xung đột là sự … .",
+          "options": {
+            "A": "không hợp tác",
+            "B": "hiểu nhầm",
+            "C": "tranh luận",
+            "D": "bất đồng"
+          },
+          "source": "Chương 6 / Câu 22",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q23",
+          "number": 23,
+          "text": "Phong cách lãnh đạo dân chủ không mang đặc điểm nào sau đây?",
+          "options": {
+            "A": "Nhà quản trị đóng vai trò là người cung cấp thông tin.",
+            "B": "Ý kiến của nhà quản trị được chấp thuận, đồng tình.",
+            "C": "Thiết lập được mối quan hệ tốt đẹp giữa nhà quản trị với nhân viên thừa hành.",
+            "D": "Nhà quản trị không đòi hỏi cấp dưới sự phục tùng tuyệt đối."
+          },
+          "source": "Chương 6 / Câu 23",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q24",
+          "number": 24,
+          "text": "Xung đột:",
+          "options": {
+            "A": "Có thể gây ra hậu quả xấu song cũng có thể có tác dụng tốt.",
+            "B": "Không mang lại gì cả.",
+            "C": "Chỉ gây ra hậu quả xấu.",
+            "D": "Chỉ mang lại tác dụng tốt."
+          },
+          "source": "Chương 6 / Câu 24",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c6-q25",
+          "number": 25,
+          "text": "Nhà quản trị thực hiện chức năng lãnh đạo thông qua:",
+          "options": {
+            "A": "Xác định phương pháp và phương tiện để đạt được mục tiêu.",
+            "B": "Giao việc cho nhân viên và xác lập mối quan hệ của họ trong thực hiện công việc.",
+            "C": "Xác định thành quả đạt được so với mục tiêu đề ra, điều chỉnh hoạt động của nhân viên.",
+            "D": "Thúc đẩy nhân viên để họ tự nguyện, nhiệt tình thực hiện mục tiêu của tổ chức."
+          },
+          "source": "Chương 6 / Câu 25",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "chuong-7",
+      "title": "Chương 7",
+      "questions": [
+        {
+          "id": "quan-tri-hoc-c7-q01",
+          "number": 1,
+          "text": "Phát biểu nào là sai về phương pháp đo lường kết quả thực hiện bằng quan sát trực tiếp và tiếp xúc cá nhân.",
+          "options": {
+            "A": "Cho phép kiểm tra lại chính hệ thống kiểm soát.",
+            "B": "Cho phép nhanh chóng nắm bắt tình hình thực tế.",
+            "C": "Cho phép có cái cái nhìn toàn diện.",
+            "D": "Áp lực đối với đối tượng bị kiểm soát nhỏ."
+          },
+          "source": "Chương 7 / Câu 1",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q02",
+          "number": 2,
+          "text": "Căn cứ theo mức độ tổng quát của nội dung kiểm soát, kiểm soát được chia thành:",
+          "options": {
+            "A": "Kiểm soát liên tục, kiểm soát trước, kiểm soát sau.",
+            "B": "Kiểm soát toàn bộ, kiểm soát bộ phận, kiểm soát cá nhân.",
+            "C": "Kiểm soát liên tục, kiểm soát định kỳ, kiểm soát đột xuất.",
+            "D": "Kiểm soát trước, kiểm soát trong, kiểm soát sau."
+          },
+          "source": "Chương 7 / Câu 2",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q03",
+          "number": 3,
+          "text": "Sau khi so sánh với tiêu chuẩn kiểm soát, nếu phát hiện sai lệch, cần thông báo nội dung:",
+          "options": {
+            "A": "Cần thông báo về kết quả kiểm soát, chênh lệch giữa kết quả với tiêu chuẩn kiểm soát và dự kiến các biện pháp điều chỉnh.",
+            "B": "Chỉ cần thông báo về dự kiến các biện pháp điều chỉnh.",
+            "C": "Chỉ cần thông báo về kết quả kiểm soát.",
+            "D": "Chỉ cần thông báo về chênh lệch giữa kết quả với tiêu chuẩn kiểm soát."
+          },
+          "source": "Chương 7 / Câu 3",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q04",
+          "number": 4,
+          "text": "Phát biểu nào là sai về kiểm soát trước?",
+          "options": {
+            "A": "Kiểm soát trước tập trung vào các yếu tố đầu vào.",
+            "B": "Kiểm soát trước tập trung vào kết quả đầu ra.",
+            "C": "Kiểm soát trước tập trung vào việc phòng ngừa.",
+            "D": "Kiểm soát trước thể hiện sự chủ động của nhà quản trị."
+          },
+          "source": "Chương 7 / Câu 4",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q05",
+          "number": 5,
+          "text": "Các yếu tố nào sau đây luôn tham gia vào kiểm soát và ảnh hưởng đến kết quả của kiểm soát:",
+          "options": {
+            "A": "Nhận thức và phản ứng của người kiểm soát, người được kiểm soát, và các đối tượng có liên quan.",
+            "B": "Nhận thức và phản ứng của người được kiểm soát.",
+            "C": "Nhận thức và phản ứng của người kiểm soát và người được kiểm soát.",
+            "D": "Nhận thức và phản ứng của người kiểm soát."
+          },
+          "source": "Chương 7 / Câu 5",
+          "answer": "C",
+          "explanation": "Giáo trình nêu hai phía trực tiếp ảnh hưởng đến kiểm soát là người kiểm soát và đối tượng được kiểm soát, thông qua nhận thức và phản ứng của họ."
+        },
+        {
+          "id": "quan-tri-hoc-c7-q06",
+          "number": 6,
+          "text": "Sau khi so sánh với tiêu chuẩn kiểm soát, trong trường hợp phát hiện sai lệch, cần thông báo cho đối tượng:",
+          "options": {
+            "A": "Chỉ cần thông báo cho các đối tượng bị kiểm soát.",
+            "B": "Chỉ cần thông báo cho các bộ phận, cơ quan chức năng có liên quan.",
+            "C": "Chỉ cần thông báo riêng cho nhà quản trị.",
+            "D": "Cần thông báo cho nhà quản trị, đối tượng bị kiểm soát và các bộ phận, cơ quan chức năng có liên quan."
+          },
+          "source": "Chương 7 / Câu 6",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q07",
+          "number": 7,
+          "text": "Khi đo lường kết quả hoạt động trong quy trình kiểm soát, cần đảm bảo yêu cầu:",
+          "options": {
+            "A": "Chỉ cần đảm bảo có độ tin cậy cao.",
+            "B": "Chỉ cần đảm bảo hữu ích.",
+            "C": "Cần đảm bảo hữu ích, có độ tin cậy cao, không lạc hậu và tiết kiệm.",
+            "D": "Chỉ cần đảm bảo không lạc hậu và tiết kiệm."
+          },
+          "source": "Chương 7 / Câu 7",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q08",
+          "number": 8,
+          "text": "Kiểm soát trước được thực hiện:",
+          "options": {
+            "A": "Trước khi công việc bắt đầu.",
+            "B": "Sau khi công việc hoàn thành.",
+            "C": "Trong thời gian thực hiện công việc.",
+            "D": "Trước và trong khi thực hiện công việc."
+          },
+          "source": "Chương 7 / Câu 8",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q09",
+          "number": 9,
+          "text": "Theo thời gian tiến hành kiểm soát, kiểm soát được chia thành:",
+          "options": {
+            "A": "4 loại.",
+            "B": "3 loại.",
+            "C": "5 loại.",
+            "D": "2 loại."
+          },
+          "source": "Chương 7 / Câu 9",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q10",
+          "number": 10,
+          "text": "Phương pháp quan sát các dữ kiện để đo lường kết quả thực hiện dựa vào:",
+          "options": {
+            "A": "Những triệu chứng báo hiệu những vấn đề liên quan.",
+            "B": "Thăm dò ý kiến thông qua các phiếu điều tra.",
+            "C": "Số liệu thống kê, tài chính, kế toán.",
+            "D": "Những nhận định, phán đoán."
+          },
+          "source": "Chương 7 / Câu 10",
+          "answer": "C",
+          "explanation": "Quan sát các dữ kiện dùng những số liệu đo được như thống kê, tài chính và kế toán. Nhận diện triệu chứng báo trước là một phương pháp khác."
+        },
+        {
+          "id": "quan-tri-hoc-c7-q11",
+          "number": 11,
+          "text": "Sau khi so sánh với tiêu chuẩn kiểm soát, nếu không có sai lệch thì:",
+          "options": {
+            "A": "Điều chỉnh chương trình hành động và tiếp tục đo lường.",
+            "B": "Tiếp tục thực hiện hoặc công nhận kết quả.",
+            "C": "Điều chỉnh mục tiêu dự kiến và tiếp tục đo lường.",
+            "D": "Tiến hành những hành động dự phòng và tiếp tục đo lường."
+          },
+          "source": "Chương 7 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q12",
+          "number": 12,
+          "text": "Phát biểu nào là đúng về kiểm soát sau?",
+          "options": {
+            "A": "Kiểm soát sau nhằm điều chỉnh các hoạt động đang diễn ra.",
+            "B": "Kiểm soát sau không mang lại giá trị cho doanh nghiệp.",
+            "C": "Kiểm soát sau tập trung vào các yếu tố đầu vào.",
+            "D": "Kiểm soát sau được thực hiện sau khi công việc được hoàn thành."
+          },
+          "source": "Chương 7 / Câu 12",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q13",
+          "number": 13,
+          "text": "Mục đích của kiểm soát là:",
+          "options": {
+            "A": "Đảm bảo kết quả cuối cùng phù hợp với các mục tiêu đã xác định.",
+            "B": "Giám sát hoạt động của nhân viên.",
+            "C": "Phát hiện vấn đề của các bộ phận, phòng ban.",
+            "D": "Kỷ luật, cảnh cáo các cá nhân gây hậu quả nghiêm trọng cho tổ chức."
+          },
+          "source": "Chương 7 / Câu 13",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q14",
+          "number": 14,
+          "text": "Kiểm soát được chia thành kiểm soát liên tục, kiểm soát định kỳ và kiểm soát đột xuất là dựa trên tiêu chí phân loại:",
+          "options": {
+            "A": "Tất cả các phương án đều sai.",
+            "B": "Thời gian tiến hành kiểm soát.",
+            "C": "Tần suất các cuộc kiểm soát.",
+            "D": "Mức độ tổng quát của nội dung kiểm soát."
+          },
+          "source": "Chương 7 / Câu 14",
+          "answer": "C"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q15",
+          "number": 15,
+          "text": "Khi đo lường kết quả hoạt động, cần đảm bảo:",
+          "options": {
+            "A": "Có thời gian ngắn nhất.",
+            "B": "Có độ tin cậy cao",
+            "C": "Chi phí thấp nhất và thời gian ngắn nhất.",
+            "D": "Có chi phí thấp nhất."
+          },
+          "source": "Chương 7 / Câu 15",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q16",
+          "number": 16,
+          "text": "Nhằm phát hiện các vấn đề đã xảy ra, nhà quản trị cần thực hiện:",
+          "options": {
+            "A": "Kiểm soát trong.",
+            "B": "Kiểm soát sau.",
+            "C": "Kiểm soát trước và kiểm soát trong.",
+            "D": "Kiểm soát trước."
+          },
+          "source": "Chương 7 / Câu 16",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q17",
+          "number": 17,
+          "text": "Ưu điểm của phương pháp đo lường kết quả thực hiện bằng dự báo là:",
+          "options": {
+            "A": "Thực hiện dễ dàng.",
+            "B": "Mang tính khách quan.",
+            "C": "Kết quả sát thực.",
+            "D": "Không cần phụ thuộc vào trình độ người dự báo."
+          },
+          "source": "Chương 7 / Câu 17",
+          "answer": "A"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q18",
+          "number": 18,
+          "text": "Chức năng kiểm soát trong quản trị dành cho những hoạt động:",
+          "options": {
+            "A": "Sắp xảy ra và đang xảy ra.",
+            "B": "Sắp xảy ra; đang xảy ra; đã xảy ra và đã kết thúc.",
+            "C": "Đã xảy ra và đã kết thúc.",
+            "D": "Đang xảy ra."
+          },
+          "source": "Chương 7 / Câu 18",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q19",
+          "number": 19,
+          "text": "Phát biểu nào là sai về phương pháp đo lường kết quả thực hiện bằng điều tra?",
+          "options": {
+            "A": "Kết quả phụ thuộc vào sự hiểu biết của người được điều tra.",
+            "B": "Kết quả nhanh.",
+            "C": "Kết quả phụ thuộc vào sự trung thực của người được điều tra.",
+            "D": "Phụ thuộc vào công cụ, phương tiện dự báo."
+          },
+          "source": "Chương 7 / Câu 19",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q20",
+          "number": 20,
+          "text": "Kiểm soát được thực hiện nhằm giảm thiểu các vấn đề có thể cản trở công việc khi chúng xuất hiện nhằm thực hiện mục đích đã được xác định, đó là loại kiểm soát:",
+          "options": {
+            "A": "Kiểm soát trong và kiểm soát sau.",
+            "B": "Kiểm soát sau.",
+            "C": "Kiểm soát trước và kiểm soát sau.",
+            "D": "Kiểm soát trong."
+          },
+          "source": "Chương 7 / Câu 20",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q21",
+          "number": 21,
+          "text": "Sau khi đo lường kiểm soát hoạt động, so sánh với tiêu chuẩn kiểm soát, nếu phát hiện có sai lệch thì nhà quản trị:",
+          "options": {
+            "A": "Không hành động gì cả.",
+            "B": "Xác định lại các tiêu chuẩn kiểm soát và tiếp tục quá trình kiểm soát.",
+            "C": "Tiếp tục hoạt động và công nhận kết quả.",
+            "D": "Tiến hành điều chỉnh theo tiêu chuẩn."
+          },
+          "source": "Chương 7 / Câu 21",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q22",
+          "number": 22,
+          "text": "Kiểm soát được thực hiện theo kế hoạch đã dự kiến trong mỗi thời kỳ nhất định được gọi là:",
+          "options": {
+            "A": "Kiểm soát đột xuất.",
+            "B": "Kiểm soát liên tục.",
+            "C": "Kiểm soát có báo trước.",
+            "D": "Kiểm soát định kỳ."
+          },
+          "source": "Chương 7 / Câu 22",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q23",
+          "number": 23,
+          "text": "Đâu không phải là yêu cầu đối với thông báo sau khi phát hiện sai lệch trong quá trình kiểm soát?",
+          "options": {
+            "A": "Phải đúng đối tượng.",
+            "B": "Phải đầy đủ.",
+            "C": "Phải kịp thời.",
+            "D": "Phải gia tăng mức độ sai lệch."
+          },
+          "source": "Chương 7 / Câu 23",
+          "answer": "D"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q24",
+          "number": 24,
+          "text": "Đâu không phải là mục đích của kiểm soát?",
+          "options": {
+            "A": "Nhận biết sai lệch trong quá trình hoạt động để kịp thời điều chỉnh.",
+            "B": "Phát hiện và xử lý kỷ luật các sai phạm của nhân viên.",
+            "C": "Bảo đảm kết quả thực hiện phù hợp với mục tiêu đã được xác định.",
+            "D": "Xác định và dự đoán những biến động trong hoạt động của tổ chức."
+          },
+          "source": "Chương 7 / Câu 24",
+          "answer": "B"
+        },
+        {
+          "id": "quan-tri-hoc-c7-q25",
+          "number": 25,
+          "text": "Điền từ vào chỗ trống:\nTiêu chuẩn kiểm soát là những chỉ tiêu thực hiện nhiệm vụ mà dựa vào đó có thể ... kết quả thực tế của hoạt động.",
+          "options": {
+            "A": "lường trước và phỏng đoán",
+            "B": "phỏng đoán và đo lường",
+            "C": "đo lường và đánh giá",
+            "D": "phỏng đoán và đánh giá"
+          },
+          "source": "Chương 7 / Câu 25",
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}
