@@ -2,6 +2,7 @@
   "courses": [
     "data/quan-tri-hoc.json",
     "data/marketing-can-ban.json",
-    "data/ung-dung-ai.json"
+    "data/ung-dung-ai.json",
+    "data/chuyen-doi-so.json"
   ]
 }

@@ -101,7 +101,7 @@
         {
           "id": "cds-c1-q08",
           "number": 8,
-          "text": "Nhận định nào sau đây là chính xác khi nói tới chuyển đổi số?",
+          "text": "Nhận định nào nêu một lợi ích của chuyển đổi số về chi phí vận hành?",
           "options": {
             "A": "Chuyển đổi số giúp giảm chi phí.",
             "B": "Công nghệ là trung tâm của chuyển đổi số.",
@@ -109,8 +109,8 @@
             "D": "Chuyển đổi số tối ưu hóa sử dụng nhân sự."
           },
           "source": "Chương 1 / Câu 8",
-          "answer": null,
-          "review": "Nguồn tô vàng D và ghi S. trước A. Cần xác nhận đáp án."
+          "answer": "A",
+          "explanation": "Số hóa và tự động hóa có thể giảm thao tác thủ công, qua đó giúp doanh nghiệp giảm chi phí vận hành."
         },
         {
           "id": "cds-c1-q09",
@@ -258,7 +258,7 @@
         {
           "id": "cds-c1-q20",
           "number": 20,
-          "text": "Chuyển đổi số giúp gì cho doanh nghiệp nhỏ và vừa?",
+          "text": "Trong chuyển đổi số, biện pháp nào trực tiếp giảm thao tác thủ công trong quy trình nội bộ của doanh nghiệp nhỏ và vừa?",
           "options": {
             "A": "Tự động hóa các quy trình nghiệp vụ",
             "B": "Đáp ứng mong muốn của khách hàng",
@@ -266,8 +266,8 @@
             "D": "Giảm chi phí"
           },
           "source": "Chương 1 / Câu 20",
-          "answer": null,
-          "review": "Nguồn tô vàng A và ghi S. trước D. Cần xác nhận đáp án."
+          "answer": "A",
+          "explanation": "Tự động hóa cho phép phần mềm thực hiện các bước lặp lại trong quy trình nghiệp vụ, như nhập liệu hoặc gửi thông báo."
         },
         {
           "id": "cds-c1-q21",
@@ -463,6 +463,1853 @@
           },
           "source": "Chương 1 / Câu 35",
           "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "chuong-2",
+      "title": "Chương 2",
+      "questions": [
+        {
+          "id": "cds-c2-q01",
+          "number": 1,
+          "text": "Để phát triển hệ sinh thái nhân lực trong chuyển đổi số, doanh nghiệp cần:",
+          "options": {
+            "A": "Xây dựng chiến lược chuyển đổi số",
+            "B": "Cả 3 đáp án còn lại",
+            "C": "Đầu tư công nghệ số",
+            "D": "Đẩy mạnh đào tạo kỹ năng số"
+          },
+          "source": "Chương 2 / Câu 1",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q02",
+          "number": 2,
+          "text": "Hệ sinh thái nhân lực trong chuyển đổi số bao gồm:",
+          "options": {
+            "A": "Các mối quan hệ, cơ sở phát triển nghề nghiệp",
+            "B": "Kỹ năng, tư duy",
+            "C": "Trình độ, hành vi",
+            "D": "Cả 3 đáp án còn lại"
+          },
+          "source": "Chương 2 / Câu 2",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c2-q03",
+          "number": 3,
+          "text": "Khi áp dụng công nghệ số, nguồn nhân lực có thể chuyển đổi:",
+          "options": {
+            "A": "Khả năng sáng tạo",
+            "B": "Môi trường làm việc",
+            "C": "Kiến thức",
+            "D": "Sở hữu thiết bị"
+          },
+          "source": "Chương 2 / Câu 3",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c2-q04",
+          "number": 4,
+          "text": "Công nghệ số nào mang lại giá trị cá nhân hóa sản phẩm/dịch vụ cho khách hàng?",
+          "options": {
+            "A": "Trí tuệ nhân tạo",
+            "B": "Thực tế ảo (Virtual Reality/VR)",
+            "C": "Chuỗi khối",
+            "D": "Thực tế tăng cường (Augmented Reality/AR)"
+          },
+          "source": "Chương 2 / Câu 4",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c2-q05",
+          "number": 5,
+          "text": "Theo quan điểm của Kane và cộng sự (2018), lãnh đạo số cần đảm bảo …… nhiệm vụ:",
+          "options": {
+            "A": "6",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "source": "Chương 2 / Câu 5",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q06",
+          "number": 6,
+          "text": "[…] quan trọng nhằm xây dựng và phát triển tính tin cậy trong chuyển đổi số và kinh tế số.",
+          "options": {
+            "A": "Chính sách công nghệ",
+            "B": "Chính sách pháp luật",
+            "C": "Chính sách thông tin",
+            "D": "Chính sách xã hội"
+          },
+          "source": "Chương 2 / Câu 6",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c2-q07",
+          "number": 7,
+          "text": "Một số tiêu chuẩn của lãnh đạo số:",
+          "options": {
+            "A": "Kiến thức, năng lực về công nghệ số, sự sáng tạo",
+            "B": "Cả 3 đáp án còn lại",
+            "C": "Có tầm nhìn khi dẫn dắt, thúc đẩy sự thay đổi, hợp tác",
+            "D": "Tạo sự khác biệt"
+          },
+          "source": "Chương 2 / Câu 7",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c2-q08",
+          "number": 8,
+          "text": "Mô hình hệ sinh thái chuyển đổi số trong kinh doanh bao gồm bao nhiêu thành phần?",
+          "options": {
+            "A": "3",
+            "B": "5",
+            "C": "4",
+            "D": "6"
+          },
+          "source": "Chương 2 / Câu 8",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q09",
+          "number": 9,
+          "text": "Đâu KHÔNG phải là tiêu chuẩn cần thiết của một lãnh đạo số?",
+          "options": {
+            "A": "Tự thiết kế và phát triển công nghệ số",
+            "B": "Thích nghi với sự thay đổi kinh doanh",
+            "C": "Kiến thức và năng lực về công nghệ số",
+            "D": "Sáng tạo"
+          },
+          "source": "Chương 2 / Câu 9",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c2-q10",
+          "number": 10,
+          "text": "Theo Viện Hàn Lâm Khoa học và Công nghệ Việt Nam (2022), …… là lực lượng lao động kỹ thuật chuyên nghiệp, trực tiếp tham gia vào quá trình sản xuất sản phẩm/dịch vụ công nghệ thông tin và an toàn thông tin?",
+          "options": {
+            "A": "lãnh đạo số",
+            "B": "nhân viên số",
+            "C": "nhân lực số",
+            "D": "công dân số"
+          },
+          "source": "Chương 2 / Câu 10",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q11",
+          "number": 11,
+          "text": "Khách hàng trong chuyển đổi số là:",
+          "options": {
+            "A": "Tài sản không ghi trong sổ sách và là tài sản làm tăng thêm giá trị cho doanh nghiệp",
+            "B": "Nguồn vốn không cần quản lý",
+            "C": "Nguồn lực bên trong được kiểm soát",
+            "D": "Đối tượng cần xây dựng mối quan hệ trong ngắn hạn"
+          },
+          "source": "Chương 2 / Câu 11",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c2-q12",
+          "number": 12,
+          "text": "Chuyển đổi số ảnh hưởng đến nguồn nhân lực:",
+          "options": {
+            "A": "Chịu sự phụ thuộc của công nghệ số (1)",
+            "B": "Cả (1) và (2)",
+            "C": "Kiểm soát chặt chẽ công nghệ số (2)",
+            "D": "Tăng cường hiệu quả làm việc của nhân lực (3)"
+          },
+          "source": "Chương 2 / Câu 12",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c2-q13",
+          "number": 13,
+          "text": "Giá trị khách hàng cần đáp ứng trong chuyển đổi số:",
+          "options": {
+            "A": "Cá nhân hóa, cá biệt hóa sản phẩm",
+            "B": "Phản ứng nhanh, kịp thời",
+            "C": "Cả 3 đáp án còn lại",
+            "D": "Trải nghiệm mới"
+          },
+          "source": "Chương 2 / Câu 13",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q14",
+          "number": 14,
+          "text": "Nhận định nào phù hợp giữa sự ảnh hưởng của công nghệ số và nguồn nhân lực?",
+          "options": {
+            "A": "Công nghệ số hỗ trợ, gia tăng năng suất của nguồn nhân lực.",
+            "B": "Công nghệ số và nhân lực hoạt động độc lập trong chuyển đổi số.",
+            "C": "Con người sẽ phụ thuộc hoàn toàn vào công nghệ số trong chuyển đổi số.",
+            "D": "Công nghệ số kiểm soát, chi phối hoạt động của nhân viên trong doanh nghiệp/tổ chức."
+          },
+          "source": "Chương 2 / Câu 14",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c2-q15",
+          "number": 15,
+          "text": "Yếu tố nào KHÔNG phải là tiêu chuẩn của lãnh đạo số:",
+          "options": {
+            "A": "Sao chép và rập khuôn theo mô hình kinh doanh của doanh nghiệp khác",
+            "B": "Chuyên môn và hiểu biết về công nghệ số",
+            "C": "Sáng tạo và có tầm nhìn dẫn dắt doanh nghiệp chuyển đổi số",
+            "D": "Tìm hiểu và thích nghi với sự thay đổi của môi trường kinh doanh số nhiều biến động"
+          },
+          "source": "Chương 2 / Câu 15",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c2-q16",
+          "number": 16,
+          "text": "Các thành phần của mô hình hệ sinh thái chuyển đổi số trong kinh doanh là:",
+          "options": {
+            "A": "Công nghệ, Chính sách phát triển, Nhà quản trị, Môi trường số",
+            "B": "Nhân lực, Công nghệ, Xã hội, Chính phủ, Pháp luật",
+            "C": "Nhân lực, Công nghệ, Chính sách phát triển, Khách hàng",
+            "D": "Khách hàng, Nhân lực, Công nghệ, Xã hội"
+          },
+          "source": "Chương 2 / Câu 16",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q17",
+          "number": 17,
+          "text": "Yếu tố nào KHÔNG phải là nhiệm vụ của lãnh đạo số?",
+          "options": {
+            "A": "Thúc đẩy doanh nghiệp hiểu biết, sử dụng sức mạnh của công nghệ số và dữ liệu",
+            "B": "Xây dựng đội ngũ nhân lực số",
+            "C": "Phát triển chính sách pháp luật cho chuyển đổi số",
+            "D": "Dẫn dắt sự phát triển chuyển đổi số trong doanh nghiệp"
+          },
+          "source": "Chương 2 / Câu 17",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q18",
+          "number": 18,
+          "text": "[..] là chuyển đổi số giáo dục đại học, đưa toàn bộ hoạt động của trường đại học, của giảng viên, sinh viên lên môi trường số.",
+          "options": {
+            "A": "Đại học số",
+            "B": "Công dân số",
+            "C": "Xã hội số",
+            "D": "Học tập trực tuyến"
+          },
+          "source": "Chương 2 / Câu 18",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c2-q19",
+          "number": 19,
+          "text": "Theo El Sawy và cộng sự (2016), lãnh đạo số là:",
+          "options": {
+            "A": "Người mang lại thành công chiến lược và hiệu quả kinh doanh của doanh nghiệp.",
+            "B": "Người mang lại sự thành công chiến lược của doanh nghiệp và hệ sinh thái kinh doanh của họ.",
+            "C": "Người có tư duy, năng lực, làm điều đúng đắn nhằm mang lại sự thành công chiến lược của số hóa doanh nghiệp và hệ sinh thái kinh doanh của họ.",
+            "D": "Cả 3 đáp án còn lại"
+          },
+          "source": "Chương 2 / Câu 19",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q20",
+          "number": 20,
+          "text": "Theo quan điểm của Deloitte (2018), lãnh đạo số cần đảm bảo …… nhiệm vụ.",
+          "options": {
+            "A": "9",
+            "B": "8",
+            "C": "7",
+            "D": "6"
+          },
+          "source": "Chương 2 / Câu 20",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c2-q21",
+          "number": 21,
+          "text": "[...] KHÔNG phải là tác động của chuyển đổi số đến nguồn nhân lực.",
+          "options": {
+            "A": "Giảm hiệu quả làm việc của nhân lực (3)",
+            "B": "Lượng hóa công tác nhân sự và xu hướng xây dựng các dữ liệu lớn (1)",
+            "C": "Quản trị nguồn nhân lực thông qua công nghệ số (2)",
+            "D": "Cả (1) và (2)"
+          },
+          "source": "Chương 2 / Câu 21",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c2-q22",
+          "number": 22,
+          "text": "Vai trò của chính sách phát triển đối với chuyển đổi số:",
+          "options": {
+            "A": "Định hướng chuyển đổi số của doanh nghiệp",
+            "B": "Cả 3 đáp án còn lại",
+            "C": "Kiến tạo môi trường để thúc đẩy tương tác trong quá trình chuyển đổi số",
+            "D": "Hướng dẫn các quyết định và đạt được kết quả phù hợp của chuyển đổi số"
+          },
+          "source": "Chương 2 / Câu 22",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c2-q23",
+          "number": 23,
+          "text": "Nhân lực trong chuyển đổi số KHÔNG đòi hỏi bao gồm:",
+          "options": {
+            "A": "Kỹ năng số",
+            "B": "Kiến thức số",
+            "C": "Tư duy số",
+            "D": "Trải nghiệm sản phẩm số"
+          },
+          "source": "Chương 2 / Câu 23",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c2-q24",
+          "number": 24,
+          "text": "Doanh nghiệp trong chuyển đổi số phải quan tâm đến khách hàng bởi:",
+          "options": {
+            "A": "Tạo ra giá trị tăng thêm",
+            "B": "Cả 3 đáp án còn lại",
+            "C": "Nguồn tài sản bền vững",
+            "D": "Mang lại sự phát triển lâu dài"
+          },
+          "source": "Chương 2 / Câu 24",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c2-q25",
+          "number": 25,
+          "text": "Doanh nghiệp nắm bắt thông tin khách hàng trong chuyển đổi số từ:",
+          "options": {
+            "A": "Cả 3 đáp án còn lại.",
+            "B": "Dữ liệu khảo sát, điều tra",
+            "C": "Dữ liệu báo cáo nghiên cứu thị trường",
+            "D": "Dữ liệu khách hàng hiện tại của doanh nghiệp"
+          },
+          "source": "Chương 2 / Câu 25",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c2-q26",
+          "number": 26,
+          "text": "Doanh nghiệp sẽ KHÔNG ưu tiên hoạt động nào trong việc thực hiện chuyển đổi số?",
+          "options": {
+            "A": "Cải thiện trải nghiệm khách hàng",
+            "B": "Mở rộng thị trường truyền thống",
+            "C": "Nâng cao hiệu quả kinh doanh",
+            "D": "Phát triển sản phẩm, dịch vụ mới"
+          },
+          "source": "Chương 2 / Câu 26",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c2-q27",
+          "number": 27,
+          "text": "[…] là cách thức doanh nghiệp cung ứng sản phẩm/dịch vụ và mang đến sự trải nghiệm mới cho khách hàng.",
+          "options": {
+            "A": "Số hóa",
+            "B": "Công nghệ số",
+            "C": "Giá trị khách hàng",
+            "D": "Mô hình kinh doanh"
+          },
+          "source": "Chương 2 / Câu 27",
+          "answer": "D",
+          "explanation": "Mô hình kinh doanh mô tả cách doanh nghiệp tạo ra và cung ứng giá trị cho khách hàng thông qua sản phẩm hoặc dịch vụ."
+        },
+        {
+          "id": "cds-c2-q28",
+          "number": 28,
+          "text": "Doanh nghiệp cần tập trung vào các yếu tố nào để thực hiện chuyển đổi số kinh doanh của họ?",
+          "options": {
+            "A": "Cả 3 đáp án còn lại",
+            "B": "Công nghệ số",
+            "C": "Chiến lược chuyển đổi số",
+            "D": "Nhân lực số"
+          },
+          "source": "Chương 2 / Câu 28",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c2-q29",
+          "number": 29,
+          "text": "[…] đóng vai trò trong việc hoạch định chiến lược, nắm bắt sự chuyển đổi thị trường, quản lý nguồn lực đảm bảo chuyển đổi số thành công.",
+          "options": {
+            "A": "Nhân lực số",
+            "B": "Kỹ năng số",
+            "C": "Đội ngũ quản trị",
+            "D": "Chính phủ"
+          },
+          "source": "Chương 2 / Câu 29",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q30",
+          "number": 30,
+          "text": "Khi áp dụng công nghệ số, nguồn nhân lực chuyển đổi sự trao đổi, tương tác sang:",
+          "options": {
+            "A": "Sở hữu thiết bị",
+            "B": "Khả năng sáng tạo",
+            "C": "Kiến thức",
+            "D": "Hệ thống điện toán đám mây và dữ liệu lớn"
+          },
+          "source": "Chương 2 / Câu 30",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c2-q31",
+          "number": 31,
+          "text": "Để phát triển hệ sinh thái nhân lực trong chuyển đổi số, doanh nghiệp cần:",
+          "options": {
+            "A": "Xây dựng chương trình đào tạo công nghệ thông tin",
+            "B": "Đẩy mạnh hợp tác quốc tế trong chiến lược phát triển nhân lực chuyển đổi số",
+            "C": "Cả 3 đáp án còn lại",
+            "D": "Đẩy mạnh đào tạo kỹ năng mềm"
+          },
+          "source": "Chương 2 / Câu 31",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q32",
+          "number": 32,
+          "text": "Các nhiệm vụ cơ bản của lãnh đạo số:",
+          "options": {
+            "A": "Tạo điều kiện để thử nghiệm mô hình kinh doanh mới",
+            "B": "Trao quyền, khuyến khích sự sáng tạo và cộng tác",
+            "C": "Cả 3 đáp án còn lại",
+            "D": "Xác định tầm nhìn và mục đích cho tổ chức"
+          },
+          "source": "Chương 2 / Câu 32",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q33",
+          "number": 33,
+          "text": "Nhận định nào đúng giữa sự ảnh hưởng của công nghệ số và nguồn nhân lực?",
+          "options": {
+            "A": "Không có nhận định nào đúng.",
+            "B": "Công nghệ số và nhân lực hoạt động độc lập trong chuyển đổi số.",
+            "C": "Công nghệ số có thể thay thế hoạt động nhân viên trong doanh nghiệp/tổ chức.",
+            "D": "Công nghệ số kiểm soát, chi phối hoạt động của nhân viên trong doanh nghiệp/tổ chức."
+          },
+          "source": "Chương 2 / Câu 33",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q34",
+          "number": 34,
+          "text": "[…] là người làm những điều đúng đắn đem đến sự thành công chiến lược của số hóa doanh nghiệp và hệ sinh thái kinh doanh của nó.",
+          "options": {
+            "A": "Nhân lực số",
+            "B": "Doanh nghiệp số",
+            "C": "Lãnh đạo số",
+            "D": "Công dân số"
+          },
+          "source": "Chương 2 / Câu 34",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c2-q35",
+          "number": 35,
+          "text": "Chatbot mang lại giá trị gì cho khách hàng trong chuyển đổi số?",
+          "options": {
+            "A": "Khuyến khích phi tài chính",
+            "B": "Thanh toán điện tử",
+            "C": "Tư vấn và hỗ trợ trực tuyến",
+            "D": "Khuyến khích tài chính"
+          },
+          "source": "Chương 2 / Câu 35",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "chuong-3",
+      "title": "Chương 3",
+      "questions": [
+        {
+          "id": "cds-c3-q01",
+          "number": 1,
+          "text": "Bộ chỉ số DBIlà gì?",
+          "options": {
+            "A": "Bộ chỉ số chuyển đổi số doanh nghiệp",
+            "B": "Bộ chỉ số chuyển đổi số cá nhân",
+            "C": "Bộ chỉ số chuyển đổi số khách hàng",
+            "D": "Bộ chỉ số chuyển đối kinh doanh"
+          },
+          "source": "Chương 3 / Câu 1",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c3-q02",
+          "number": 2,
+          "text": "Chỉ số “Sử dụng và quản trị dữ liệu” nằm trong trụ cột nào đối với các doanh nghiệp nhỏ?",
+          "options": {
+            "A": "Trải nghiệm số khách hàng",
+            "B": "Hạ tầng và công nghệ số",
+            "C": "Chuyển đối số văn hóa doanh nghiệp",
+            "D": "Dữ liệu và tài sản thông tin"
+          },
+          "source": "Chương 3 / Câu 2",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c3-q03",
+          "number": 3,
+          "text": "“Sử dụng nền tảng nào để mua hàng, tốc độ truy cập vào website, hệ thống công cụ trên website hỗ trợ khách hàng,…” đây là trải nghiệm của khách hàng trong yếu tố nào?",
+          "options": {
+            "A": "Trải nghiệm của khách hàng về việc chăm sóc khách hàng.",
+            "B": "Trải nghiệm của khách hàng từ khâu mua hàng.",
+            "C": "Trải nghiệm của khách hàng về dịch vụ thanh toán.",
+            "D": "Trải nghiệm của khách hàng về dịch vụ phân phối, vận chuyển."
+          },
+          "source": "Chương 3 / Câu 3",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q04",
+          "number": 4,
+          "text": "Đâu là nhân tố nằm trong yếu tố “Nền tảng, hỗ trợ”?",
+          "options": {
+            "A": "Chiến lược phát triển",
+            "B": "Tối ưu hóa vận hành nội bộ",
+            "C": "Hạ tầng dữ liệu",
+            "D": "Phát triển sản phẩm mới"
+          },
+          "source": "Chương 3 / Câu 4",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c3-q05",
+          "number": 5,
+          "text": "Đâu là nhân tố KHÔNG nằm trong yếu tố “Nền tảng, hỗ trợ”?",
+          "options": {
+            "A": "Khách hàng, cổ đông, đối tác",
+            "B": "Hạ tầng dữ liệu",
+            "C": "Lớp ứng dụng",
+            "D": "Lớp nền tảng"
+          },
+          "source": "Chương 3 / Câu 5",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c3-q06",
+          "number": 6,
+          "text": "Chỉ số “Hiện diện trực tuyến” trong trụ cột “trải nghiệm số cho khách hàng” trong việc đánh giá chuyển đổi số trong doanh nghiệp quy mô vừa và nhỏ gồm bao nhiêu tiêu chí?",
+          "options": {
+            "A": "11 tiêu chí",
+            "B": "09 tiêu chí",
+            "C": "08 tiêu chí",
+            "D": "10 tiêu chí"
+          },
+          "source": "Chương 3 / Câu 6",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q07",
+          "number": 7,
+          "text": "Trụ cột “Chiến lược số” trong việc đánh giá chuyển đổi số doanh nghiệp quy mô lớn có bao nhiêu chỉ số thành phần?",
+          "options": {
+            "A": "05 Chỉ số",
+            "B": "04 Chỉ số",
+            "C": "07 Chỉ số",
+            "D": "06 Chỉ số"
+          },
+          "source": "Chương 3 / Câu 7",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c3-q08",
+          "number": 8,
+          "text": "Đâu là chỉ số trong trụ cột “Trải nghiệm số cho khách hàng” đối với doanh nghiệp nhỏ và vừa?",
+          "options": {
+            "A": "Chỉ số Niềm tin của khách hàng",
+            "B": "Chỉ số Thấu hiểu khách hàng từ bên ngoài",
+            "C": "Chỉ số Quản lý trải nghiệm khách hàng",
+            "D": "Chỉ số Hiện diện trực tuyến"
+          },
+          "source": "Chương 3 / Câu 8",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c3-q09",
+          "number": 9,
+          "text": "Doanh nghiệp đã có một số hoạt động ở mức độ khởi động việc chuyển đổi số của doanh nghiệp. Doanh nghiệp đang ở mức độ nào của chuyển đổi số?",
+          "options": {
+            "A": "Nâng cao",
+            "B": "Bắt đầu",
+            "C": "Khởi động",
+            "D": "Hình thành"
+          },
+          "source": "Chương 3 / Câu 9",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c3-q10",
+          "number": 10,
+          "text": "Đâu KHÔNG phải là chỉ số trong trụ cột “Trải nghiệm số cho khách hàng”đối với các doanh nghiệp lớn?",
+          "options": {
+            "A": "Chỉ số hiện diện trực tuyến",
+            "B": "Chỉ số Thấu hiểu khách hàng từ bên ngoài",
+            "C": "Chỉ số Niềm tin của khách hàng",
+            "D": "Chỉ số Quản lý trải nghiệm khách hàng"
+          },
+          "source": "Chương 3 / Câu 10",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c3-q11",
+          "number": 11,
+          "text": "Việc chuyển đổi số doanh nghiệp đã cơ bản được hình thành theo các trụ cột ở các bộ phận, đem lại lợi ích và hiệu quả thiết thực cho các hoạt động của doanh nghiệp cũng như trải nghiệm của khách hàng. Doanh nghiệp đạt chuyển đổi số mức 3 là bắt đầu hình thành doanh nghiệp số. Doanh nghiệp đang ở mức độ nào của chuyển đổi số?",
+          "options": {
+            "A": "Dẫn dắt",
+            "B": "Hình thành",
+            "C": "Khởi động",
+            "D": "Bắt đầu"
+          },
+          "source": "Chương 3 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q12",
+          "number": 12,
+          "text": "“Sử dụng những công cụ nào hỗ trợ khách hàng thanh toán trực tuyến, công cụ này có thuận lợi cho khách hàng hay không” đây là trải nghiệm của khách hàng trong yếu tố nào?",
+          "options": {
+            "A": "Trải nghiệm của khách hàng về dịch vụ phân phối, vận chuyển.",
+            "B": "Trải nghiệm của khách hàng về dịch vụ thanh toán.",
+            "C": "Trải nghiệm của khách hàng về việc chăm sóc khách hàng.",
+            "D": "Trải nghiệm của khách hàng từ khâu mua hàng."
+          },
+          "source": "Chương 3 / Câu 12",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q13",
+          "number": 13,
+          "text": "Đâu là nhân tố nằm trong yếu tố “Dẫn dắt chuyển đổi số”?",
+          "options": {
+            "A": "Lãnh đạo số",
+            "B": "Mô hình vận hành, cơ cấu tổ chức",
+            "C": "Phát triển sản phẩm mới",
+            "D": "Truyền thông tiếp thị số"
+          },
+          "source": "Chương 3 / Câu 13",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c3-q14",
+          "number": 14,
+          "text": "Đâu KHÔNG phải là chỉ số trong trụ cột “Hạ tầng và công nghệ số” đối với doanh nghiệp lớn?",
+          "options": {
+            "A": "Chỉ số Quản trị công nghệ",
+            "B": "Chỉ số Kết nối mạng",
+            "C": "Chỉ số An toàn và bảo mật",
+            "D": "Chỉ số Kết nối và tính toán"
+          },
+          "source": "Chương 3 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q15",
+          "number": 15,
+          "text": "Theo Quyết định 1970/QĐ-BTTTT năm 2021, những nhóm nào sau đây thuộc đối tượng áp dụng của Đề án xác định Bộ chỉ số chuyển đổi số doanh nghiệp (DBI)?",
+          "options": {
+            "A": "Hợp tác xã và cơ sở sản xuất kinh doanh",
+            "B": "Doanh nghiệp siêu nhỏ",
+            "C": "Doanh nghiệp vừa và nhỏ",
+            "D": "Cả 3 đáp án còn lại"
+          },
+          "source": "Chương 3 / Câu 15",
+          "answer": "D",
+          "explanation": "Đề án năm 2021 nêu các hợp tác xã, cơ sở sản xuất kinh doanh và doanh nghiệp thuộc nhiều quy mô, bao gồm siêu nhỏ, nhỏ và vừa."
+        },
+        {
+          "id": "cds-c3-q16",
+          "number": 16,
+          "text": "Mức điểm bao nhiêu là có thể đánh giá doanh nghiệp đang ở giai đoạn \"Bắt đầu\" trong quá trình chuyển đổi số?",
+          "options": {
+            "A": "Trên 20% đến 40% điểm tối đa từng trụ cột",
+            "B": "Nhỏ hơn 10% điểm tối đa từng trụ cột",
+            "C": "Từ 10% đến 20% điểm tối đa từng trụ cột",
+            "D": "Trên 40% đến 60% điểm tối đa từng trụ cột"
+          },
+          "source": "Chương 3 / Câu 16",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c3-q17",
+          "number": 17,
+          "text": "“Sử dụng công cụ và nền tảng nào để hỗ trợ chăm sóc khách hàng, các hệ thống có kết nội đồng bộ với nhau hay không,…” đây là trải nghiệm của khách hàng trong yếu tố nào?",
+          "options": {
+            "A": "Trải nghiệm của khách hàng về dịch vụ thanh toán.",
+            "B": "Trải nghiệm của khách hàng từ khâu mua hàng.",
+            "C": "Trải nghiệm của khách hàng về dịch vụ phân phối, vận chuyển.",
+            "D": "Trải nghiệm của khách hàng về việc chăm sóc khách hàng."
+          },
+          "source": "Chương 3 / Câu 17",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c3-q18",
+          "number": 18,
+          "text": "Đâu là nhân tố KHÔNG nằm trong yếu tố “Trụ cột chuyển đổi số”?",
+          "options": {
+            "A": "Tối ưu hóa hệ thống phân phối",
+            "B": "Truyền thông tiếp thị số",
+            "C": "Tối ưu hóa vận hành nội bộ",
+            "D": "Lớp nền tảng"
+          },
+          "source": "Chương 3 / Câu 18",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c3-q19",
+          "number": 19,
+          "text": "Đâu là chỉ số trong trụ cột “Chiến lược” đối với doanh nghiệp nhỏ và vừa?",
+          "options": {
+            "A": "Chỉ số Quản lý chiến lược",
+            "B": "Doanh nghiệp đã xây dựng chiến lược chuyển đổi số",
+            "C": "Chỉ số Quản lý hệ sinh thái",
+            "D": "Chỉ số Quản lý marketing và thương hiệu"
+          },
+          "source": "Chương 3 / Câu 19",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q20",
+          "number": 20,
+          "text": "Đâu là nhân tố KHÔNG nằm trong yếu tố “Dẫn dắt chuyển đổi số”?",
+          "options": {
+            "A": "Lãnh đạo số",
+            "B": "Tối ưu hóa hệ thống trong phân phối",
+            "C": "Tầm nhìn sứ mệnh",
+            "D": "Chiến lược phát triển"
+          },
+          "source": "Chương 3 / Câu 20",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q21",
+          "number": 21,
+          "text": "Đâu là nhân tố nằm trong yếu tố “Trụ cột chuyển đổi số”?",
+          "options": {
+            "A": "Tối ưu hóa hậu cần",
+            "B": "Chiến lược phát triển",
+            "C": "Hạ tầng dữ liệu",
+            "D": "Lãnh đạo số"
+          },
+          "source": "Chương 3 / Câu 21",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c3-q22",
+          "number": 22,
+          "text": "Bộ chì số DBI có bao nhiêu trụ cột?",
+          "options": {
+            "A": "5",
+            "B": "4",
+            "C": "6",
+            "D": "3"
+          },
+          "source": "Chương 3 / Câu 22",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c3-q23",
+          "number": 23,
+          "text": "Chuyển đổi số doanh nghiệp đạt mức độ tiệm cận hoàn thiện, doanh nghiệp thực sự trở thành doanh nghiệp số với hầu hết phương thức kinh doanh, mô hình kinh doanh chủ yếu dựa trên và được dẫn dắt bởi nền tảng số và dữ liệu số. Doanh nghiệp có khả năng dẫn dắt chuyển đổi số, tạo lập hệ sinh thái doanh nghiệp số vệ tinh. Doanh nghiệp đang ở mức độ nào của chuyển đổi số?",
+          "options": {
+            "A": "Dẫn dắt",
+            "B": "Khởi động",
+            "C": "Nâng cao",
+            "D": "Hình thành"
+          },
+          "source": "Chương 3 / Câu 23",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c3-q24",
+          "number": 24,
+          "text": "Chỉ số “bảo trợ tài chính” nằm trong trụ cột nào đối với những doanh nghiệp lớn?",
+          "options": {
+            "A": "Trụ cột dự liệu và tài sản thông tin",
+            "B": "Trụ cột chiến lược số",
+            "C": "Trụ cột hạ tầng và công nghệ số",
+            "D": "Trụ cột vận hành"
+          },
+          "source": "Chương 3 / Câu 24",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q25",
+          "number": 25,
+          "text": "Đâu KHÔNG phải là trụ cột trong bộ chỉ số DBI?",
+          "options": {
+            "A": "Trụ cột Trải nghiệm số cho khách hàng",
+            "B": "Trụ cột logistics",
+            "C": "Trụ cột Chiến lược số",
+            "D": "Trụ cột Hạ tầng và Công nghệ số"
+          },
+          "source": "Chương 3 / Câu 25",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q26",
+          "number": 26,
+          "text": "Yếu tố nào KHÔNG nằm trong khung đánh giá của chuyển đổi số?",
+          "options": {
+            "A": "Yếu tố dẫn dắt chuyển đối số",
+            "B": "Yếu tố chính sách, pháp luật",
+            "C": "Yếu tố trụ cột chuyển đổi số",
+            "D": "Yếu tố nền tảng hỗ trợ"
+          },
+          "source": "Chương 3 / Câu 26",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q27",
+          "number": 27,
+          "text": "Đâu KHÔNG phải là chỉ số trong trụ cột “Vận hành” đối với doanh nghiệp lớn?",
+          "options": {
+            "A": "Chỉ số Thiết kế và đổi mới dịch vụ",
+            "B": "Chỉ số Vận hành dịch vụ",
+            "C": "Chỉ số Nguồn nhân lực",
+            "D": "Chỉ số Triển khai/Chuyển đổi dịch vụ"
+          },
+          "source": "Chương 3 / Câu 27",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c3-q28",
+          "number": 28,
+          "text": "Chỉ số “Thiết kế và đổi mới dịch vụ” nằm trong trụ cột nào đối với doanh nghiệp lớn?",
+          "options": {
+            "A": "Vận hành",
+            "B": "Chiến lược",
+            "C": "Hạ tầng và công nghệ số",
+            "D": "Dữ liệu"
+          },
+          "source": "Chương 3 / Câu 28",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c3-q29",
+          "number": 29,
+          "text": "Trong giai đoạn chuyển đổi số mô hình kinh doanh, tại sao doanh nghiệp cần áp dụng công nghệ số vào nghiệp vụ kế toán tài chính?",
+          "options": {
+            "A": "Để đảm bảo năng suất và chất lượng trong công tác kế toán",
+            "B": "Để loại bỏ hoàn toàn sai sót trong kế toán",
+            "C": "Để loại bỏ hoàn toàn sự can thiệp của con người",
+            "D": "Để giảm thiểu số lượng nhân viên kế toán"
+          },
+          "source": "Chương 3 / Câu 29",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c3-q30",
+          "number": 30,
+          "text": "Chuyển đổi số của doanh nghiệp được nâng cao một bước. Nền tảng số, công nghệ số, dữ liệu số giúp tối ưu nhiều hoạt động sản xuất kinh doanh của doanh nghiệp và trải nghiệm khách hàng. Doanh nghiệp cơ bản trở thành doanh nghiệp số với một số mô thức kinh doanh chính dựa trên nền tảng số và dữ liệu số. Doanh nghiệp đang ở mức độ nào của chuyển đổi số?",
+          "options": {
+            "A": "Khởi động",
+            "B": "Dẫn dắt",
+            "C": "Nâng cao",
+            "D": "Hình thành"
+          },
+          "source": "Chương 3 / Câu 30",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c3-q31",
+          "number": 31,
+          "text": "Đối tượng nào không thể sử dụng bộ chỉ số DBI để đánh giá mức độ Chuyển đổi số của doanh nghiệp mình?",
+          "options": {
+            "A": "Các hợp tác xã kinh tế",
+            "B": "Các tập đoàn",
+            "C": "Các hộ kinh doanh",
+            "D": "Các cá nhân thực hiện giao dịch trên môi trường điện tử"
+          },
+          "source": "Chương 3 / Câu 31",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c3-q32",
+          "number": 32,
+          "text": "Đâu KHÔNG phải là chỉ số trong trụ cột “Chuyển đổi số văn hóa doanh nghiệp” đối với doanh nghiệp lớn?",
+          "options": {
+            "A": "Chỉ số Hỗ trợ nơi làm việc",
+            "B": "Chỉ số Giá trị Doanh nghiệp",
+            "C": "Cơ sở hạ tẩng R&D",
+            "D": "Chỉ số Quản lý tài năng"
+          },
+          "source": "Chương 3 / Câu 32",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c3-q33",
+          "number": 33,
+          "text": "“Doanh nghiệp đang tự vận chuyển hay sử dụng bên thứ ba, dịch vụ vận chuyển có ứng dụng công nghệ và tối ưu cho khách hàng không” đây là trải nghiệm của khách hàng trong yếu tố nào?",
+          "options": {
+            "A": "Trải nghiệm của khách hàng về dịch vụ phân phối, vận chuyển.",
+            "B": "Trải nghiệm của khách hàng từ khâu mua hàng.",
+            "C": "Trải nghiệm của khách hàng về việc chăm sóc khách hàng.",
+            "D": "Trải nghiệm của khách hàng về dịch vụ thanh toán."
+          },
+          "source": "Chương 3 / Câu 33",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c3-q34",
+          "number": 34,
+          "text": "“Chỉ số hạ tầng công nghệ thông tin” nằm trong trụ cột nào đối với các doanh nghiệp vừa và nhỏ?",
+          "options": {
+            "A": "Trụ cột Chiến lược số",
+            "B": "Trụ cột Hạ tầng và Công nghệ số",
+            "C": "Dữ liệu và tài sản thông tin",
+            "D": "Trụ cột vận hành"
+          },
+          "source": "Chương 3 / Câu 34",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c3-q35",
+          "number": 35,
+          "text": "Doanh nghiệp đã nhận thức được sự quan trọng của chuyển đổi số theo các trụ cột và bắt đầu có các hoạt động chuyển đổi số doanh nghiệp trong từng trụ cột của chuyển đổi số. Chuyển đổi số bắt đầu đem lại lợi ích trong hoạt động của doanh nghiệp cũng như trải nghiệm của khách hàng. Doanh nghiệp đang ở mức độ nào của chuyển đổi số?",
+          "options": {
+            "A": "Bắt đầu",
+            "B": "Dẫn dắt",
+            "C": "Khởi động",
+            "D": "Hình thành"
+          },
+          "source": "Chương 3 / Câu 35",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "chuong-4",
+      "title": "Chương 4",
+      "questions": [
+        {
+          "id": "cds-c4-q01",
+          "number": 1,
+          "text": "Một doanh nghiệp muốn áp dụng công nghệ số vào mô hình kinh doanh nhưng nhận thấy nhân viên chưa sẵn sàng về kỹ năng số. Họ nên làm gì?",
+          "options": {
+            "A": "Chỉ đào tạo nhân viên cấp cao và bỏ qua những nhân viên còn lại.",
+            "B": "Xây dựng chương trình đào tạo nội bộ để nâng cao năng lực kỹ thuật số cho nhân viên.",
+            "C": "Triển khai công nghệ ngay lập tức mà không cần quan tâm đến kỹ năng của nhân viên.",
+            "D": "Cắt giảm nhân sự cũ và chỉ tuyển dụng nhân sự có sẵn kỹ năng số."
+          },
+          "source": "Chương 4 / Câu 1",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c4-q02",
+          "number": 2,
+          "text": "“Kiến thức kỹ thuật số là khả năng điều hướng thế giới kỹ thuật số của bằng cách sử dụng kỹ năng đọc, viết, kỹ thuật và tư duy phản biện. Thể hiện bằng việc sử dụng công nghệ, như điện thoại thông minh, máy tính, máy đọc sách điện tử, […] để tìm, đánh giá và truyền đạt thông tin”. Định nghĩa này được đưa ra bởi:",
+          "options": {
+            "A": "Đại học Cornell",
+            "B": "UNESCO",
+            "C": "Microsoft",
+            "D": "World Bank"
+          },
+          "source": "Chương 4 / Câu 2",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c4-q03",
+          "number": 3,
+          "text": "[…] còn được hiểu là các cách thức tổ chức trong các lĩnh vực như chính trị, kinh tế, hành chính. Có chức năng quan trong là điều hành, định hướng sự phát triển của một tập thể dân cư nhằm đem lại sự ổn định và phát triển.",
+          "options": {
+            "A": "Thể chế chính trị",
+            "B": "Thể chế nhà nước",
+            "C": "Thể chế kinh tế",
+            "D": "Thể chế xã hội"
+          },
+          "source": "Chương 4 / Câu 3",
+          "answer": "A",
+          "explanation": "Trong cách diễn đạt của câu hỏi, thể chế chính trị bao gồm cách tổ chức và vận hành quyền lực để điều hành, định hướng sự phát triển của xã hội."
+        },
+        {
+          "id": "cds-c4-q04",
+          "number": 4,
+          "text": "Khung kỹ năng số của ISTE dành cho học sinh tập trung vào yếu tố nào?",
+          "options": {
+            "A": "Đào tạo học sinh trở thành chuyên gia quản trị hệ thống công nghệ thông tin.",
+            "B": "Phát triển tư duy phản biện, sáng tạo và hợp tác trong môi trường số.",
+            "C": "Chỉ tập trung vào việc sử dụng phần mềm văn phòng.",
+            "D": "Giúp học sinh trở thành những lập trình viên chuyên nghiệp."
+          },
+          "source": "Chương 4 / Câu 4",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c4-q05",
+          "number": 5,
+          "text": "Theo Microsoft, […] là khả năng điều hướng thế giới kỹ thuật số của bằng cách sử dụng kỹ năng đọc, viết, kỹ thuật và tư duy phản biện. Thể hiện bằng việc sử dụng công nghệ, như điện thoại thông minh, máy tính, máy đọc sách điện tử, để tìm, đánh giá và truyền đạt thông tin.",
+          "options": {
+            "A": "kiến thức kỹ thuật số",
+            "B": "kỹ năng công nghệ thông tin",
+            "C": "kỹ năng số",
+            "D": "kỹ năng số hóa"
+          },
+          "source": "Chương 4 / Câu 5",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c4-q06",
+          "number": 6,
+          "text": "Trường hợp nào là biểu hiện của kiến thức kỹ năng số?",
+          "options": {
+            "A": "Biết cách dùng và lựa chọn công cụ phù hợp trong Microsoft office trong từng trường hợp cụ thể để đạt được mục tiêu trong công việc",
+            "B": "Biết cách dùng Powerpoint để làm bản trình chiếu",
+            "C": "Biết cách dùng Word soạn văn bản",
+            "D": "Biết dùng Excel để lập danh sách lớp"
+          },
+          "source": "Chương 4 / Câu 6",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c4-q07",
+          "number": 7,
+          "text": "Theo Bộ Thông tin và Truyền thông (nay là Bộ Khoa học và Công nghệ), […] bao gồm hạ tầng viễn thông băng rộng, phủ sóng 5G, mỗi người một máy điện thoại thông minh, mỗi hộ gia đình một đường Internet cáp quang, nền tảng điện toán đám mây, nền tảng danh tính số và các nền tảng về phần mềm, mạng vạn vật, trí tuệ nhân tạo, chuỗi khối, an toàn, an ninh mạng để cung cấp như một dịch vụ.",
+          "options": {
+            "A": "hạ tầng truyền thông",
+            "B": "hạ tầng chuyển đổi số",
+            "C": "hạ tầng công nghệ thông tin",
+            "D": "hạ tầng số"
+          },
+          "source": "Chương 4 / Câu 7",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c4-q08",
+          "number": 8,
+          "text": "DigComp 2.1 là khung năng lực kỹ thuật số của tổ chức nào?",
+          "options": {
+            "A": "Tổ chức Giáo dục, Khoa học và Văn hóa Liên Hợp Quốc (UNESCO).",
+            "B": "Liên Hợp Quốc (UN)",
+            "C": "Ngân hàng Thế giới (World Bank)",
+            "D": "Liên minh châu Âu (EU)"
+          },
+          "source": "Chương 4 / Câu 8",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c4-q09",
+          "number": 9,
+          "text": "Microsoft định nghĩa kiến thức kỹ thuật số là gì?",
+          "options": {
+            "A": "Khả năng điều hướng thế giới kỹ thuật số bằng cách sử dụng kỹ năng đọc, viết, kỹ thuật và tư duy phản biện.",
+            "B": "Việc áp dụng công nghệ AI trong kinh doanh.Đại học Cornell.",
+            "C": "Khả năng sử dụng phần mềm văn phòng như Microsoft Word và Excel.",
+            "D": "Kỹ năng sử dụng các phương tiện truyền thông xã hội như Facebook, Instagram."
+          },
+          "source": "Chương 4 / Câu 9",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c4-q10",
+          "number": 10,
+          "text": "Theo Quyết định 146/QĐ-TTg ngày 28/01/2022, phổ cập kỹ năng số giúp người dân đạt được điều gì?",
+          "options": {
+            "A": "Giúp loại bỏ hoàn toàn nhu cầu đào tạo lại lao động.",
+            "B": "Hạn chế sự tham gia của người dân vào chuyển đổi số.",
+            "C": "Tăng khả năng tiếp cận các dịch vụ số một cách bình đẳng.",
+            "D": "Chỉ áp dụng cho nhân viên làm việc trong ngành công nghệ thông tin."
+          },
+          "source": "Chương 4 / Câu 10",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c4-q11",
+          "number": 11,
+          "text": "Chính sách về hạ tầng số bao gồm:",
+          "options": {
+            "A": "Các chính sách về phía người dùng",
+            "B": "Cả 3 đáp án còn lại",
+            "C": "Các chính sách về phía nhà cung cấp hạ tầng",
+            "D": "Các chính sách ngang hàng tác động đến cả bên cung và cầu"
+          },
+          "source": "Chương 4 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c4-q12",
+          "number": 12,
+          "text": "Một quốc gia muốn phát triển nguồn nhân lực chất lượng cao trong chuyển đổi số, cần ưu tiên biện pháp nào?",
+          "options": {
+            "A": "Hạn chế tuyển dụng lao động từ ngành công nghệ thông tin.",
+            "B": "Tăng cường giám sát hoạt động của các doanh nghiệp công nghệ.",
+            "C": "Đẩy mạnh giáo dục STEM, đào tạo kỹ năng số và hợp tác quốc tế về khoa học công nghệ.",
+            "D": "Giới hạn việc sử dụng các công cụ số trong giáo dục."
+          },
+          "source": "Chương 4 / Câu 12",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c4-q13",
+          "number": 13,
+          "text": "Singapore đã áp dụng chính sách nào để hỗ trợ đào tạo kỹ năng số?",
+          "options": {
+            "A": "Yêu cầu tất cả công dân phải học lập trình trước khi tốt nghiệp trung học.",
+            "B": "Trợ cấp 70% chi phí giáo dục thường xuyên cho các nhà phát triển phần mềm.",
+            "C": "Cấm nhập khẩu lao động nước ngoài có kỹ năng số cao.",
+            "D": "Cung cấp miễn phí toàn bộ chương trình đào tạo công nghệ thông tin cho tất cả doanh nghiệp"
+          },
+          "source": "Chương 4 / Câu 13",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c4-q14",
+          "number": 14,
+          "text": "Chính sách hạ tầng số về phía bên cung là:",
+          "options": {
+            "A": "Không có đáp án nào chính xác",
+            "B": "Các chính sách về phía nhà cung cấp hạ tầng",
+            "C": "Các chính sách về phía công ty công nghệ thông tin",
+            "D": "Các chính sách về phía người dùng"
+          },
+          "source": "Chương 4 / Câu 14",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c4-q15",
+          "number": 15,
+          "text": "Theo Quyết định 146/QĐ-TTg ngày 28/01/2022, nâng cao nhận thức về kỹ năng số có vai trò gì trong quá trình chuyển đổi số?",
+          "options": {
+            "A": "Không ảnh hưởng đến sự phát triển của nền kinh tế số.",
+            "B": "Chỉ quan trọng đối với các doanh nghiệp công nghệ thông tin.",
+            "C": "Là điều kiện tiên quyết để thực hiện chuyển đổi số hiệu quả.",
+            "D": "Là yếu tố hỗ trợ nhưng không quyết định thành công của chuyển đổi số."
+          },
+          "source": "Chương 4 / Câu 15",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c4-q16",
+          "number": 16,
+          "text": "Theo […], niềm tin là một đánh giá về việc liệu các tổ chức hoặc cơ quan chính trị có thực hiện trách nhiệm của họ theo kỳ vọng của công chúng hay không?",
+          "options": {
+            "A": "Liên minh Châu Âu (EU).",
+            "B": "Tolbert và Mossberger (2006)",
+            "C": "Bộ Bộ Thông tin và Truyền thông (nay là Bộ Khoa học và Công nghệ)",
+            "D": "Moorman, Deshpande và Zaltman (2013)"
+          },
+          "source": "Chương 4 / Câu 16",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c4-q17",
+          "number": 17,
+          "text": "“Kỹ năng số đại diện cho một chuỗi liên tục từ các kỹ năng cơ bản đến trung cấp, nâng cao và chuyên môn hóa cao. Kỹ năng số cũng có thể được phân biệt theo nhu cầu chức năng: dành cho công dân, cho một loạt các ngành nghề sử dụng công nghệ kỹ thuật số và cho các ngành công nghệ thông tin – truyền thông.”. Đây là định nghĩa được đưa ra bởi?",
+          "options": {
+            "A": "World Bank",
+            "B": "Liên minh Châu Âu (EU)",
+            "C": "Microsoft",
+            "D": "Đại học Cornell"
+          },
+          "source": "Chương 4 / Câu 17",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c4-q18",
+          "number": 18,
+          "text": "Vì sao phát triển nguồn nhân lực được coi là yếu tố then chốt trong chuyển đổi số?",
+          "options": {
+            "A": "Vì lao động phổ thông không cần đến kỹ năng số để làm việc trong môi trường số hóa.",
+            "B": "Vì chỉ có lao động trong ngành công nghệ thông tin mới có thể tham gia vào chuyển đổi số.",
+            "C": "Vì nguồn nhân lực có tay nghề cao giúp duy trì và vận hành hệ thống công nghệ thông tin, thúc đẩy đổi mới sáng tạo.",
+            "D": "Vì phát triển nguồn nhân lực giúp giảm nhu cầu ứng dụng công nghệ."
+          },
+          "source": "Chương 4 / Câu 18",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c4-q19",
+          "number": 19,
+          "text": "Tổ chức nào đưa ra chuẩn giảng dạy cho học sinh từ lớp 4-12 dựa trên vai trò của người học trong nắm bắt kiến thức kỹ thuật số, bao gồm các mức: người học được trao quyền, công dân kỹ thuật số, kiến tạo tri thức, nhà thiết kế sáng tạo, nhà tư tưởng tính toán, người giao tiếp sáng tạo, cộng tác viên toàn cầu?",
+          "options": {
+            "A": "Liên minh Châu Âu (EU).",
+            "B": "Bộ Giáo dục Vương quốc Anh",
+            "C": "Microsoft",
+            "D": "Hiệp hội quốc tế về công nghệ trong giáo dục (ISTE)"
+          },
+          "source": "Chương 4 / Câu 19",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c4-q20",
+          "number": 20,
+          "text": "Kỹ năng số tập trung vào trả lời câu hỏi: Cái gì? và Như thế nào? Trong khi đó, kiến thức kỹ thuật số sẽ tập trung vào trả lời câu hỏi liên quan đến […]?",
+          "options": {
+            "A": "Lý do tại sao? Khi nào? Ai? Cho ai?",
+            "B": "Lý do tại sao? Khi nào? Ai?",
+            "C": "Ở đâu? Cái gì? Cho ai?",
+            "D": "Khi nào? Ai? Cho ai?"
+          },
+          "source": "Chương 4 / Câu 20",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c4-q21",
+          "number": 21,
+          "text": "Đâu KHÔNG phải là văn bản thể hiện nhu cầu bồi dưỡng kỹ năng số tại Việt Nam?",
+          "options": {
+            "A": "Thông tư số 03/2014/TT-BTTTT của Bộ Thông tin và Truyền thông: Quy định Chuẩn kỹ năng sử dụng công nghệ thông tin",
+            "B": "Nghị quyết 23-NQ/TW ngày 22/3/2018 của Bộ Chính trị về định hướng xây dựng chính sách phát triển công nghiệp quốc gia đến năm 2030, tầm nhìn đến năm 2045",
+            "C": "Nghị quyết số 26/NQ-CP ngày 15/4/2015 của Chính phủ ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết 36-NQ/TW ngày 01/07/2014 của Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam về đẩy mạnh ứng dụng, phát triển công nghệ thông tin đáp ứng yêu cầu phát triển bền vững và hội nhập quốc tế",
+            "D": "Nghị quyết 52-NQ/TW ngày 27/9/2019 của Bộ Chính trị về một số chủ trương, chính sách chủ động tham gia cuộc Cách mạng công nghiệp lần thứ tư (CMCN 4.0)"
+          },
+          "source": "Chương 4 / Câu 21",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c4-q22",
+          "number": 22,
+          "text": "Sự khác biệt chính giữa khung DigComp 2.1 và khung kỹ năng số của Bộ Giáo dục Vương quốc Anh là gì?",
+          "options": {
+            "A": "DigComp 2.1 nhấn mạnh vào kỹ năng sáng tạo nội dung, còn khung của Anh chỉ tập trung vào giao tiếp trực tuyến.",
+            "B": "Không có sự khác biệt đáng kể giữa hai khung tiêu chuẩn này.",
+            "C": "DigComp 2.1 chỉ áp dụng cho học sinh, còn khung kỹ năng số của Anh áp dụng cho tất cả mọi đối tượng.",
+            "D": "DigComp 2.1 tập trung vào năng lực kỹ thuật số cho toàn bộ công dân EU, trong khi khung của Anh tập trung vào việc nâng cao kỹ năng số cho người trưởng thành."
+          },
+          "source": "Chương 4 / Câu 22",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c4-q23",
+          "number": 23,
+          "text": "Trường hợp nào là biểu hiện của kiến thức kỹ năng số?",
+          "options": {
+            "A": "Biết sử dụng TweetDeck",
+            "B": "Biết cách dùng, mục đích dùng, khi nào nên dùng và nhận thức được rủi ro khi dùng Twitter (nay là mạng X)",
+            "C": "Biết chuyển tiếp tin nhắn trên Twitter",
+            "D": "Biết sử dụng chức năng tweet của Twitter (nay là mạng X)"
+          },
+          "source": "Chương 4 / Câu 23",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c4-q24",
+          "number": 24,
+          "text": "“Kỹ năng số là khả năng tìm kiếm, đánh giá, sử dụng, chia sẻ và tạo nội dung bằng công nghệ thông tin và Internet”. Đây là định nghĩa được đưa ra bởi:",
+          "options": {
+            "A": "Liên minh Châu Âu (EU)",
+            "B": "Đại học Cornell",
+            "C": "World Bank",
+            "D": "Microsoft"
+          },
+          "source": "Chương 4 / Câu 24",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c4-q25",
+          "number": 25,
+          "text": "Một doanh nghiệp startup trong lĩnh vực công nghệ tài chính (Fintech) muốn triển khai một sản phẩm mới nhưng gặp khó khăn do chưa có khung pháp lý phù hợp. Giải pháp nào có thể giúp doanh nghiệp này?",
+          "options": {
+            "A": "Chuyển sang phát triển lĩnh vực khác để tránh các rủi ro pháp lý.",
+            "B": "Vận hành sản phẩm mà không cần quan tâm đến khung pháp lý.",
+            "C": "Đề xuất tham gia cơ chế thử nghiệm có kiểm soát (Sandbox) để kiểm tra tính khả thi của mô hình kinh doanh.",
+            "D": "Chờ đến khi chính phủ ban hành luật mới rồi mới triển khai sản phẩm."
+          },
+          "source": "Chương 4 / Câu 25",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c4-q26",
+          "number": 26,
+          "text": "Điểm khác biệt chính giữa \"kỹ năng số\" và \"kiến thức kỹ thuật số\" là gì?",
+          "options": {
+            "A": "Kỹ năng số liên quan đến việc sử dụng công nghệ số, còn kiến thức kỹ thuật số liên quan đến sự hiểu biết và khả năng đánh giá thông tin kỹ thuật số.",
+            "B": "Kỹ năng số tập trung vào lập trình phần mềm, còn kiến thức kỹ thuật số chỉ liên quan đến Internet.",
+            "C": "Không có sự khác biệt giữa hai khái niệm này.",
+            "D": "Kỹ năng số là kỹ năng dành riêng cho chuyên gia công nghệ thông tin, còn kiến thức kỹ thuật số dành cho người dùng phổ thông."
+          },
+          "source": "Chương 4 / Câu 26",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c4-q27",
+          "number": 27,
+          "text": "Nhận định nào sau đây chính xác?",
+          "options": {
+            "A": "Cả 3 đáp án còn lại",
+            "B": "Những cam kết về an ninh mạng giúp nâng cao niềm tin chuyển đổi số",
+            "C": "Xây dựng hành lang pháp lý đầy đủ về chuyển đổi số góp phần nâng cao niềm tin chuyển đổi số",
+            "D": "Nâng cao nhận thức về chuyển đổi số sẽ góp phần nâng cao niềm tin chuyển đổi số"
+          },
+          "source": "Chương 4 / Câu 27",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c4-q28",
+          "number": 28,
+          "text": "Theo Đại học Cornell, […] là khả năng tìm kiếm, đánh giá, sử dụng, chia sẻ và tạo nội dung bằng công nghệ thông tin và Internet.",
+          "options": {
+            "A": "kỹ năng số",
+            "B": "kỹ năng số hóa",
+            "C": "kiến thức kỹ thuật số",
+            "D": "kỹ năng công nghệ thông tin"
+          },
+          "source": "Chương 4 / Câu 28",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c4-q29",
+          "number": 29,
+          "text": "”Kiến thức kỹ thuật số là khả năng tiếp cận, quản lý, hiểu, tích hợp, giao tiếp, đánh giá và tạo ra thông tin một cách an toàn và phù hợp thông qua các công nghệ kỹ thuật số để phục vụ cho thị trường lao động phổ thông, các công việc cao cấp và khởi nghiệp kinh doanh. Nó bao gồm các năng lực được gọi chung là trình độ tin học, hiểu biết về công nghệ thông tin – truyền thông, hiểu biết về thông tin và hiểu biết về phương tiện truyền thông”. Đây là định nghĩa được đưa ra bởi:",
+          "options": {
+            "A": "World Bank",
+            "B": "Liên minh Châu Âu (EU)",
+            "C": "Đại học Cornell",
+            "D": "UNESCO"
+          },
+          "source": "Chương 4 / Câu 29",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c4-q30",
+          "number": 30,
+          "text": "Theo Bộ Giáo dục Vương quốc Anh, các kỹ năng số thiết yếu bao gồm bao nhiêu nhóm kỹ năng chính?",
+          "options": {
+            "A": "4 nhóm",
+            "B": "6 nhóm",
+            "C": "5 nhóm",
+            "D": "3 nhóm"
+          },
+          "source": "Chương 4 / Câu 30",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c4-q31",
+          "number": 31,
+          "text": "Theo quan điểm của Đảng và Nhà nước, thể chế và công nghệ là động lực của chuyển đổi số và cần đi trước một bước nếu có thể, cần chấp nhận và thử nghiệm cái mới một cách có kiểm soát. Vì vậy, chính sách nhằm kiến tạo, hoàn thiện thể chế tập trung vào nhóm giải pháp:",
+          "options": {
+            "A": "“Xây dựng khung pháp lý thử nghiệm có kiểm soát cho hoạt động phát triển”",
+            "B": "“Rà soát bổ sung, sửa đổi hệ thống văn bản pháp luật hiện hành”",
+            "C": "“Rà soát bổ sung, sửa đổi hệ thống văn bản pháp luật hiện hành” và “Xây dựng khung pháp lý thử nghiệm có kiểm soát cho hoạt động phát triển”",
+            "D": "“Xây dựng bộ máy chính phủ số” và “Rà soát bổ sung, sửa đổi hệ thống văn bản pháp luật hiện hành”"
+          },
+          "source": "Chương 4 / Câu 31",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c4-q32",
+          "number": 32,
+          "text": "Theo Chỉ thị 16/CT-TTg năm 2017, nội dung nào được nhấn mạnh trong việc nâng cao năng lực tiếp cận cuộc Cách mạng công nghiệp 4.0?",
+          "options": {
+            "A": "Hạn chế sự tham gia của doanh nghiệp tư nhân trong chuyển đổi số.",
+            "B": "Tập trung phát triển công nghiệp nặng.",
+            "C": "Cấm hoàn toàn việc sử dụng dữ liệu cá nhân.",
+            "D": "Đẩy mạnh đào tạo về STEM, ngoại ngữ và tin học."
+          },
+          "source": "Chương 4 / Câu 32",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c4-q33",
+          "number": 33,
+          "text": "Theo quan điểm của Việt Nam, thể chế nhà nước pháp quyền xã hội chủ nghĩa được áp dụng nhằm mục đích gì?",
+          "options": {
+            "A": "Thúc đẩy doanh nghiệp tư nhân kiểm soát các hoạt động chuyển đổi số",
+            "B": "Hạn chế sự phát triển của công nghệ số trong quản lý hành chính",
+            "C": "Quản lý và điều chỉnh xã hội thông qua các quy định pháp luật",
+            "D": "Xây dựng một hệ thống kinh tế tư nhân mạnh mẽ"
+          },
+          "source": "Chương 4 / Câu 33",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c4-q34",
+          "number": 34,
+          "text": "Đối tượng nào cần được phổ cập, nâng cao nhận thức về kỹ năng số trong quá trình chuyển đổi số của một quốc gia?",
+          "options": {
+            "A": "Người lao động",
+            "B": "Công chức viên chức nhà nước",
+            "C": "Cả 3 đáp án còn lại",
+            "D": "Lãnh đạo các tổ chức"
+          },
+          "source": "Chương 4 / Câu 34",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c4-q35",
+          "number": 35,
+          "text": "Thế chế là những quy định, luật lệ của một […] buộc mọi người phải tuân theo?",
+          "options": {
+            "A": "dân tộc",
+            "B": "chế độ xã hội",
+            "C": "vùng đất",
+            "D": "quốc gia"
+          },
+          "source": "Chương 4 / Câu 35",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "chuong-5",
+      "title": "Chương 5",
+      "questions": [
+        {
+          "id": "cds-c5-q01",
+          "number": 1,
+          "text": "Trong Điện toán đám mây, Dịch vụ Hạ tầng (IaaS) và Dịch vụ Nền tảng (PaaS) khác nhau ở điểm nào?",
+          "options": {
+            "A": "IaaS cung cấp hạ tầng máy chủ, còn PaaS cung cấp nền tảng phát triển phần mềm.",
+            "B": "IaaS cung cấp phần mềm, còn PaaS cung cấp phần cứng.",
+            "C": "IaaS cung cấp phần cứng, còn PaaS cung cấp phần mềm.",
+            "D": "IaaS và PaaS không có sự khác biệt."
+          },
+          "source": "Chương 5 / Câu 1",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q02",
+          "number": 2,
+          "text": "Các mô hình dịch vụ nào sau đây được sử dụng trong điện toán đám mây?",
+          "options": {
+            "A": "Cả 3 đáp án còn lại",
+            "B": "IaaS (Infrastructure as a Service)",
+            "C": "PaaS (Platform as a Service)",
+            "D": "SaaS (Software as a Service)"
+          },
+          "source": "Chương 5 / Câu 2",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q03",
+          "number": 3,
+          "text": "Tại sao Dữ liệu lớn (Big Data) lại cần các công nghệ đặc biệt để xử lý?",
+          "options": {
+            "A": "Vì dữ liệu lớn chỉ liên quan đến số lượng dữ liệu.",
+            "B": "Vì dữ liệu lớn có thể rất nhỏ và dữ liệu to nhưng không lớn.",
+            "C": "Vì dữ liệu lớn thường vượt quá khả năng xử lý của các kỹ thuật IT truyền thống.",
+            "D": "Vì dữ liệu lớn cần nhiều thời gian để thu thập."
+          },
+          "source": "Chương 5 / Câu 3",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c5-q04",
+          "number": 4,
+          "text": "5G là gì?",
+          "options": {
+            "A": "Một loại điện thoại di động mới",
+            "B": "Một công ty công nghệ lớn",
+            "C": "Một loại thẻ nhớ mở rộng",
+            "D": "Một tiêu chuẩn kết nối mạng không dây thế hệ mới"
+          },
+          "source": "Chương 5 / Câu 4",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c5-q05",
+          "number": 5,
+          "text": "Thiết bị nào dưới đây KHÔNG phải là một ví dụ về ứng dụng của Internet vạn vật?",
+          "options": {
+            "A": "Lò vi sóng cơ thông thường, không có kết nối mạng.",
+            "B": "Camera an ninh có khả năng phát hiện chuyển động và gửi thông báo qua điện thoại.",
+            "C": "Máy điều hòa có thể điều khiển từ xa qua ứng dụng điện thoại.",
+            "D": "Đồng hồ thông minh đo nhịp tim."
+          },
+          "source": "Chương 5 / Câu 5",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q06",
+          "number": 6,
+          "text": "Đâu là một ví dụ về \"Thị giác máy tính\" (Computer Vision) trong AI?",
+          "options": {
+            "A": "Phân loại email vào thư mục phù hợp",
+            "B": "Phát hiện đối tượng trong hình ảnh",
+            "C": "Tạo bài hát tự động",
+            "D": "Nhận dạng giọng nói"
+          },
+          "source": "Chương 5 / Câu 6",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c5-q07",
+          "number": 7,
+          "text": "AI là viết tắt của cụm từ gì?",
+          "options": {
+            "A": "Artificial Intelligence",
+            "B": "Artificial Illusion",
+            "C": "Artificial Information",
+            "D": "Artificial Integration"
+          },
+          "source": "Chương 5 / Câu 7",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q08",
+          "number": 8,
+          "text": "Công nghệ nào được sử dụng phổ biến trong IoT để truyền dữ liệu?",
+          "options": {
+            "A": "Wi-Fi",
+            "B": "NFC (Near Field Communication)",
+            "C": "Bluetooth",
+            "D": "Cả 3 đáp án còn lại"
+          },
+          "source": "Chương 5 / Câu 8",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c5-q09",
+          "number": 9,
+          "text": "Một trong những thách thức lớn nhất khi triển khai IoT trên diện rộng là gì?",
+          "options": {
+            "A": "Các vấn đề về bảo mật và quyền riêng tư do lượng lớn dữ liệu cá nhân được thu thập.",
+            "B": "IoT chỉ có thể áp dụng trong các công ty công nghệ lớn, không thể triển khai cho cá nhân.",
+            "C": "Dữ liệu từ các thiết bị IoT không có giá trị trong thực tế.",
+            "D": "Hệ thống IoT không thể hoạt động nếu không có kết nối mạng."
+          },
+          "source": "Chương 5 / Câu 9",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q10",
+          "number": 10,
+          "text": "Tốc độ truyền dữ liệu của mạng 5G có khác gì so với 4G?",
+          "options": {
+            "A": "Tốc độ truyền dữ liệu của 5G chậm hơn 4G",
+            "B": "Tốc độ truyền dữ liệu của 5G giống với 4G",
+            "C": "Tốc độ truyền dữ liệu của 5G nhanh hơn 4G",
+            "D": "Không có mạng 5G"
+          },
+          "source": "Chương 5 / Câu 10",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c5-q11",
+          "number": 11,
+          "text": "Đâu là một vấn đề bảo mật tiềm năng liên quan đến IoT?",
+          "options": {
+            "A": "Rò rỉ dữ liệu cá nhân",
+            "B": "Cả 3 đáp án còn lại",
+            "C": "Sự can thiệp không được ủy quyền vào hoạt động của thiết bị IoT",
+            "D": "Tấn công mạng từ xa vào thiết bị IoT"
+          },
+          "source": "Chương 5 / Câu 11",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c5-q12",
+          "number": 12,
+          "text": "Dịch vụ Phần mềm (SaaS) trong Điện toán đám mây là gì?",
+          "options": {
+            "A": "Là dịch vụ cung cấp nền tảng phát triển phần mềm cho các nhà phát triển",
+            "B": "Là dịch vụ cung cấp phần cứng cho người dùng",
+            "C": "Là dịch vụ cung cấp phần mềm qua Internet mà người dùng không cần cài đặt trên máy tính của mình",
+            "D": "Là dịch vụ cung cấp dữ liệu lớn cho người dùng"
+          },
+          "source": "Chương 5 / Câu 12",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c5-q13",
+          "number": 13,
+          "text": "Đâu KHÔNG phải một ứng dụng Dịch vụ phần mềm (SaaS)?",
+          "options": {
+            "A": "WhatsApp",
+            "B": "Outlook",
+            "C": "Gmail",
+            "D": "Google Drive"
+          },
+          "source": "Chương 5 / Câu 13",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q14",
+          "number": 14,
+          "text": "Dữ liệu lớn (big data) có 3 đặc tính chính là gì?",
+          "options": {
+            "A": "Số lượng dữ liệu lớn, sự phức tạp của liệu lớn, đa dạng dữ liệu lớn",
+            "B": "Tính toàn vẹn dữ liệu lớn, độ phức tạp dữ liệu lớn, tốc độ sinh dữ liệu lớn",
+            "C": "Tính toàn vẹn dữ liệu lớn, đa dạng dữ liệu lớn, khả năng xử lý dữ liệu lớn",
+            "D": "Số lượng dữ liệu lớn, dung lượng dữ liệu lớn, đa dạng dữ liệu lớn"
+          },
+          "source": "Chương 5 / Câu 14",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q15",
+          "number": 15,
+          "text": "Vì sao mạng 5G có thể hỗ trợ tốt hơn cho các ứng dụng IoT so với 4G?",
+          "options": {
+            "A": "5G chỉ dùng cho điện thoại thông minh, không liên quan đến IoT.",
+            "B": "5G có độ trễ thấp, hỗ trợ nhiều thiết bị kết nối đồng thời mà vẫn đảm bảo tốc độ.",
+            "C": "5G sử dụng băng tần thấp hơn nên có thể kết nối xa hơn.",
+            "D": "5G giúp thiết bị IoT hoạt động mà không cần năng lượng."
+          },
+          "source": "Chương 5 / Câu 15",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c5-q16",
+          "number": 16,
+          "text": "Quá trình xây dựng và phát triển trí tuệ nhân tạo KHÔNG bao gồm bước nào?",
+          "options": {
+            "A": "Tự sửa lỗi",
+            "B": "Nói chuyện",
+            "C": "Học tập",
+            "D": "Lập luận"
+          },
+          "source": "Chương 5 / Câu 16",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c5-q17",
+          "number": 17,
+          "text": "Đâu là một ví dụ về ứng dụng của IoT?",
+          "options": {
+            "A": "Giám sát độ ẩm và nhiệt độ trong nhà kính",
+            "B": "Kiểm soát giao thông đô thị",
+            "C": "Cả 3 đáp án còn lại",
+            "D": "Điều khiển từ xa các thiết bị gia dụng trong nhà"
+          },
+          "source": "Chương 5 / Câu 17",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c5-q18",
+          "number": 18,
+          "text": "Một số ứng dụng của IoT trong lĩnh vực nông nghiệp là gì?",
+          "options": {
+            "A": "Quản lý quyền kỹ thuật số hiệu quả hơn.",
+            "B": "Xây dựng một tài khoản thanh toán liên ngân hàng hiệu quả hơn.",
+            "C": "Tự động hóa các công việc thủ công của con người.",
+            "D": "Cảm biến thời tiết, cảm biến đo độ ẩm của đất cung cấp thông tin cho hệ thống tưới tiêu tự động."
+          },
+          "source": "Chương 5 / Câu 18",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c5-q19",
+          "number": 19,
+          "text": "IoT là viết tắt của cụm từ gì?",
+          "options": {
+            "A": "Internet of Things",
+            "B": "Internet of Technology",
+            "C": "Internet of Trends",
+            "D": "Internet of Telecommunications"
+          },
+          "source": "Chương 5 / Câu 19",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q20",
+          "number": 20,
+          "text": "Công cụ nào dưới đây KHÔNG phải một chatbot AI?",
+          "options": {
+            "A": "Gemini",
+            "B": "ChatGPT",
+            "C": "DeepSeek",
+            "D": "FAQ"
+          },
+          "source": "Chương 5 / Câu 20",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c5-q21",
+          "number": 21,
+          "text": "Trong lĩnh vực AI, \"Máy học\" (Machine Learning) là gì?",
+          "options": {
+            "A": "Là một loại máy tính có kích thước nhỏ",
+            "B": "Là một loại công nghệ nhận diện khuôn mặt",
+            "C": "Là một loại thuật toán dùng để mã hóa thông tin",
+            "D": "Là một cách để máy tính học hỏi và cải thiện hiệu suất theo thời gian"
+          },
+          "source": "Chương 5 / Câu 21",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c5-q22",
+          "number": 22,
+          "text": "Đặc điểm nổi bật của chuỗi khối là gì?",
+          "options": {
+            "A": "Phi tập trung",
+            "B": "Bảo mật cao",
+            "C": "Công khai và minh bạch",
+            "D": "Cả 3 đáp án còn lại"
+          },
+          "source": "Chương 5 / Câu 22",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c5-q23",
+          "number": 23,
+          "text": "Đâu là một ứng dụng tiềm năng của chuỗi khối?",
+          "options": {
+            "A": "Cả 3 đáp án còn lại",
+            "B": "Quản lý dữ liệu y tế",
+            "C": "Thanh toán và chuyển tiền trực tuyến",
+            "D": "Theo dõi nguồn gốc của sản phẩm"
+          },
+          "source": "Chương 5 / Câu 23",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q24",
+          "number": 24,
+          "text": "Quá trình xác nhận giao dịch trong chuỗi khối thường được thực hiện bởi ai?",
+          "options": {
+            "A": "Người dùng cuối (người tham gia giao dịch)",
+            "B": "Nhà đào (người đang khai thác)",
+            "C": "Cả 3 đáp án còn lại",
+            "D": "Nhà đầu tư (người giàu có)"
+          },
+          "source": "Chương 5 / Câu 24",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q25",
+          "number": 25,
+          "text": "Tại sao Blockchain được coi là một công nghệ an toàn và đáng tin cậy?",
+          "options": {
+            "A": "Vì nó có thể lưu trữ lượng dữ liệu lớn.",
+            "B": "Vì nó sử dụng cơ sở dữ liệu phân cấp và mã hóa dữ liệu.",
+            "C": "Vì nó có tốc độ truyền dữ liệu nhanh hơn.",
+            "D": "Vì nó sử dụng mạng 5G để truyền dữ liệu."
+          },
+          "source": "Chương 5 / Câu 25",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c5-q26",
+          "number": 26,
+          "text": "Một trong những ứng dụng của AI trong lĩnh vực tài chính (fintech) là gì?",
+          "options": {
+            "A": "Đàm phán và thỏa thuận hợp đồng tài chính phức tạp",
+            "B": "Hỗ trợ khách hàng tự động thông qua chatbot",
+            "C": "Quản lý kho hàng",
+            "D": "Xử lý hồ sơ vay vốn doanh nghiệp lớn"
+          },
+          "source": "Chương 5 / Câu 26",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c5-q27",
+          "number": 27,
+          "text": "Đâu là đặc điểm quan trọng của Dữ liệu lớn?",
+          "options": {
+            "A": "Luôn được lưu trữ trong một máy chủ duy nhất.",
+            "B": "Chỉ có dung lượng lớn mà không quan tâm đến tốc độ xử lý.",
+            "C": "Bao gồm nhiều loại dữ liệu khác nhau, từ có cấu trúc đến phi cấu trúc.",
+            "D": "Chỉ có thể sử dụng trong lĩnh vực tài chính và ngân hàng."
+          },
+          "source": "Chương 5 / Câu 27",
+          "answer": "C"
+        },
+        {
+          "id": "cds-c5-q28",
+          "number": 28,
+          "text": "Ai có quyền thay đổi thông tin trong một khối (block) sau khi đã ghi vào Blockchain?",
+          "options": {
+            "A": "Bất kỳ ai có quyền truy cập vào mạng Blockchain.",
+            "B": "Không ai có thể thay đổi dữ liệu sau khi nó đã được ghi vào Blockchain.",
+            "C": "Người tạo ra Blockchain có thể chỉnh sửa dữ liệu theo ý muốn.",
+            "D": "Chính phủ có thể thay đổi dữ liệu trên Blockchain nếu cần thiết."
+          },
+          "source": "Chương 5 / Câu 28",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c5-q29",
+          "number": 29,
+          "text": "Đâu là một ứng dụng của AI?",
+          "options": {
+            "A": "Tính toán các phương trình hóa học",
+            "B": "Cả 3 đáp án còn lại",
+            "C": "Gửi và nhận email",
+            "D": "Xử lý dữ liệu nhân khẩu học"
+          },
+          "source": "Chương 5 / Câu 29",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c5-q30",
+          "number": 30,
+          "text": "Điện toán đám mây là gì?",
+          "options": {
+            "A": "Một công nghệ ghi hình đám mây",
+            "B": "Một dạng máy tính có hình dáng giống đám mây",
+            "C": "Một loại lưu trữ đám mây cho dữ liệu",
+            "D": "Một mô hình cung cấp dịch vụ máy tính từ xa qua Internet"
+          },
+          "source": "Chương 5 / Câu 30",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c5-q31",
+          "number": 31,
+          "text": "IoT đề cập đến việc kết nối gì với Internet?",
+          "options": {
+            "A": "Công nghệ di động và Internet",
+            "B": "Thiết bị và đối tượng thường ngày",
+            "C": "Cả 3 đáp án còn lại",
+            "D": "Máy tính và máy chủ"
+          },
+          "source": "Chương 5 / Câu 31",
+          "answer": "B"
+        },
+        {
+          "id": "cds-c5-q32",
+          "number": 32,
+          "text": "Chuỗi khối (blockchain) là gì?",
+          "options": {
+            "A": "Một dạng tiền điện tử",
+            "B": "Một hệ thống lưu trữ dữ liệu phân cấp",
+            "C": "Một công nghệ giao dịch mã nguồn mở",
+            "D": "Một chuỗi liên kết các khối dữ liệu"
+          },
+          "source": "Chương 5 / Câu 32",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c5-q33",
+          "number": 33,
+          "text": "Lợi ích chính của điện toán đám mây là gì?",
+          "options": {
+            "A": "Cả 3 đáp án còn lại",
+            "B": "Tiết kiệm chi phí về phần cứng và phần mềm",
+            "C": "Dễ dàng truy cập từ bất kỳ đâu và bất kỳ thiết bị nào",
+            "D": "Tăng tính linh hoạt và mở rộng của hệ thống"
+          },
+          "source": "Chương 5 / Câu 33",
+          "answer": "A"
+        },
+        {
+          "id": "cds-c5-q34",
+          "number": 34,
+          "text": "Khái niệm về Trí tuệ nhân tạo (AI) là gì?",
+          "options": {
+            "A": "Là công nghệ giúp máy móc luôn luôn đưa ra quyết định chính xác.",
+            "B": "Là công nghệ giúp máy móc tự động hóa các công việc thủ công của con người.",
+            "C": "Là công nghệ có ý thức, suy nghĩ và cảm nhận như con người.",
+            "D": "Là công nghệ mô phỏng những suy nghĩ và quá trình tiếp thu kiến thức của con người cho máy móc, đặc biệt là hệ thống máy tính."
+          },
+          "source": "Chương 5 / Câu 34",
+          "answer": "D"
+        },
+        {
+          "id": "cds-c5-q35",
+          "number": 35,
+          "text": "Dữ liệu lớn (big data) là gì?",
+          "options": {
+            "A": "Dữ liệu chỉ gồm các con số và số liệu thống kê",
+            "B": "Dữ liệu được lưu trữ trong các máy chủ riêng biệt",
+            "C": "Dữ liệu có dung lượng lớn, vượt quá khả năng xử lý của máy tính thông thường",
+            "D": "Dữ liệu được phân tích và xử lý theo phương pháp truyền thống"
+          },
+          "source": "Chương 5 / Câu 35",
+          "answer": "C"
         }
       ]
     }
