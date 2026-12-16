@@ -4,21 +4,40 @@ export function verified(question) {
   return letters.includes(question.answer) && !question.review;
 }
 
-export function pickQuestions(chapters, chapterIds, count) {
+function shuffled(items, count = items.length) {
+  const order = [...items];
+  for (let index = 0; index < count; index++) {
+    const swap = index + Math.floor(Math.random() * (order.length - index));
+    [order[index], order[swap]] = [order[swap], order[index]];
+  }
+  return order.slice(0, count);
+}
+
+export function pickQuestions(chapters, chapterIds, count, { shuffleQuestions = true } = {}) {
   const pool = [...new Set(chapters.filter(chapter => chapterIds.includes(chapter.id))
     .flatMap(chapter => chapter.questions.filter(verified).map(question => question.id)))];
   if (!Number.isInteger(count) || count < 1 || count > pool.length) {
     throw new RangeError('Số câu vượt phạm vi đã chọn.');
   }
-  for (let index = 0; index < count; index++) {
-    const swap = index + Math.floor(Math.random() * (pool.length - index));
-    [pool[index], pool[swap]] = [pool[swap], pool[index]];
-  }
-  return pool.slice(0, count);
+  return shuffleQuestions ? shuffled(pool, count) : pool.slice(0, count);
 }
 
-export function createSession(courseId, mode, ids) {
-  return { courseId, mode, ids, position: 0, answers: {}, checked: [] };
+export function createSession(courseId, mode, ids, questions, { shuffleQuestions = true, shuffleOptions = true } = {}) {
+  // pickQuestions already determines the order for exams.
+  const order = shuffleQuestions && mode !== 'exam' ? shuffled(ids) : [...ids];
+  const optionOrder = shuffleOptions ? Object.fromEntries(order.map(id => questions.get(id))
+    .filter(question => !question.keepOptionOrder)
+    .map(question => [question.id, shuffled(Object.keys(question.options))])) : {};
+  return { courseId, mode, ids: order, optionOrder, position: 0, answers: {}, checked: [] };
+}
+
+export function displayOptions(question, session) {
+  const order = session?.optionOrder?.[question.id];
+  return (order ?? Object.keys(question.options)).map((key, index) => ({
+    key,
+    letter: order ? letters[index] : key,
+    text: question.options[key],
+  }));
 }
 
 export function restore(raw, questions) {
@@ -38,10 +57,18 @@ export function restore(raw, questions) {
   const ids = session.ids.filter(available);
   if (!ids.length) return saved;
   const position = Math.max(0, Math.min(session.position || 0, session.ids.length - 1));
-  const answers = Object.fromEntries(ids.filter(id => letters.includes(session.answers?.[id]))
+  const answers = Object.fromEntries(ids.filter(id => Object.hasOwn(questions.get(id).options, session.answers?.[id]))
     .map(id => [id, session.answers[id]]));
+  const optionOrder = Object.fromEntries(ids.flatMap(id => {
+    const question = questions.get(id);
+    const order = session.optionOrder?.[id];
+    const keys = Object.keys(question.options);
+    if (question.keepOptionOrder || !Array.isArray(order) || order.length !== keys.length ||
+        !keys.every(key => order.includes(key))) return [];
+    return [[id, order]];
+  }));
   saved.session = {
-    ...session, ids, answers,
+    ...session, ids, answers, optionOrder,
     position: Math.min(session.ids.slice(0, position).filter(available).length, ids.length - 1),
     checked: (session.checked ?? []).filter(id => answers[id]),
   };

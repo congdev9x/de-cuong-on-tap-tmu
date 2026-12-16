@@ -101,7 +101,7 @@
         {
           "id": "cds-c1-q08",
           "number": 8,
-          "text": "Nhận định nào nêu một lợi ích của chuyển đổi số về chi phí vận hành?",
+          "text": "Nhận định nào sau đây là chính xác khi nói tới chuyển đổi số?",
           "options": {
             "A": "Chuyển đổi số giúp giảm chi phí.",
             "B": "Công nghệ là trung tâm của chuyển đổi số.",
@@ -109,8 +109,7 @@
             "D": "Chuyển đổi số tối ưu hóa sử dụng nhân sự."
           },
           "source": "Chương 1 / Câu 8",
-          "answer": "A",
-          "explanation": "Số hóa và tự động hóa có thể giảm thao tác thủ công, qua đó giúp doanh nghiệp giảm chi phí vận hành."
+          "answer": "D"
         },
         {
           "id": "cds-c1-q09",
@@ -258,7 +257,7 @@
         {
           "id": "cds-c1-q20",
           "number": 20,
-          "text": "Trong chuyển đổi số, biện pháp nào trực tiếp giảm thao tác thủ công trong quy trình nội bộ của doanh nghiệp nhỏ và vừa?",
+          "text": "Chuyển đổi số giúp gì cho doanh nghiệp nhỏ và vừa?",
           "options": {
             "A": "Tự động hóa các quy trình nghiệp vụ",
             "B": "Đáp ứng mong muốn của khách hàng",
@@ -819,8 +818,7 @@
             "D": "Mô hình kinh doanh"
           },
           "source": "Chương 2 / Câu 27",
-          "answer": "D",
-          "explanation": "Mô hình kinh doanh mô tả cách doanh nghiệp tạo ra và cung ứng giá trị cho khách hàng thông qua sản phẩm hoặc dịch vụ."
+          "answer": "C"
         },
         {
           "id": "cds-c2-q28",
@@ -1117,7 +1115,7 @@
         {
           "id": "cds-c3-q15",
           "number": 15,
-          "text": "Theo Quyết định 1970/QĐ-BTTTT năm 2021, những nhóm nào sau đây thuộc đối tượng áp dụng của Đề án xác định Bộ chỉ số chuyển đổi số doanh nghiệp (DBI)?",
+          "text": "Đâu KHÔNG phải là đối tượng áp dụng của bộ chỉ số DBI?",
           "options": {
             "A": "Hợp tác xã và cơ sở sản xuất kinh doanh",
             "B": "Doanh nghiệp siêu nhỏ",
@@ -1125,8 +1123,7 @@
             "D": "Cả 3 đáp án còn lại"
           },
           "source": "Chương 3 / Câu 15",
-          "answer": "D",
-          "explanation": "Đề án năm 2021 nêu các hợp tác xã, cơ sở sản xuất kinh doanh và doanh nghiệp thuộc nhiều quy mô, bao gồm siêu nhỏ, nhỏ và vừa."
+          "answer": "D"
         },
         {
           "id": "cds-c3-q16",

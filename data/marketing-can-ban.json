@@ -696,16 +696,16 @@
           "answer": "A"
         },
         {
-          "id": "marketing-can-ban-c3-q08-2",
-          "number": 8,
-          "text": "Bước quan trọng nhất trong quy trình nghiên cứu marketing là?",
+          "id": "marketing-can-ban-c3-q09",
+          "number": 9,
+          "text": "Một trong những nội dung của “Nghiên cứu khách hàng (Nghiên cứu chi tiết thị trường)” là:",
           "options": {
-            "A": "Xác định vấn đề và mục tiêu nghiên cứu",
-            "B": "Lập kế hoạch nghiên cứu",
-            "C": "Triển khai thu thập thông tin và phân tích dữ liệu",
-            "D": "Báo cáo kết quả nghiên cứu"
+            "A": "Nghiên cứu xu thế vận động của thị trường",
+            "B": "Nghiên cứu thông tin khái quát về quy mô thị trường",
+            "C": "Nghiên cứu môi trường",
+            "D": "Nghiên cứu khái quát và phân loại tập khách hàng tiềm năng"
           },
-          "source": "Chương 3 / Câu 8 (lần 2)",
+          "source": "Chương 3 / Câu 9",
           "answer": "D"
         },
         {
@@ -1141,6 +1141,7 @@
           },
           "source": "Chương 4 / Câu 19",
           "answer": "B",
+          "keepOptionOrder": true,
           "explanation": "Bài giảng TMU xác định sáu yếu tố từ góc độ người mua: đối tượng, người mua, mục đích, cách thức, số lượng và địa điểm mua. B bao quát đủ sáu yếu tố trong ba phương án gốc."
         },
         {

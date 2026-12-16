@@ -569,7 +569,7 @@
         {
           "id": "ung-dung-ai-c1-q44",
           "number": 44,
-          "text": "Trong khâu giao nhận, ứng dụng trí tuệ nhân tạo nào giúp giảm chi phí trực tiếp bằng cách tự động hóa việc giao đơn?",
+          "text": "Ứng dụng nào của Trí tuệ nhân tạo có thể giúp doanh nghiệp tiết kiệm chi phí nhất?",
           "options": {
             "A": "Chatbot hỗ trợ khách hàng",
             "B": "Phân tích dự báo doanh số",
@@ -577,8 +577,7 @@
             "D": "Hệ thống nhận diện giọng nói"
           },
           "source": "Chương 1 / Câu 44",
-          "answer": "C",
-          "explanation": "Hệ thống giao đơn tự động tác động trực tiếp đến chi phí ở khâu giao nhận. Nếu xét một bộ phận khác, chẳng hạn chăm sóc khách hàng, ứng dụng tiết kiệm chi phí tốt nhất có thể khác."
+          "answer": "C"
         },
         {
           "id": "ung-dung-ai-c1-q45",
@@ -674,7 +673,7 @@
         {
           "id": "ung-dung-ai-c1-q52",
           "number": 52,
-          "text": "Phương án nào chủ yếu dùng để kết nối thiết bị và truyền dữ liệu, thay vì là công cụ hoặc hệ sinh thái xử lý dữ liệu lớn?",
+          "text": "Công nghệ nào sau đây không sử dụng xử lý dữ liệu lớn trong thời gian thực?",
           "options": {
             "A": "Spark",
             "B": "Kafka",
@@ -682,8 +681,7 @@
             "D": "Hadoop"
           },
           "source": "Chương 1 / Câu 52",
-          "answer": "C",
-          "explanation": "Mạng không dây chủ yếu kết nối thiết bị để truyền dữ liệu. Spark và Kafka có công cụ cho dữ liệu luồng, còn Hadoop MapReduce chủ yếu xử lý theo lô. Tiêu chí ở đây là chức năng kết nối, không phải tốc độ xử lý."
+          "answer": "C"
         },
         {
           "id": "ung-dung-ai-c1-q53",
@@ -883,7 +881,7 @@
         {
           "id": "ung-dung-ai-c1-q68",
           "number": 68,
-          "text": "Nếu phân loại theo năng lực, trí tuệ nhân tạo thường được chia thành bao nhiêu nhóm?",
+          "text": "Có bao nhiêu loại trí tuệ nhân tạo phổ biến?",
           "options": {
             "A": "3",
             "B": "6",

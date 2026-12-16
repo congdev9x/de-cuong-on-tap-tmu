@@ -1,4 +1,4 @@
-import { checkAnswer, createSession, grade, pickQuestions, progress, restore, verified } from './quiz.mjs';
+import { checkAnswer, createSession, displayOptions, grade, pickQuestions, progress, restore, verified } from './quiz.mjs';
 
 const main = document.querySelector('#main');
 const storageKey = 'tmu-study-v1';
@@ -78,7 +78,7 @@ function homeScreen() {
         <h2 id="study-guide-heading">Ba cách ôn tập</h2>
         <dl>
           <div><dt>Luyện chương</dt><dd>Kiểm tra đáp án ngay sau mỗi câu.</dd></div>
-          <div><dt>Đề tổng hợp</dt><dd>Trộn câu hỏi và xem điểm khi nộp.</dd></div>
+          <div><dt>Đề tổng hợp</dt><dd>Chọn chương, số câu và xem điểm khi nộp.</dd></div>
           <div><dt>Ôn câu sai</dt><dd>Làm lại các câu bạn từng trả lời sai.</dd></div>
         </dl>
       </section>
@@ -121,15 +121,25 @@ function courseScreen() {
       ${wrong.map(question => `<details class="result-item"><summary><span>${escape(question.source)}. ${escape(question.text)}</span></summary>
         ${reviewOptions(question)}</details>`).join('')}
     </section>` : ''}
-    <dialog id="exam-dialog" aria-labelledby="exam-heading">
-      <form id="exam-form">
-        <h2 id="exam-heading">Làm đề tổng hợp</h2>
-        <fieldset><legend>Chọn chương</legend>${course.chapters.filter(chapter => chapter.questions.some(verified)).map(chapter => `
-          <label class="check-row"><input type="checkbox" name="chapters" value="${escape(chapter.id)}" checked> ${escape(chapter.title)}</label>`).join('')}</fieldset>
-        <label for="question-count" class="count-label">Số câu</label>
-        <input id="question-count" type="number" name="count" required min="1" value="${Math.min(10, all.filter(verified).length)}">
-        <p class="form-hint" id="exam-limit" role="status"></p>
-        <div class="dialog-actions"><button type="button" class="button secondary" data-action="close-exam">Đóng</button>
+    ${startDialog(all.filter(verified).length)}`;
+}
+
+function startDialog(examCount = 0) {
+  return `<dialog id="start-dialog" aria-labelledby="start-heading">
+      <form id="start-form">
+        <h2 id="start-heading"></h2>
+        <fieldset class="shuffle-settings"><legend>Xáo trộn</legend>
+          <label class="check-row"><input type="checkbox" name="shuffleQuestions" checked> Xáo trộn câu hỏi</label>
+          <label class="check-row"><input type="checkbox" name="shuffleOptions" checked> Xáo trộn phương án trả lời</label>
+        </fieldset>
+        ${examCount ? `<fieldset id="exam-settings" hidden disabled>
+          <fieldset><legend>Chọn chương</legend>${course.chapters.filter(chapter => chapter.questions.some(verified)).map(chapter => `
+            <label class="check-row"><input type="checkbox" name="chapters" value="${escape(chapter.id)}" checked> ${escape(chapter.title)}</label>`).join('')}</fieldset>
+          <label for="question-count" class="count-label">Số câu</label>
+          <input id="question-count" type="number" name="count" required min="1" value="${Math.min(10, examCount)}">
+          <p class="form-hint" id="exam-limit" role="status"></p>
+        </fieldset>` : ''}
+        <div class="dialog-actions"><button type="button" class="button secondary" data-action="close-start">Đóng</button>
           <button type="submit" class="button primary">Bắt đầu ${arrow}</button></div>
       </form>
     </dialog>`;
@@ -171,11 +181,13 @@ function quizScreen() {
   const last = session.position === session.ids.length - 1;
   const heading = `Câu ${session.position + 1} / ${session.ids.length}`;
   const metrics = progress(session, questions);
-  const options = Object.entries(question.options).map(([letter, value]) => {
-    const style = checked && letter === question.answer ? 'is-correct' : checked && letter === choice ? 'is-wrong' : '';
+  const displayedOptions = displayOptions(question, session);
+  const correctLetter = displayedOptions.find(option => option.key === question.answer)?.letter;
+  const options = displayedOptions.map(({ key, letter, text }) => {
+    const style = checked && key === question.answer ? 'is-correct' : checked && key === choice ? 'is-wrong' : '';
     return `<label class="option ${style}">
-      <input type="radio" name="answer" value="${letter}" ${choice === letter ? 'checked' : ''} ${checked ? 'disabled' : ''}>
-      <span class="option-letter">${letter}</span><span>${escape(value)}</span>
+      <input type="radio" name="answer" value="${key}" ${choice === key ? 'checked' : ''} ${checked ? 'disabled' : ''}>
+      <span class="option-letter">${letter}</span><span>${escape(text)}</span>
     </label>`;
   }).join('');
   return `
@@ -189,7 +201,7 @@ function quizScreen() {
           <h1 tabindex="-1" class="question-number">${heading}</h1>
           <fieldset><legend>${escape(question.text)}</legend>${options}</fieldset>
           ${checked ? `<div class="feedback ${choice === question.answer ? 'success' : 'error'}" tabindex="-1" role="status">
-            <strong>${choice === question.answer ? 'Chính xác!' : `Chưa đúng. Đáp án đúng là ${question.answer}.`}</strong>
+            <strong>${choice === question.answer ? 'Chính xác!' : `Chưa đúng. Đáp án đúng là ${correctLetter}.`}</strong>
             ${question.explanation ? `<p>${escape(question.explanation)}</p>` : ''}</div>` : ''}
         </article>
         <div class="quiz-actions">
@@ -202,11 +214,11 @@ function quizScreen() {
     </section>`;
 }
 
-function reviewOptions(question, choice) {
-  return `<ul class="review-options">${Object.entries(question.options).map(([letter, value]) => {
-    const correct = letter === question.answer;
-    const picked = letter === choice;
-    return `<li class="${correct ? 'option-right' : picked ? 'option-missed' : ''}"><strong>${letter}.</strong> ${escape(value)}
+function reviewOptions(question, choice, session) {
+  return `<ul class="review-options">${displayOptions(question, session).map(({ key, letter, text }) => {
+    const correct = key === question.answer;
+    const picked = key === choice;
+    return `<li class="${correct ? 'option-right' : picked ? 'option-missed' : ''}"><strong>${letter}.</strong> ${escape(text)}
       ${correct || picked ? `<span class="answer-note">${correct ? 'Đáp án đúng' : 'Bạn đã chọn'}${correct && picked ? ' · Bạn đã chọn' : ''}</span>` : ''}</li>`;
   }).join('')}</ul>${question.explanation ? `<p>${escape(question.explanation)}</p>` : ''}`;
 }
@@ -218,7 +230,7 @@ function resultScreen() {
     const choice = session.answers[id];
     const status = !choice ? 'skipped' : choice === question.answer ? 'correct' : 'wrong';
     return `<details class="result-item" data-result-status="${status}"><summary><span>Câu ${index + 1}. ${escape(question.text)}</span>
-      <strong class="result-status result-${status}">${statusLabels[status]}</strong></summary>${reviewOptions(question, choice)}</details>`;
+      <strong class="result-status result-${status}">${statusLabels[status]}</strong></summary>${reviewOptions(question, choice, session)}</details>`;
   }).join('');
   const filters = [
     ['all', `Tất cả (${session.ids.length})`], ['wrong', `Câu sai (${summary.wrong})`],
@@ -236,14 +248,14 @@ function resultScreen() {
       </div>
       <p id="result-filter-status" class="visually-hidden" role="status"></p>
       <p id="result-empty" hidden>Không có câu nào trong mục này.</p>${notes}</section>
-  </section>`;
+  </section>${startDialog()}`;
 }
 
-function start(mode, ids) {
+function start(mode, ids, settings) {
   if (!ids.length) return;
   if (state.session && !window.confirm('Bắt đầu bài mới sẽ thay thế bài đang làm. Bạn muốn tiếp tục?')) return;
-  document.querySelector('#exam-dialog')?.close();
-  state.session = createSession(course.id, mode, ids);
+  document.querySelector('#start-dialog').close();
+  state.session = createSession(course.id, mode, ids, questions, settings);
   remember();
   page = 'quiz';
   render();
@@ -260,18 +272,32 @@ function examLimit(form) {
   form.querySelector('#exam-limit').textContent = limit ? `Có ${limit} câu trong các chương đã chọn.` : 'Chọn ít nhất một chương.';
 }
 
+function openStart(mode, chapterId = '') {
+  const dialog = document.querySelector('#start-dialog');
+  const form = dialog.querySelector('form');
+  form.dataset.mode = mode;
+  form.dataset.chapter = chapterId;
+  dialog.querySelector('#start-heading').textContent = mode === 'exam' ? 'Làm đề tổng hợp' : labels[mode];
+  const exam = mode === 'exam';
+  const examSettings = form.querySelector('#exam-settings');
+  if (examSettings) {
+    examSettings.hidden = !exam;
+    examSettings.disabled = !exam;
+  }
+  form.querySelector('button[type="submit"]').disabled = false;
+  if (exam) examLimit(form);
+  dialog.showModal();
+}
+
 const actions = {
   home(event) { event.preventDefault(); page = 'home'; render(); },
   course(_event, button) { course = courses.find(item => item.id === button.dataset.id); page = 'course'; render(); },
   'back-course'() { page = 'course'; render(); },
   resume() { course = courses.find(item => item.id === state.session.courseId); page = 'quiz'; render(); },
-  practice(_event, button) {
-    const chapter = course.chapters.find(item => item.id === button.dataset.id);
-    start('practice', chapter.questions.filter(verified).map(question => question.id));
-  },
-  review() { start('review', state.wrong[course.id] ?? []); },
-  exam() { examLimit(document.querySelector('#exam-form')); document.querySelector('#exam-dialog').showModal(); },
-  'close-exam'() { document.querySelector('#exam-dialog').close(); },
+  practice(_event, button) { openStart('practice', button.dataset.id); },
+  review() { openStart('review'); },
+  exam() { openStart('exam'); },
+  'close-start'() { document.querySelector('#start-dialog').close(); },
   prev() { state.session.position--; remember(); render(); },
   next() { state.session.position++; remember(); render(); },
   jump(_event, button) { state.session.position = Number(button.dataset.id); remember(); render(); },
@@ -337,10 +363,22 @@ async function init() {
     }
   });
   main.addEventListener('submit', event => {
-    if (event.target.id !== 'exam-form') return;
+    const form = event.target;
+    if (form.id !== 'start-form') return;
     event.preventDefault();
-    const values = new FormData(event.target);
-    start('exam', pickQuestions(course.chapters, values.getAll('chapters'), Number(values.get('count'))));
+    const values = new FormData(form);
+    const { mode, chapter } = form.dataset;
+    const settings = { shuffleQuestions: values.has('shuffleQuestions'), shuffleOptions: values.has('shuffleOptions') };
+    let ids;
+    if (mode === 'exam') {
+      ids = pickQuestions(course.chapters, values.getAll('chapters'), Number(values.get('count')), settings);
+    } else if (mode === 'practice') {
+      ids = course.chapters.find(item => item.id === chapter).questions.filter(verified).map(question => question.id);
+    } else {
+      const wrong = new Set(state.wrong[course.id] ?? []);
+      ids = courseQuestions(course).filter(question => wrong.has(question.id)).map(question => question.id);
+    }
+    start(mode, ids, settings);
   });
   render({ focus: false });
 }

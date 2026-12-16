@@ -12,17 +12,19 @@ Bản đầu hỗ trợ nhiều học phần, nhiều chương và câu hỏi tr
 | --- | --- |
 | **Trang chủ** | Hiện danh sách học phần. Khi có bài đang làm, nút **Học tiếp** mở lại bài đó tại câu gần nhất. |
 | **Trang học phần** | Liệt kê các chương và số câu có thể chấm trong mỗi chương. Có thao tác **Luyện chương**, **Làm đề tổng hợp** và **Ôn câu sai** trong phạm vi học phần. |
-| **Luyện chương** | Hiện từng câu theo thứ tự đề cương. Người học chọn một phương án rồi bấm **Kiểm tra**. Web hiện kết quả, đáp án đúng và lời giải nếu tài liệu có. Kết quả của câu đã kiểm tra được giữ đến hết lượt. |
-| **Làm đề tổng hợp** | Chọn một hoặc nhiều chương trong cùng học phần và số câu. Lấy ngẫu nhiên các câu có thể chấm, mỗi câu xuất hiện tối đa một lần. Giữ thứ tự A–D. Người học có thể quay lại sửa lựa chọn trước khi nộp. |
-| **Kết quả và ôn câu sai** | Sau khi nộp đề, hiện số câu đúng, sai, bỏ qua và đáp án của từng câu. Câu chọn sai được đưa vào danh sách ôn của học phần. Câu được gỡ khỏi danh sách khi trả lời đúng trong lượt **Ôn câu sai**. |
+| **Luyện chương** | Người học chọn một phương án rồi bấm **Kiểm tra**. Web hiện kết quả, đáp án đúng và lời giải nếu tài liệu có. Kết quả của câu đã kiểm tra được giữ đến hết lượt. |
+| **Làm đề tổng hợp** | Chọn một hoặc nhiều chương trong cùng học phần và số câu. Mỗi câu có thể chấm xuất hiện tối đa một lần. Người học có thể quay lại sửa lựa chọn trước khi nộp. |
+| **Kết quả và ôn câu sai** | Sau khi nộp đề, hiện số câu đúng, sai, bỏ qua và đáp án của từng câu theo thứ tự trong bài. Câu chọn sai được đưa vào danh sách ôn của học phần. Câu được gỡ khỏi danh sách khi trả lời đúng trong lượt ôn. |
 
-Web lưu danh sách và thứ tự câu của bài đang làm, vị trí hiện tại, lựa chọn đã nhập và trạng thái kiểm tra. Tải lại trang trong cùng trình duyệt phải khôi phục bài và danh sách câu sai. Bản đầu lưu một bài đang làm. Khi bắt đầu bài mới, web hỏi trước nếu thao tác đó sẽ thay thế bài đang lưu.
+Trước khi bắt đầu mỗi lượt, người học có thể bật hoặc tắt riêng xáo trộn câu hỏi và xáo trộn phương án. Hai lựa chọn mặc định bật. Khi tắt xáo trộn câu hỏi, web dùng thứ tự đề cương và đề tổng hợp lấy đủ số câu từ đầu các chương đã chọn.
+
+Web lưu danh sách và thứ tự câu, thứ tự phương án, vị trí hiện tại, lựa chọn đã nhập và trạng thái kiểm tra. Tải lại trang trong cùng trình duyệt phải khôi phục bài và danh sách câu sai. Bản đầu lưu một bài đang làm. Khi bắt đầu bài mới, web hỏi trước nếu thao tác đó sẽ thay thế bài đang lưu.
 
 ## Nhập và kiểm tra đề cương
 
 - Dùng bản xuất HTML của Google Docs để giữ định dạng tô màu. Mỗi câu có mã ổn định, học phần, chương, nội dung, các phương án theo thứ tự nguồn, đáp án, lời giải nếu có và tham chiếu tới vị trí trong đề cương.
-- Màu tô vàng là tín hiệu để nhận diện đáp án tại các phần đã đối chiếu. Các dấu như `S.` và `1/1 điểm` cần được đọc theo ngữ cảnh nguồn. Câu thiếu phương án, thiếu đáp án hoặc có dấu hiệu mâu thuẫn phải được rà soát trước khi dùng để chấm điểm. Câu có ba phương án vẫn có thể dùng sau khi đối chiếu và xác định được đúng một đáp án trong các phương án hiện có.
-- Giữ nguyên nội dung và thứ tự phương án vì câu hỏi có thể tham chiếu đến các ý `(1)`, `(2)` hoặc các lựa chọn khác. Không tự điền lời giải khi nguồn bỏ trống.
+- Đáp án đúng là phương án có nội dung được tô vàng trong đề cương. Dấu `S.` trước một phương án đánh dấu phương án sai. Điểm của lượt làm và màu chỉ tô trên ký hiệu A–D không dùng để xác định đáp án. Rà soát trước khi chấm điểm nếu thiếu phương án, nhiều phương án có nội dung tô vàng hoặc một phương án vừa tô vàng vừa có dấu `S.`. Có thể dùng câu ba phương án nếu xác định được một đáp án theo quy tắc trên.
+- Giữ nguyên nội dung và thứ tự phương án trong dữ liệu nguồn. Đặt `keepOptionOrder: true` nếu đề bài, phương án hoặc lời giải tham chiếu đến chữ cái hay vị trí của một phương án. Không tự điền lời giải khi nguồn bỏ trống.
 
 ## Tiêu chí nghiệm thu bản đầu
 

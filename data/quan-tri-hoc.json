@@ -88,7 +88,7 @@
         {
           "id": "quan-tri-hoc-c1-q07",
           "number": 7,
-          "text": "Trong bối cảnh dịch bệnh khiến người tiêu dùng hạn chế đến cửa hàng và chuyển sang đặt hàng online, đây là dấu hiệu ảnh hưởng của các yếu tố môi trường nào?",
+          "text": "Người tiêu dùng chuyển đổi thói quen sang việc đặt hàng online là dấu hiệu ảnh hưởng của yếu tố môi trường nào?",
           "options": {
             "A": "Kinh tế, khoa học công nghệ và điều kiện tự nhiên.",
             "B": "Chính trị - pháp luật, văn hóa xã hội và điều kiện tự nhiên.",
@@ -96,8 +96,7 @@
             "D": "Chính trị - pháp luật, văn hóa xã hội và khoa học công nghệ."
           },
           "source": "Chương 1 / Câu 7",
-          "answer": "C",
-          "explanation": "Hạ tầng mua sắm trực tuyến thuộc nhóm khoa học công nghệ, thay đổi thói quen mua sắm thuộc nhóm văn hóa xã hội, còn dịch bệnh là tác động từ điều kiện tự nhiên."
+          "answer": "C"
         },
         {
           "id": "quan-tri-hoc-c1-q08",
@@ -1067,8 +1066,7 @@
             "D": "Theo trình tự và liên quan với nhau."
           },
           "source": "Chương 4 / Câu 5",
-          "answer": "D",
-          "explanation": "Quá trình hoạch định có trình tự liên kết: xác định mục tiêu trước để làm cơ sở chọn chiến lược và xây dựng kế hoạch hành động."
+          "answer": "B"
         },
         {
           "id": "quan-tri-hoc-c4-q06",
@@ -1107,8 +1105,7 @@
             "D": "Phát sinh những xung đột trong tổ chức."
           },
           "source": "Chương 4 / Câu 8",
-          "answer": "A",
-          "explanation": "Khi kế hoạch ấn định quá nhiều chi tiết, tổ chức dễ bám cứng vào các bước đã định và khó điều chỉnh khi điều kiện thay đổi."
+          "answer": "C"
         },
         {
           "id": "quan-tri-hoc-c4-q09",
