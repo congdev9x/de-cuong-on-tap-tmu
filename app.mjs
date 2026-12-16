@@ -175,6 +175,10 @@ function quizProgress(session, { statuses, counts }) {
 function quizScreen() {
   const session = state.session;
   const question = questions.get(session.ids[session.position]);
+  const chapter = session.mode === 'practice'
+    ? course.chapters.find(item => item.questions.includes(question))
+    : null;
+  const modeLabel = chapter ? `${labels[session.mode]} · ${chapter.title}` : labels[session.mode];
   const exam = session.mode === 'exam';
   const checked = session.checked.includes(question.id);
   const choice = session.answers[question.id];
@@ -194,7 +198,7 @@ function quizScreen() {
     <section class="quiz-shell">
       <button class="back" data-action="back-course"><span aria-hidden="true">←</span> ${escape(course.title)}</button>
       <div class="quiz-layout"><div class="quiz-content">
-        <div class="quiz-top"><span>${labels[session.mode]}</span><span>${session.position + 1}/${session.ids.length}</span></div>
+        <div class="quiz-top"><span>${escape(modeLabel)}</span><span>${session.position + 1}/${session.ids.length}</span></div>
         <progress max="${session.ids.length}" value="${session.position + 1}" aria-label="Vị trí trong bài"></progress>
         <dl class="score live-score ${exam ? 'exam-score' : ''}" aria-label="Thống kê bài làm">${liveScore(session, metrics)}</dl>
         <article class="panel question-panel">
